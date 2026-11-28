@@ -226,6 +226,15 @@
             window.addEventListener('hashchange', revealVisible);
         }
 
+        // Show mobile floating WhatsApp CTA only after scrolling past hero
+        const waFloat = document.querySelector('.wa-float');
+        const toggleWaFloat = () => {
+            if (!waFloat) return;
+            waFloat.classList.toggle('visible', window.scrollY > 240);
+        };
+        toggleWaFloat();
+        window.addEventListener('scroll', toggleWaFloat, { passive: true });
+
         // Nav active section highlight
         const navAnchors = document.querySelectorAll('.site-nav-links a[href^="#"]');
         const sectionFor = {};

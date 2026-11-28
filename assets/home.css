@@ -503,7 +503,8 @@
         .proof-strip li::before{content:"✓";color:var(--accent-color);margin-inline-end:8px;font-weight:700}
         .wa-float{display:none}
         @media (max-width:768px){
-            .wa-float{display:inline-flex;align-items:center;gap:8px;position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;background:#25d366;color:#0a0a0a;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+            .wa-float{display:inline-flex;align-items:center;gap:8px;position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;background:#25d366;color:#0a0a0a;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.4);opacity:0;pointer-events:none;transform:translateY(14px);transition:opacity .25s ease,transform .25s ease}
+            .wa-float.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
             footer{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
         }
         .sample-page{max-width:1100px;margin:0 auto;padding:96px 20px 60px}

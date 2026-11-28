@@ -128,7 +128,7 @@ a:hover { text-decoration: underline; }
 h1 { font-size: 2.15rem; font-weight: 900; line-height: 1.5; margin-bottom: 12px; letter-spacing: -.005em; }
 h2 { font-size: 1.4rem; font-weight: 700; color: var(--text); margin: 30px 0 12px; padding-bottom: 10px; position: relative; display: block; text-align: right; }
 h2::after { content: ""; position: absolute; right: 0; inset-inline-start: 0; left: auto; bottom: 0; width: 48px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #d4af37, #f0d77a); transform: none; }
-.card h2, .calc-box h2, .pc h2, .tool-card h2, .panel h2 { margin-top: 0; text-align: right; display: block; width: 100%; }
+.card h2, .calc-box h2, .pc h2, .tool-card h2, .panel h2 { margin-top: 0; margin-inline: 0; padding-inline: 0; text-align: right; display: block; width: 100%; }
 .card h2::after, .calc-box h2::after, .pc h2::after, .tool-card h2::after { right: 0; inset-inline-start: 0; left: auto; transform: none; }
 .card h2::after, .related h2::after { display: none; }
 
@@ -213,27 +213,18 @@ select.calc-select:focus {
 }
 
 /* Styled Arabic <select> */
+select,
 .calc-box select,
 .form-grid select,
 .field-col select,
 select.calc-select {
-  appearance: none;
-  -webkit-appearance: none;
-  -moz-appearance: none;
-  padding: 10px 14px 10px 38px;
+  color-scheme: dark;
+  padding: 10px 14px;
   background-color: #0e0e10;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23d4af37' d='M1.4 1.4 6 6l4.6-4.6L12 2.8l-6 6-6-6z'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: left 14px center;
-  background-size: 12px 8px;
+  color: var(--text);
+  border: 1px solid #3a3a40;
+  border-radius: 8px;
   cursor: pointer;
-}
-html[dir="ltr"] .calc-box select,
-html[dir="ltr"] .form-grid select,
-html[dir="ltr"] .field-col select,
-html[dir="ltr"] select.calc-select {
-  padding: 10px 38px 10px 14px;
-  background-position: right 14px center;
 }
 
 /* Styled Arabic File Dropzone */
