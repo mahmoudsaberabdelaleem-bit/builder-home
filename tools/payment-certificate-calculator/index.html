@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="حاسبة مستخلص مقاول: المحتجز وصافي المستحق">
   <meta name="twitter:description" content="احسب صافي المستحق في المستخلص الجاري من الأعمال التراكمية والسابقة، مع المحتجز واسترداد الدفعة المقدمة والغرامات والضرائب حسب عقدك.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,10 +27,12 @@
   <style>
     .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
     .calc-box h2{margin-top:0}
-    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-    .calc-grid label{display:block;font-size:.9rem;color:var(--muted)}
-    .calc-grid input,.calc-grid select{width:100%;margin-top:4px;padding:8px 10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit;font-size:1rem}
-    .calc-grid input:focus,.calc-grid select:focus{outline:none;border-color:var(--accent)}
+    .calc-box .calc-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));align-items:stretch}
+    .calc-box .calc-grid label{justify-content:flex-start}
+    .calc-grid .lbl-text{margin-bottom:auto;padding-bottom:4px;line-height:1.5}
+    .calc-grid input{direction:ltr;text-align:right;font-variant-numeric:tabular-nums}
+    .field-hint{min-height:1.4em;font-size:.78rem;color:var(--muted);line-height:1.4}
+    .field-hint .num-fmt{color:#d9bf63;font-weight:700;direction:ltr;unicode-bidi:isolate;display:inline-block}
     .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
     .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
     .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
@@ -41,10 +44,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "الحاسبة بتراجع الكميات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. قيمة الأعمال لازم تيجي من مستخلص كميات مراجع."}}, {"@type": "Question", "name": "المحتجز بيتحسب على إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "هنا على أعمال المستخلص الحالي. بعض العقود بتحسبه على التراكمي، فاتبع عقدك."}}, {"@type": "Question", "name": "هل بتحسب الضرائب؟", "acceptedAnswer": {"@type": "Answer", "text": "النسب كلها من إدخالك وافتراضيها صفر، ومش بديل عن مراجعة المحاسب."}}]}</script>
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
       <a href="../../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -59,17 +68,29 @@
       <section class="calc-box" id="pay">
         <h2>مستخلص مقاول (دفعة جارية)</h2>
         <div class="calc-grid">
-          <label>قيمة الأعمال المنفذة التراكمية حتى تاريخه<input id="cum" type="number" min="0" step="any" value="1000000"></label>
-          <label>قيمة الأعمال في المستخلصات السابقة (تراكمي)<input id="prev" type="number" min="0" step="any" value="600000"></label>
-          <label>نسبة المحتجز (ضمان أعمال) من الأعمال الحالية (%)<input id="ret" type="number" min="0" step="any" value="5"></label>
-          <label>نسبة استرداد الدفعة المقدمة من الأعمال الحالية (%)<input id="adv" type="number" min="0" step="any" value="10"></label>
-          <label>غرامات أو خصومات أخرى (مبلغ)<input id="oth" type="number" min="0" step="any" value="0"></label>
-          <label>ضريبة تضاف (%): مثل القيمة المضافة حسب عقدك<input id="vat" type="number" min="0" step="any" value="0"></label>
-          <label>ضريبة تخصم (%): مثل خصم وإضافة حسب عقدك<input id="wht" type="number" min="0" step="any" value="0"></label>
+          <label><span class="lbl-text">قيمة الأعمال المنفذة التراكمية حتى تاريخه</span><input id="cum" type="number" min="0" step="any" value="1000000"><small class="field-hint" id="cum-hint">القيمة: <span class="num-fmt">1,000,000</span></small></label>
+          <label><span class="lbl-text">قيمة الأعمال في المستخلصات السابقة (تراكمي)</span><input id="prev" type="number" min="0" step="any" value="600000"><small class="field-hint" id="prev-hint">القيمة: <span class="num-fmt">600,000</span></small></label>
+          <label><span class="lbl-text">نسبة المحتجز (ضمان أعمال) (%)</span><input id="ret" type="number" min="0" step="any" value="5"><small class="field-hint">من أعمال المستخلص الحالي (%)</small></label>
+          <label><span class="lbl-text">نسبة استرداد الدفعة المقدمة (%)</span><input id="adv" type="number" min="0" step="any" value="10"><small class="field-hint">من أعمال المستخلص الحالي (%)</small></label>
+          <label><span class="lbl-text">غرامات أو خصومات أخرى (مبلغ)</span><input id="oth" type="number" min="0" step="any" value="0"><small class="field-hint" id="oth-hint">القيمة: <span class="num-fmt">0</span> (مبلغ مقطوع)</small></label>
+          <label><span class="lbl-text">ضريبة تضاف (%)</span><input id="vat" type="number" min="0" step="any" value="0"><small class="field-hint">مثل القيمة المضافة حسب عقدك</small></label>
+          <label><span class="lbl-text">ضريبة تخصم (%)</span><input id="wht" type="number" min="0" step="any" value="0"><small class="field-hint">مثل خصم وإضافة حسب عقدك</small></label>
         </div>
         <button class="calc-btn" type="button" id="go">احسب</button>
         <div class="calc-result" id="out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="copy-res">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
       </section>
+      <div class="cta-bridge-card">
+        <h3>محتاج مراجعة مستخلصات أو حصر كميات مشروعك بالكامل؟</h3>
+        <p>ابعتلي تفاصيل المشروع واللوحات لتجهيز جدول الكميات ومراجعة البنود كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات والمقايسات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%20%D8%A3%D9%88%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
       <section class="art-section">
         <h2>المعادلات والافتراضات</h2>
         <ul>
@@ -86,7 +107,7 @@
         <a class="cta-button" href="../../contact/">تواصل معنا</a>
       </div>
     </article>
-        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط:</p><ul><li>الأعمال التراكمية حتى تاريخه 1,000,000، والأعمال في المستخلصات السابقة 600,000، فأعمال المستخلص الحالي = 400,000.</li><li>محتجز 5% = 20,000. استرداد دفعة مقدمة 10% = 40,000 (الاتنين بنسبة من أعمال المستخلص الحالي زي ما الحاسبة بتحسب).</li><li>الصافي قبل أي ضرائب = 400,000 − 20,000 − 40,000 = 340,000.</li></ul>
+        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط:</p><ul><li>الأعمال التراكمية حتى تاريخه 1,000,000، والأعمال في المستخلصات السابقة 600,000، فأعمال المستخلص الحالي = 400,000.</li><li>محتجز 5% = 20,000. استرداد دفعة مقدمة 10% = 40,000 (الاتنين بنسبة من أعمال المستخلص الحالي زي ما الحاسبة بتحسب).</li><li>الصافي قبل أي ضرائب = <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">400,000 − 20,000 − 40,000 = 340,000</span>.</li></ul>
       <h2>أخطاء شائعة</h2><ul><li>إدخال الأعمال التراكمية على إنها أعمال الفترة. الحاسبة بتطرح السابق بنفسها.</li><li>تطبيق المحتجز على التراكمي لما عقدك بيحسبه على المستخلص الحالي أو العكس. اتبع بند عقدك.</li><li>افتراض نسبة ضريبة. الحاسبة نسبها صفر افتراضيًا، وبتدخلها من عقدك ومراجعة محاسبك.</li></ul>
       <h2>أسئلة شائعة</h2><h3>الحاسبة بتراجع الكميات؟</h3><p>لا. قيمة الأعمال لازم تيجي من مستخلص كميات مراجع.</p><h3>المحتجز بيتحسب على إيه؟</h3><p>هنا على أعمال المستخلص الحالي. بعض العقود بتحسبه على التراكمي، فاتبع عقدك.</p><h3>هل بتحسب الضرائب؟</h3><p>النسب كلها من إدخالك وافتراضيها صفر، ومش بديل عن مراجعة المحاسب.</p></section>
       <div class="art-cta" data-funnel="1"><p>محتاج الاستشارة الفنية لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%81%D9%86%D9%8A%D8%A9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor" href="../../services/consultation/">تفاصيل الخدمة</a></div>
@@ -111,11 +132,18 @@
   }
   root.PayCalc={pay:pay};
   if(typeof document==='undefined')return;
-  var ids=['cum','prev','ret','adv','oth','vat','wht'];
+  var ids=['cum','prev','ret','adv','oth','vat','wht'], lastText='';
+  function updateHint(id,suffix){
+    var v=num($(id).value),el=$(id+'-hint');
+    if(!el)return;
+    el.innerHTML=isNaN(v)?'أدخل رقمًا صحيحًا':'القيمة: <span class="num-fmt">'+f(v,2)+'</span>'+(suffix?' '+suffix:'');
+  }
+  function updateAllHints(){updateHint('cum','');updateHint('prev','');updateHint('oth','(مبلغ مقطوع)');}
+  ['cum','prev','oth'].forEach(function(id){$(id).addEventListener('input',updateAllHints);});
   $('go').onclick=function(){
     var o=$('out'),p={};ids.forEach(function(k){p[k]=num($(k).value);});
-    if(ids.some(function(k){return isNaN(p[k]);}))return bad(o);
-    if(p.cum<p.prev){o.innerHTML='الأعمال التراكمية أقل من السابقة. راجع الأرقام.';return;}
+    if(ids.some(function(k){return isNaN(p[k]);})){lastText='';return bad(o);}
+    if(p.cum<p.prev){lastText='';o.innerHTML='الأعمال التراكمية أقل من السابقة. راجع الأرقام.';return;}
     var r=pay(p);
     o.innerHTML='<div>قيمة أعمال هذا المستخلص: <b>'+f(r.cur,2)+'</b></div>'+
     '<div>المحتجز: <b>'+f(r.ret,2)+'</b> · استرداد الدفعة المقدمة: <b>'+f(r.adv,2)+'</b> · خصومات أخرى: <b>'+f(r.oth,2)+'</b></div>'+
@@ -123,9 +151,20 @@
     '<div>ضريبة تضاف: <b>'+f(r.vat,2)+'</b> · ضريبة تخصم: <b>'+f(r.wht,2)+'</b></div>'+
     '<div class="big">صافي المستحق: '+f(r.net,2)+'</div>'+
     '<div class="calc-formula">أعمال المستخلص = التراكمي − السابق · الصافي = الأعمال − (المحتجز + الاسترداد + أخرى) + الضريبة المضافة − الضريبة المخصومة</div>';
+    lastText='ملخص المستخلص الجاري:\nالأعمال التراكمية: '+f(p.cum,2)+' | السابقة: '+f(p.prev,2)+'\nقيمة أعمال هذا المستخلص: '+f(r.cur,2)+'\nالمحتجز ('+f(p.ret,2)+'%): '+f(r.ret,2)+' | استرداد الدفعة المقدمة ('+f(p.adv,2)+'%): '+f(r.adv,2)+' | خصومات أخرى: '+f(r.oth,2)+'\nإجمالي الخصومات: '+f(r.ded,2)+'\nضريبة تضاف: '+f(r.vat,2)+' | ضريبة تخصم: '+f(r.wht,2)+'\nصافي المستحق: '+f(r.net,2);
   };
+  $('copy-res').onclick=function(){
+    if(!lastText)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(function(){btn.textContent='نسخ النتيجة';btn.classList.remove('copied');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastText).then(done).catch(function(){var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();});
+    }else{var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
+  };
+  updateAllHints();
   $('go').onclick();
 })(typeof window!=='undefined'?window:globalThis);
 </script>
+<script src="../../assets/nav.js" defer></script>
 </body>
 </html>

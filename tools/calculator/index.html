@@ -16,22 +16,23 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="حاسبة كميات الخرسانة والحديد والبلوك">
   <meta name="twitter:description" content="حاسبة مجانية لحساب كمية الخرسانة بالمتر المكعب، وزن حديد التسليح بالكيلو والطن، وعدد الطوب أو البلوك للحوائط، مع عرض المعادلات والافتراضات.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة كميات الخرسانة والحديد والبلوك", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/calculator/", "inLanguage": "ar", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "description": "حاسبة مجانية لحساب كمية الخرسانة بالمتر المكعب، وزن حديد التسليح بالكيلو والطن، وعدد الطوب أو البلوك للحوائط، مع عرض المعادلات والافتراضات.", "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}</script>
   <style>
     .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
     .calc-box h2{margin-top:0}
-    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-    .calc-grid label{display:block;font-size:.9rem;color:var(--muted)}
-    .calc-grid input,.calc-grid select{width:100%;margin-top:4px;padding:8px 10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit;font-size:1rem}
-    .calc-grid input:focus,.calc-grid select:focus{outline:none;border-color:var(--accent)}
     .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
     .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
     .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
     .calc-btn{margin-top:14px;background:var(--accent);color:#0a0a0a;font-family:inherit;font-weight:700;border:none;border-radius:24px;padding:8px 26px;cursor:pointer;font-size:1rem}
+    .price-hint{margin-top:10px;padding:10px 12px;background:rgba(255,255,255,.04);border:1px solid #2e2e2e;border-radius:8px;font-size:.88rem;color:var(--text)}
+    .price-hint a{color:var(--accent);font-weight:700}
+    @media print{.breadcrumb,.price-hint{border-color:#aaa!important;background:#fff!important;color:#000!important}}
   </style>
 <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
     <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
@@ -40,10 +41,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إزاي بتتحسب كمية الخرسانة؟", "acceptedAnswer": {"@type": "Answer", "text": "الحجم = الطول × العرض × السمك × العدد، وبعدين بتتضاف نسبة الهالك."}}, {"@type": "Question", "name": "إيه معادلة وزن الحديد؟", "acceptedAnswer": {"@type": "Answer", "text": "وزن المتر الطولي (كجم/م) = القطر بالمم² ÷ 162، والوزن الكلي = وزن المتر × طول السيخ × العدد، ثم الهالك."}}, {"@type": "Question", "name": "هل النتيجة تكفي للتنفيذ؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. هي تقدير للحصر الأولي، والحصر التفصيلي من اللوحات هو المرجع."}}]}</script>
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
       <a href="../../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -67,13 +74,18 @@
         </div>
         <button class="calc-btn" type="button" id="c-go">احسب</button>
         <div class="calc-result" id="c-out" aria-live="polite"></div>
+        <div class="price-hint" id="c-price-hint" hidden></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="c-copy">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
       </section>
 
       <section class="calc-box" id="steel">
         <h2>2) وزن حديد التسليح</h2>
         <div class="calc-grid">
           <label>القطر (مم)
-            <select id="s-d"><option>6</option><option>8</option><option>10</option><option selected>12</option><option>14</option><option>16</option><option>18</option><option>20</option><option>22</option><option>25</option><option>28</option><option>32</option></select>
+            <select id="s-d" class="calc-select"><option>6</option><option>8</option><option>10</option><option selected>12</option><option>14</option><option>16</option><option>18</option><option>20</option><option>22</option><option>25</option><option>28</option><option>32</option></select>
           </label>
           <label>طول السيخ الواحد (م)<input id="s-len" type="number" min="0" step="any" value="12"></label>
           <label>عدد الأسياخ<input id="s-n" type="number" min="1" step="1" value="100"></label>
@@ -81,6 +93,11 @@
         </div>
         <button class="calc-btn" type="button" id="s-go">احسب</button>
         <div class="calc-result" id="s-out" aria-live="polite"></div>
+        <div class="price-hint" id="s-price-hint" hidden></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="s-copy">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
       </section>
 
       <section class="calc-box" id="blocks">
@@ -96,7 +113,20 @@
         </div>
         <button class="calc-btn" type="button" id="b-go">احسب</button>
         <div class="calc-result" id="b-out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="b-copy">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
       </section>
+
+      <div class="cta-bridge-card">
+        <h3>محتاج حصر كميات ومقايسة BOQ دقيقة من اللوحات؟</h3>
+        <p>أرسل اللوحات والتفاصيل لتجهيز جدول الكميات ومراجعة البنود كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D9%88%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20BOQ%20%D9%85%D9%86%20%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
 
       <section class="art-section">
         <h2>المعادلات والافتراضات</h2>
@@ -115,7 +145,7 @@
         <a class="cta-button" href="../../contact/">تواصل معنا</a>
       </div>
     </article>
-        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط:</p><ul><li>خرسانة: بلاطة 5 × 4 م بسمك 0.20 م، العدد 1 = 4 م³. مع هالك 5% يبقى 4.2 م³.</li><li>حديد: سيخ قطر 12 مم، وزن المتر = 12² ÷ 162 = 0.889 كجم/م. 50 سيخ طول كل واحد 6 م = 266.67 كجم. مع هالك 3% يبقى 274.67 كجم.</li><li>بلوك: حائط 10 × 3 م بفتحة باب 2 م² = 28 م² صافي. بلوك 40 × 20 سم ومونة 1 سم: العدد في المتر المربع = 1 ÷ (0.41 × 0.21) = 11.61. الإجمالي 325.2 قطعة، ومع هالك 5% حوالي 341 قطعة.</li></ul>
+        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط:</p><ul><li>خرسانة: بلاطة <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">5 × 4</span> م بسمك 0.20 م، العدد 1 = 4 م³. مع هالك 5% يبقى 4.2 م³.</li><li>حديد: سيخ قطر 12 مم، وزن المتر = <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">12² ÷ 162 = 0.889</span> كجم/م. 50 سيخ طول كل واحد 6 م = 266.67 كجم. مع هالك 3% يبقى 274.67 كجم.</li><li>بلوك: حائط <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">10 × 3</span> م بفتحة باب 2 م² = 28 م² صافي. بلوك <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">40 × 20</span> سم ومونة 1 سم: العدد في المتر المربع = <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">1 ÷ (0.41 × 0.21) = 11.61</span>. الإجمالي 325.2 قطعة، ومع هالك 5% حوالي 341 قطعة.</li></ul>
       <h2>أخطاء شائعة</h2><ul><li>نسيان الهالك. الحاسبة بتضيفه (افتراضي 5% للخرسانة و3% للحديد)، فلا تضيفه مرة تانية في تسعيرك.</li><li>خصم الفتحات من الحائط مرتين: مرة في المدخلات ومرة في الكمية النهائية.</li><li>اعتماد وزن المتر الطولي كأنه مقاس المصنع. المقاسات الفعلية بتختلف حسب المصنع، راجع المواصفات.</li></ul>
       <h2>أسئلة شائعة</h2><h3>إزاي بتتحسب كمية الخرسانة؟</h3><p>الحجم = الطول × العرض × السمك × العدد، وبعدين بتتضاف نسبة الهالك.</p><h3>إيه معادلة وزن الحديد؟</h3><p>وزن المتر الطولي (كجم/م) = القطر بالمم² ÷ 162، والوزن الكلي = وزن المتر × طول السيخ × العدد، ثم الهالك.</p><h3>هل النتيجة تكفي للتنفيذ؟</h3><p>لا. هي تقدير للحصر الأولي، والحصر التفصيلي من اللوحات هو المرجع.</p></section>
       <div class="art-cta" data-funnel="1"><p>محتاج حصر الكميات لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor" href="../../services/quantity-surveying/">تفاصيل الخدمة</a></div>
@@ -148,26 +178,66 @@
   function f(x,d){return x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:0});}
   function $(id){return document.getElementById(id);}
   function bad(out){out.innerHTML='أدخل أرقامًا صحيحة (صفر أو أكبر).';}
+  var lastSummary={c:'',s:'',b:''}, lastRes={c:null,s:null}, livePrices=null;
+  function copyText(text,btn,orig){
+    if(!text)return;
+    function done(){btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(function(){btn.textContent=orig;btn.classList.remove('copied');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){fallbackCopy(text);done();});
+    }else{fallbackCopy(text);done();}
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);
+  }
+  function renderPriceHints(){
+    if(!livePrices||!livePrices.egypt||!livePrices.egypt.history||!livePrices.egypt.history.length)return;
+    var latest=livePrices.egypt.history[livePrices.egypt.history.length-1];
+    var dt=latest.date||'';
+    if(lastRes.s&&latest.ezz&&latest.investment){
+      var tons=lastRes.s.total/1000;
+      var sh=$('s-price-hint');
+      sh.innerHTML='تقدير مبدئي بأسعار اليوم المسجلة ('+dt+'): حديد عز <b>'+f(tons*latest.ezz,0)+' جنيه</b> | حديد استثماري <b>'+f(tons*latest.investment,0)+' جنيه</b> <span style="color:var(--muted)">('+f(tons,3)+' طن × سعر الطن الاسترشادي)</span> · <a href="../../prices/">عرض الأسعار والمصادر</a>';
+      sh.hidden=false;
+    }
+    if(lastRes.c&&latest.cement){
+      var ch=$('c-price-hint');
+      ch.innerHTML='مرجع الأسعار المسجلة ('+dt+'): متوسط سعر طن الأسمنت الرمادي <b>'+f(latest.cement,2)+' جنيه/طن</b> (يُقدَّر حسب نسبة الأسمنت في الخلطة بمواصفات مشروعك) · <a href="../../prices/">صفحة الأسعار</a>';
+      ch.hidden=false;
+    }
+  }
   $('c-go').onclick=function(){
     var l=num($('c-l').value),w=num($('c-w').value),h=num($('c-h').value),n=num($('c-n').value),wa=num($('c-waste').value),o=$('c-out');
-    if([l,w,h,n,wa].some(isNaN))return bad(o);
-    var r=concrete(l,w,h,n,wa);
-    o.innerHTML='<div>الحجم الصافي: <b>'+f(r.net,3)+' م³</b></div><div class="big">الكمية مع الهالك: '+f(r.total,3)+' م³</div><div class="calc-formula">'+f(l,2)+' × '+f(w,2)+' × '+f(h,3)+' × '+f(n,0)+' × (1 + '+f(wa,1)+'٪)</div>';
+    if([l,w,h,n,wa].some(isNaN)){lastRes.c=null;$('c-price-hint').hidden=true;return bad(o);}
+    var r=concrete(l,w,h,n,wa);lastRes.c=r;
+    o.innerHTML='<div>الحجم الصافي: <b>'+f(r.net,3)+' م³</b></div><div class="big">الكمية مع الهالك: '+f(r.total,3)+' م³</div><div class="calc-formula">المعادلة: <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">'+f(l,2)+' × '+f(w,2)+' × '+f(h,3)+' × '+f(n,0)+' × (1 + '+f(wa,1)+'%)</span></div>';
+    lastSummary.c='حساب الخرسانة:\nالحجم الصافي: '+f(r.net,3)+' م³\nالكمية مع الهالك ('+f(wa,1)+'%): '+f(r.total,3)+' م³\nالمعادلة: '+f(l,2)+' × '+f(w,2)+' × '+f(h,3)+' × '+f(n,0)+' × (1 + '+f(wa,1)+'%)';
+    renderPriceHints();
   };
   $('s-go').onclick=function(){
     var d=num($('s-d').value),len=num($('s-len').value),n=num($('s-n').value),wa=num($('s-waste').value),o=$('s-out');
-    if([d,len,n,wa].some(isNaN))return bad(o);
-    var r=steel(d,len,n,wa);
-    o.innerHTML='<div>وزن المتر الطولي: <b>'+f(r.kgm,3)+' كجم/م</b></div><div>الوزن الصافي: <b>'+f(r.net,1)+' كجم</b></div><div class="big">الوزن مع الهالك: '+f(r.total,1)+' كجم ('+f(r.total/1000,3)+' طن)</div><div class="calc-formula">'+f(d,0)+'² ÷ 162 × '+f(len,2)+' × '+f(n,0)+' × (1 + '+f(wa,1)+'٪)</div>';
+    if([d,len,n,wa].some(isNaN)){lastRes.s=null;$('s-price-hint').hidden=true;return bad(o);}
+    var r=steel(d,len,n,wa);lastRes.s=r;
+    o.innerHTML='<div>وزن المتر الطولي: <b>'+f(r.kgm,3)+' كجم/م</b></div><div>الوزن الصافي: <b>'+f(r.net,1)+' كجم</b></div><div class="big">الوزن مع الهالك: '+f(r.total,1)+' كجم ('+f(r.total/1000,3)+' طن)</div><div class="calc-formula">المعادلة: <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">'+f(d,0)+'² ÷ 162 × '+f(len,2)+' × '+f(n,0)+' × (1 + '+f(wa,1)+'%)</span></div>';
+    lastSummary.s='حساب حديد التسليح:\nالقطر: '+f(d,0)+' مم | وزن المتر: '+f(r.kgm,3)+' كجم/م\nالوزن الصافي: '+f(r.net,1)+' كجم\nالوزن مع الهالك ('+f(wa,1)+'%): '+f(r.total,1)+' كجم ('+f(r.total/1000,3)+' طن)';
+    renderPriceHints();
   };
   $('b-go').onclick=function(){
     var l=num($('b-l').value),h=num($('b-h').value),op=num($('b-open').value),bl=num($('b-bl').value),bh=num($('b-bh').value),j=num($('b-j').value),wa=num($('b-waste').value),o=$('b-out');
     if([l,h,op,bl,bh,j,wa].some(isNaN)||bl<=0||bh<=0)return bad(o);
     var r=blocks(l,h,op,bl,bh,j,wa);
-    o.innerHTML='<div>المساحة الصافية: <b>'+f(r.area,2)+' م²</b></div><div>عدد الوحدات في المتر المربع: <b>'+f(r.perM2,2)+'</b></div><div class="big">العدد مع الهالك: '+f(r.total,0)+' وحدة</div><div class="calc-formula">('+f(l,2)+' × '+f(h,2)+' − '+f(op,2)+') × 1 ÷ (('+f(bl,1)+' + '+f(j,1)+') × ('+f(bh,1)+' + '+f(j,1)+') ÷ 10000) × (1 + '+f(wa,1)+'٪)</div>';
+    o.innerHTML='<div>المساحة الصافية: <b>'+f(r.area,2)+' م²</b></div><div>عدد الوحدات في المتر المربع: <b>'+f(r.perM2,2)+'</b></div><div class="big">العدد مع الهالك: '+f(r.total,0)+' وحدة</div><div class="calc-formula">المعادلة: <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">('+f(l,2)+' × '+f(h,2)+' − '+f(op,2)+') × 1 ÷ (('+f(bl,1)+' + '+f(j,1)+') × ('+f(bh,1)+' + '+f(j,1)+') ÷ 10000) × (1 + '+f(wa,1)+'%)</span></div>';
+    lastSummary.b='حساب البلوك/الطوب:\nالمساحة الصافية: '+f(r.area,2)+' م²\nعدد الوحدات/م²: '+f(r.perM2,2)+'\nالعدد مع الهالك ('+f(wa,1)+'%): '+f(r.total,0)+' وحدة';
   };
+  $('c-copy').onclick=function(){copyText(lastSummary.c,this,'نسخ النتيجة');};
+  $('s-copy').onclick=function(){copyText(lastSummary.s,this,'نسخ النتيجة');};
+  $('b-copy').onclick=function(){copyText(lastSummary.b,this,'نسخ النتيجة');};
   ['c-go','s-go','b-go'].forEach(function(id){$(id).onclick();});
+  if(typeof fetch==='function'){
+    fetch('../../data/prices.json').then(function(res){return res.ok?res.json():null;}).then(function(data){if(data){livePrices=data;renderPriceHints();}}).catch(function(){});
+  }
 })(typeof window!=='undefined'?window:globalThis);
 </script>
+<script src="../../assets/nav.js" defer></script>
 </body>
 </html>

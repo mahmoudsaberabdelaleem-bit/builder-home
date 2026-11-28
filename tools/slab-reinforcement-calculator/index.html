@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="حاسبة حديد تسليح البلاطات المصمتة">
   <meta name="twitter:description" content="احسب وزن حديد تسليح البلاطة المصمتة بالكيلو والطن من الأبعاد وقطر الأسياخ والتباعد، مع معدل الحديد لكل م³ ولكل م². حصر أولي مجاني.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,10 +27,6 @@
   <style>
     .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
     .calc-box h2{margin-top:0}
-    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-    .calc-grid label{display:block;font-size:.9rem;color:var(--muted)}
-    .calc-grid input,.calc-grid select{width:100%;margin-top:4px;padding:8px 10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit;font-size:1rem}
-    .calc-grid input:focus,.calc-grid select:focus{outline:none;border-color:var(--accent)}
     .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
     .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
     .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
@@ -41,10 +38,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل بتتحقق من كفاية التسليح؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. هي حصر للأسياخ المدخلة، مش تصميم."}}, {"@type": "Question", "name": "طول السيخ بيتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "بعد البلاطة ناقص الغطاء من الجانبين + الإضافة اللي تدخلها للثنيات والوصلات."}}, {"@type": "Question", "name": "الهالك افتراضي؟", "acceptedAnswer": {"@type": "Answer", "text": "قيمته خانة تقدر تغيرها، راجع القيمة المكتوبة قدامك قبل ما تعتمد النتيجة."}}]}</script>
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
       <a href="../../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -82,7 +85,19 @@
         </div>
         <button class="calc-btn" type="button" id="go">احسب</button>
         <div class="calc-result" id="out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="copy-res">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
       </section>
+      <div class="cta-bridge-card">
+        <h3>محتاج حصر كميات ومقايسة BOQ دقيقة لكل البلاطات والعناصر من اللوحات؟</h3>
+        <p>أرسل اللوحات والتفاصيل لتحديد النطاق والمدة والتكلفة كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D9%88%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20BOQ%20%D9%85%D9%86%20%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
       <section class="art-section">
         <h2>المعادلات والافتراضات</h2>
         <ul>
@@ -131,20 +146,30 @@
   }
   root.SlabCalc={slab:slab};
   if(typeof document==='undefined')return;
-  var names=['سفلي في اتجاه الطول','سفلي في اتجاه العرض','علوي في اتجاه الطول','علوي في اتجاه العرض'];
+  var names=['سفلي في اتجاه الطول','سفلي في اتجاه العرض','علوي في اتجاه الطول','علوي في اتجاه العرض'], lastText='';
   $('go').onclick=function(){
     var o=$('out'),L=num($('L').value),W=num($('W').value),T=num($('T').value),cv=num($('cv').value),ex=num($('ex').value),wa=num($('wa').value);
     var d=[num($('d1').value),num($('d2').value),num($('d3').value),num($('d4').value)],s=[num($('s1').value),num($('s2').value),num($('s3').value),num($('s4').value)];
-    if([L,W,T,cv,ex,wa].concat(d,s).some(isNaN)||L<=0||W<=0)return bad(o);
-    var r=slab(L,W,T,cv,ex,wa,d,s),h='';
-    r.layers.forEach(function(x,i){if(x.n>0)h+='<div>'+names[i]+': <b>'+f(x.n,0)+'</b> سيخ × '+f(x.len,2)+' م = '+f(x.kg,1)+' كجم</div>';});
+    if([L,W,T,cv,ex,wa].concat(d,s).some(isNaN)||L<=0||W<=0){lastText='';return bad(o);}
+    var r=slab(L,W,T,cv,ex,wa,d,s),h='',lines=[];
+    r.layers.forEach(function(x,i){if(x.n>0){var line=names[i]+': '+f(x.n,0)+' سيخ × '+f(x.len,2)+' م = '+f(x.kg,1)+' كجم';lines.push(line);h+='<div>'+names[i]+': <b>'+f(x.n,0)+'</b> سيخ × '+f(x.len,2)+' م = '+f(x.kg,1)+' كجم</div>';}});
     h+='<div>الوزن الصافي: <b>'+f(r.net,1)+' كجم</b></div><div class="big">الوزن مع الهالك: '+f(r.total,1)+' كجم ('+f(r.total/1000,3)+' طن)</div>';
     h+='<div>حجم الخرسانة: <b>'+f(r.vol,2)+' م³</b> · معدل الحديد: <b>'+f(r.perM3,0)+' كجم/م³</b> · <b>'+f(r.perM2,1)+' كجم/م²</b></div>';
     h+='<div class="calc-formula">عدد الأسياخ = ⌊(العرض − ٢×الغطاء) ÷ التباعد⌋ + ١ · وزن السيخ = القطر² ÷ ١٦٢ × الطول</div>';
     o.innerHTML=h;
+    lastText='حساب تسليح البلاطة ('+f(L,2)+' × '+f(W,2)+' م، سمك '+f(T,1)+' سم):\n'+lines.join('\n')+'\nالوزن الصافي: '+f(r.net,1)+' كجم\nالوزن مع الهالك ('+f(wa,1)+'%): '+f(r.total,1)+' كجم ('+f(r.total/1000,3)+' طن)\nحجم الخرسانة: '+f(r.vol,2)+' م³ | معدل الحديد: '+f(r.perM3,0)+' كجم/م³ ('+f(r.perM2,1)+' كجم/م²)';
+  };
+  $('copy-res').onclick=function(){
+    if(!lastText)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(function(){btn.textContent='نسخ النتيجة';btn.classList.remove('copied');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastText).then(done).catch(function(){var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();});
+    }else{var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
   };
   $('go').onclick();
 })(typeof window!=='undefined'?window:globalThis);
 </script>
+<script src="../../assets/nav.js" defer></script>
 </body>
 </html>

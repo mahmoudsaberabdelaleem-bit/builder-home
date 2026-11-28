@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="حاسبات هندسية مجانية للحصر والمستخلصات | المكتب الفني بالعربي">
   <meta name="twitter:description" content="كل الحاسبات الهندسية في مكان واحد: الخرسانة والحديد والبلوك، تسليح البلاطات، كميات التشطيبات، والمستخلص الجاري. مجانية وأونلاين.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,13 +27,6 @@
   <style>
     .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
     .calc-box h2{margin-top:0}
-    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-    .calc-grid label{display:block;font-size:.9rem;color:var(--muted)}
-    .calc-grid input,.calc-grid select{width:100%;margin-top:4px;padding:8px 10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit;font-size:1rem}
-    .calc-grid input:focus,.calc-grid select:focus{outline:none;border-color:var(--accent)}
-    .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
-    .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
-    .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
     .calc-btn{margin-top:14px;background:var(--accent);color:#0a0a0a;font-family:inherit;font-weight:700;border:none;border-radius:24px;padding:8px 26px;cursor:pointer;font-size:1rem}
   </style>
     <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
@@ -40,10 +34,16 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../">الرئيسية</a><a href="../tools/">الحاسبات</a><a href="../prices/">الأسعار</a><a href="../articles/">المقالات</a><a href="../services/">الخدمات</a><a href="../about/">عن المهندس</a>
+      <a href="../">الرئيسية</a>
+      <a href="../tools/">الحاسبات</a>
+      <a href="../prices/">الأسعار</a>
+      <a href="../articles/">المقالات</a>
+      <a href="../services/">الخدمات</a>
+      <a href="../about/">عن المهندس</a>
       <a href="../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -93,9 +93,14 @@
         <div class="key-note">النتائج تقديرية للحصر الأولي والتسعير فقط، ولا تغني عن الحصر التفصيلي من اللوحات ولا عن حساب المهندس المسؤول. راجع مواصفات المشروع وعقده، والكود المصري لتصميم وتنفيذ المنشآت الخرسانية (ECP 203) عند التصميم.</div>
         <p><a href="../articles/">كل المقالات</a> · <a href="../articles/concrete-steel-quantities/">إزاي تحسب كميات الخرسانة والحديد من اللوحات</a> · <a href="../articles/what-is-boq/">ما هو BOQ</a></p>
       </section>
-      <div class="art-cta">
-        <p>محتاج حصر كميات أو مقايسة لمشروعك؟</p>
-        <a class="cta-button" href="../contact/">تواصل معنا</a>
+      <div class="cta-bridge-card" data-funnel="1">
+        <h3>محتاج حصر كميات أو مقايسة BOQ كاملة من اللوحات؟</h3>
+        <p>ابعتلي تفاصيل المشروع واللوحات المتاحة، وهحددلك النطاق والمدة والتكلفة كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D9%88%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20BOQ%20%D9%85%D9%86%20%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">اطلب حصر كميات عبر واتساب</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../services/quantity-surveying/">خدمة حصر الكميات والمقايسات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--text)" href="../services/">كل الخدمات</a>
+        </div>
       </div>
     </article>
   </main>
@@ -103,5 +108,6 @@
     <p>&copy; 2026 المكتب الفني بالعربي. جميع الحقوق محفوظة.</p>
     <p class="footer-links"><a href="../tools/">الحاسبات</a> · <a href="../prices/">الأسعار</a> · <a href="../services/">الخدمات</a> · <a href="../about/">عن المهندس</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">شروط الاستخدام</a> · <a href="../contact/">تواصل</a></p>
   </footer>
+  <script src="../assets/nav.js" defer></script>
 </body>
 </html>

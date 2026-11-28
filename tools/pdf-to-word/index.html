@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="تحويل PDF إلى Word أونلاين مجانًا">
   <meta name="twitter:description" content="حوّل ملف PDF اللي فيه نص إلى Word (docx) داخل المتصفح بدون رفع الملف لأي سيرفر. يدعم العربي والإنجليزي والجداول البسيطة، مع توضيح حدود الأداة.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,13 +27,8 @@
   <style>
     .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
     .calc-box h2{margin-top:0}
-    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-    .calc-grid label{display:block;font-size:.9rem;color:var(--muted)}
-    .calc-grid input,.calc-grid select{width:100%;margin-top:4px;padding:8px 10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit;font-size:1rem}
-    .calc-grid input:focus,.calc-grid select:focus{outline:none;border-color:var(--accent)}
     .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
     .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
-    .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
     .calc-btn{margin-top:14px;background:var(--accent);color:#0a0a0a;font-family:inherit;font-weight:700;border:none;border-radius:24px;padding:8px 26px;cursor:pointer;font-size:1rem}
   </style>
     <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
@@ -40,10 +36,16 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
       <a href="../../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -58,11 +60,24 @@
       <section class="calc-box" id="conv">
         <h2>تحويل PDF إلى Word (.docx)</h2>
         <p>اختار ملف PDF من جهازك. التحويل بيتم كله جوه المتصفح بتاعك، والملف مش بيتبعت لأي سيرفر.</p>
-        <label class="calc-grid" style="display:block"><input id="file" type="file" accept="application/pdf,.pdf"></label>
+        <label class="file-dropzone" id="dropzone" for="file">
+          <input id="file" class="file-dropzone-input" type="file" accept="application/pdf,.pdf">
+          <span class="file-dropzone-title">اختر ملف PDF من جهازك أو اسحبه هنا</span>
+          <span class="file-dropzone-hint">ملفات PDF تحتوي على نص (بحد أقصى 60 ميجا)</span>
+          <span class="file-dropzone-name" id="file-name">لم يتم اختيار ملف بعد</span>
+        </label>
         <button class="calc-btn" type="button" id="go">حوّل الملف</button>
         <div class="calc-result" id="out" aria-live="polite">لسه ما اخترتش ملف.</div>
         <p><a id="dl" class="calc-btn" style="display:none;text-decoration:none" href="#">تحميل الملف الناتج</a></p>
       </section>
+      <div class="cta-bridge-card">
+        <h3>محتاج صياغة أو مراجعة مقايسة أو حصر كميات مشروعك؟</h3>
+        <p>ابعتلي تفاصيل المشروع واللوحات لتحديد النطاق والمدة والتكلفة كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات والمقايسات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D9%88%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20BOQ." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
       <section class="art-section">
         <h2>قبل ما تستخدمها: حدود الأداة بصراحة</h2>
         <ul>
@@ -259,7 +274,25 @@
 (function(){
   var C=window.PdfCore,KIND="word";
   function $(i){return document.getElementById(i);}
-  var out=$('out'),dl=$('dl'),url=null;
+  var out=$('out'),dl=$('dl'),dz=$('dropzone'),fn=$('file-name'),fi=$('file'),url=null;
+  function showFileName(f){
+    if(!fn)return;
+    if(!f){fn.textContent='لم يتم اختيار ملف بعد';return;}
+    var kb=Math.max(1,Math.round(f.size/1024));
+    fn.textContent='الملف المختار: '+f.name+' ('+(kb>=1024?(kb/1024).toFixed(1)+' ميجا':kb+' ك.ب')+')';
+  }
+  if(fi)fi.addEventListener('change',function(){showFileName(this.files&&this.files[0]);});
+  if(dz){
+    dz.addEventListener('dragover',function(e){e.preventDefault();dz.classList.add('is-dragover');});
+    dz.addEventListener('dragleave',function(){dz.classList.remove('is-dragover');});
+    dz.addEventListener('drop',function(e){
+      e.preventDefault();dz.classList.remove('is-dragover');
+      if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files.length&&fi){
+        try{var dt=new DataTransfer();dt.items.add(e.dataTransfer.files[0]);fi.files=dt.files;}catch(err){}
+        showFileName(e.dataTransfer.files[0]);
+      }
+    });
+  }
   pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
   $('go').onclick=async function(){
     var f=$('file').files[0];
@@ -298,5 +331,6 @@
 })();
 
 </script>
+<script src="../../assets/nav.js" defer></script>
 </body>
 </html>

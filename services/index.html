@@ -16,11 +16,28 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="الخدمات الهندسية: حصر كميات وشوب دروينج | المكتب الفني بالعربي">
   <meta name="twitter:description" content="حصر كميات ورسومات تنفيذية واستشارات فنية وتصميم إنشائي من م. محمود صابر، بنطاق وسعر ومدة متفق عليهم كتابيًا قبل البدء.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .pricing-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
+    .pricing-box ul{margin:10px 22px 0}
+    .qb-card{background:linear-gradient(160deg,#1f1f1f,#171717);border:1px solid #2a2a2a;border-radius:12px;padding:22px;margin:28px 0}
+    .qb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0;align-items:end}
+    .qb-field{display:flex;flex-direction:column;gap:6px}
+    .qb-field label{font-size:.9rem;font-weight:700;color:#e8e8e8}
+    .qb-field input,.qb-field select{background:#121214;border:1px solid #303036;border-radius:8px;color:#f4f4f4;padding:10px 12px;font-family:inherit;font-size:.95rem;width:100%;min-height:42px}
+    .qb-field input:focus,.qb-field select:focus{border-color:#d4af37;outline:none}
+    .qb-preview{background:#101012;border:1px solid #2d2d32;border-radius:8px;padding:14px;font-family:inherit;font-size:.9rem;line-height:1.8;white-space:pre-wrap;color:#e5e5e5;margin:14px 0}
+    .qb-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .qb-copy{background:transparent;border:1px solid var(--accent);color:var(--accent);border-radius:24px;padding:10px 22px;font-family:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+    .qb-copy:hover{background:rgba(212,175,55,.12)}
+    .qb-form-link{color:var(--accent);font-size:.95rem;font-weight:700;padding:6px 4px}
+    .qb-status{font-size:.85rem;color:#7fd48b;min-height:1.4em;margin-top:8px}
+  </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "الخدمات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/services/"}]}]}</script>
   <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
   <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
@@ -29,10 +46,16 @@
 </head>
 <body>
 
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../">الرئيسية</a><a href="../tools/">الحاسبات</a><a href="../prices/">الأسعار</a><a href="../articles/">المقالات</a><a href="../services/">الخدمات</a><a href="../about/">عن المهندس</a>
+      <a href="../">الرئيسية</a>
+      <a href="../tools/">الحاسبات</a>
+      <a href="../prices/">الأسعار</a>
+      <a href="../articles/">المقالات</a>
+      <a href="../services/">الخدمات</a>
+      <a href="../about/">عن المهندس</a>
       <a href="../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -41,8 +64,37 @@
     <article>
       <header class="art-header"><span class="art-keyword">الخدمات</span><h1>الخدمات الهندسية</h1><p class="art-intro">أنا م. محمود صابر. بنفذ الخدمات دي بنفسي، وبتتفق معاك كتابيًا على النطاق والتسليمات والمدة قبل ما أبدأ.</p></header>
       <section class="art-section"><ul><li><a href="quantity-surveying/"><strong>حصر الكميات وتفصيل الأسعار</strong></a>: بحصر كميات مشروعك من اللوحات وبسلمك جدول كميات Excel منظم، مع مذكرة أسعار تفصيلية لكل بند.</li><li><a href="shop-drawings/"><strong>الرسومات التنفيذية (Shop Drawings)</strong></a>: بجهز لك لوحات تنفيذية مفصلة بعد التنسيق بين اللوحات، عشان التنفيذ يمشي على أساس واضح.</li><li><a href="consultation/"><strong>الاستشارة الفنية</strong></a>: براجع مستندات مشروعك أو مشكلتك الفنية، وبسلمك ملخص مكتوب بالملاحظات والتوصيات.</li><li><a href="structural-design/"><strong>التصميم الإنشائي</strong></a>: بجهز لوحات ومذكرة حسابية للعناصر الإنشائية، بملفات تقدر تعدلها وتطبعها.</li></ul>
-      <h2>إزاي بنشتغل</h2><ol><li>ابعت تفاصيل مشروعك: لوحات أو وصف للمطلوب.</li><li>نتفق كتابيًا على النطاق والسعر والمدة.</li><li>أنفذ وأسلمك الملفات المتفق عليها كاملة، وتراجعها وتسأل عن أي بند.</li></ol></section>
-      <div class="art-cta"><p>جاهز تبدأ؟ ابعتلي تفاصيل مشروعك على واتساب وأحدد لك النطاق والتكلفة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر</a></div>
+      <h2>إزاي بنشتغل</h2><ol><li>ابعت تفاصيل مشروعك: لوحات أو وصف للمطلوب.</li><li>نتفق كتابيًا على النطاق والسعر والمدة.</li><li>أنفذ وأسلمك الملفات المتفق عليها كاملة، وتراجعها وتسأل عن أي بند.</li></ol>
+      <h2>كيف يتم تسعير الخدمة؟</h2>
+      <div class="pricing-box">
+        <p>لا يوجد سعر موحّد ثابت لأن كل مشروع يختلف في حجمه وتفاصيله. بعد مراجعة ملفاتك، يتحدد السعر والمدة كتابيًا بناءً على 4 عوامل واضحة:</p>
+        <ul>
+          <li><strong>نوع الخدمة ونطاق العمل:</strong> حصر كميات فقط أم مع تحليل أسعار، لوحات تنفيذية، استشارة مراجعة، أو تصميم إنشائي كامل.</li>
+          <li><strong>مساحة المشروع وعدد الأدوار:</strong> فيلا سكنية أو وحدة تختلف عن عمارة متعددة الأدوار أو مشروع تجاري/إداري.</li>
+          <li><strong>عدد اللوحات والبنود ومستوى التفصيل:</strong> مدى اكتمال اللوحات المعمارية والإنشائية والتشطيبات المطلوب حصرها أو تفصيلها.</li>
+          <li><strong>الجدول الزمني المطلوب:</strong> المدة المتفق عليها للتسليم والمراجعة.</li>
+        </ul>
+      </div>
+      </section>
+      <section class="qb-card panel" id="quote-builder">
+        <h2>مُجهّز طلب عرض سعر سريع</h2>
+        <p>املأ البيانات الأساسية لتجهيز طلب منظم تقدر تبعته على واتساب، أو تنسخه فورًا لبريد الشركة / المشتريات، أو تبعته من نموذج الموقع بدون واتساب.</p>
+        <div class="qb-grid">
+          <div class="qb-field field-col"><label for="qb-service">الخدمة المطلوبة</label><select id="qb-service"><option value="حصر كميات وتفصيل الأسعار">حصر كميات وتفصيل الأسعار</option><option value="الرسومات التنفيذية (Shop Drawings)">الرسومات التنفيذية (Shop Drawings)</option><option value="استشارة فنية">استشارة فنية</option><option value="التصميم الإنشائي">التصميم الإنشائي</option></select></div>
+          <div class="qb-field field-col"><label for="qb-project">نوع المشروع</label><select id="qb-project"><option value="فيلا سكنية">فيلا سكنية</option><option value="عمارة / مبنى سكني">عمارة / مبنى سكني</option><option value="مبنى إداري / تجاري">مبنى إداري / تجاري</option><option value="مشروع مقاولات / بنية تحتية">مشروع مقاولات / بنية تحتية</option><option value="أخرى">أخرى</option></select></div>
+          <div class="qb-field"><label for="qb-area">المساحة التقريبية / الأدوار</label><input id="qb-area" type="text" placeholder="مثال: 350 م² - دورين"></div>
+          <div class="qb-field"><label for="qb-location">الموقع / المدينة</label><input id="qb-location" type="text" placeholder="مثال: القاهرة الجديدة / الرياض"></div>
+          <div class="qb-field field-col"><label for="qb-drawings">الملفات المتاحة</label><select id="qb-drawings"><option value="لوحات PDF و DWG معًا">لوحات PDF و DWG معًا</option><option value="لوحات PDF">لوحات PDF</option><option value="ملفات أوتوكاد DWG">ملفات أوتوكاد DWG</option><option value="مقايسة / ملف Excel">مقايسة / ملف Excel</option><option value="وصف مبدئي بدون لوحات">وصف مبدئي بدون لوحات</option></select></div>
+          <div class="qb-field"><label for="qb-deliverables">المخرجات والمدة المطلوبة</label><input id="qb-deliverables" type="text" placeholder="مثال: جدول كميات Excel خلال أسبوع"></div>
+        </div>
+        <pre class="qb-preview" id="qb-preview" aria-live="polite"></pre>
+        <div class="qb-actions">
+          <a class="cta-button" id="qb-wa" href="https://wa.me/201069609878" target="_blank" rel="noopener">إرسال عبر واتساب</a>
+          <button type="button" class="qb-copy" id="qb-copy">نسخ الطلب بصيغة رسمية</button>
+          <a class="qb-form-link" id="qb-contact-link" href="../contact/#contact-form">إرسال عبر نموذج الموقع (بدون واتساب) ←</a>
+        </div>
+        <p class="qb-status" id="qb-status" role="status" aria-live="polite"></p>
+      </section>
       <div class="ad-slot" aria-hidden="true"></div>
     </article>
   </main>
@@ -51,5 +103,33 @@
     <p>&copy; 2026 المكتب الفني بالعربي. جميع الحقوق محفوظة.</p>
     <p class="footer-links"><a href="../tools/">الحاسبات</a> · <a href="../prices/">الأسعار</a> · <a href="../services/">الخدمات</a> · <a href="../about/">عن المهندس</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">شروط الاستخدام</a> · <a href="../contact/">تواصل</a></p>
   </footer>
+  <script>
+  (function(){
+    var s=document.getElementById('qb-service'),p=document.getElementById('qb-project'),a=document.getElementById('qb-area'),l=document.getElementById('qb-location'),d=document.getElementById('qb-drawings'),dl=document.getElementById('qb-deliverables');
+    var prev=document.getElementById('qb-preview'),wa=document.getElementById('qb-wa'),cp=document.getElementById('qb-copy'),cf=document.getElementById('qb-contact-link'),st=document.getElementById('qb-status');
+    function build(){
+      var txt='السلام عليكم م. محمود صابر،\nأرغب في طلب عرض سعر للخدمة التالية:\n- الخدمة المطلوبة: '+s.value+'\n- نوع المشروع: '+p.value+'\n- المساحة / الحجم: '+(a.value.trim()||'غير محددة بعد')+'\n- الموقع: '+(l.value.trim()||'غير محدد بعد')+'\n- الملفات المتاحة: '+d.value+'\n- المخرجات والمدة المطلوبة: '+(dl.value.trim()||'حسب الاتفاق');
+      prev.textContent=txt;
+      wa.href='https://wa.me/201069609878?text='+encodeURIComponent(txt);
+      var map={'حصر كميات وتفصيل الأسعار':'حصر كميات وتفصيل الأسعار','الرسومات التنفيذية (Shop Drawings)':'رسومات تنفيذية (شوب دروينج)','استشارة فنية':'استشارة فنية','التصميم الإنشائي':'التصميم الإنشائي'};
+      cf.href='../contact/?service='+encodeURIComponent(map[s.value]||s.value)+'&msg='+encodeURIComponent(txt)+'#contact-form';
+      return txt;
+    }
+    [s,p,a,l,d,dl].forEach(function(el){el.addEventListener('input',build);el.addEventListener('change',build);});
+    cp.addEventListener('click',function(){
+      var txt=build();
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){st.textContent='تم نسخ الطلب بصيغة رسمية — يمكنك لصقه في البريد أو مستند المشتريات.';}).catch(fallback);
+      }else{fallback();}
+      function fallback(){
+        var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');st.textContent='تم نسخ الطلب بصيغة رسمية.';}catch(e){st.textContent='حدد النص أعلاه وانسخه يدويًا.';}
+        document.body.removeChild(ta);
+      }
+    });
+    build();
+  })();
+  </script>
+  <script src="../assets/nav.js" defer></script>
 </body>
 </html>

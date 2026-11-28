@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="تواصل معايا | المكتب الفني بالعربي">
   <meta name="twitter:description" content="تواصل مع المكتب الفني بالعربي للاستفسارات الهندسية وخدمات المقايسات والرسومات التنفيذية وحصر الكميات.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,6 +33,9 @@
         #lead-form .form-note{font-size:.85rem;color:#aaa;margin-top:12px;line-height:1.7}
         #lead-form button{cursor:pointer;border:none;font-size:1rem;margin-top:6px}
         #lead-form button[disabled]{opacity:.6;cursor:default}
+        #lead-form .cf-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:6px}
+        #lead-form .cf-copy-btn{background:transparent;border:1px solid #d4af37;color:#d4af37;border-radius:24px;padding:10px 22px;font-family:inherit;font-weight:700;font-size:.95rem;cursor:pointer;margin-top:6px}
+        #lead-form .cf-copy-btn:hover{background:rgba(212,175,55,.12)}
         #lead-form .fg-credit{font-size:.75rem;margin-top:14px;text-align:left}
         #lead-form .fg-credit a{color:#777}
       </style>
@@ -41,10 +45,16 @@
 </head>
 <body>
 
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../">الرئيسية</a><a href="../tools/">الحاسبات</a><a href="../prices/">الأسعار</a><a href="../articles/">المقالات</a><a href="../services/">الخدمات</a><a href="../about/">عن المهندس</a>
+      <a href="../">الرئيسية</a>
+      <a href="../tools/">الحاسبات</a>
+      <a href="../prices/">الأسعار</a>
+      <a href="../articles/">المقالات</a>
+      <a href="../services/">الخدمات</a>
+      <a href="../about/">عن المهندس</a>
       <a href="../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -60,37 +70,42 @@
         <p>برد على الرسائل في أقرب وقت خلال ساعات العمل. لو بتسأل عن خدمة، اذكر نوع المشروع والمساحة والموقع واللوحات المتاحة والمدة المطلوبة عشان أرد عليك برد عملي.</p>
       </section>
       <section class="art-section" id="contact-form">
-        <h2>أو اترك رسالتك هنا</h2>
-        <p>املأ النموذج وهيوصلني طلبك مباشرة، وأرد عليك في أقرب وقت خلال ساعات العمل.</p>
+        <h2>أو ابعت طلبك هنا (بدون واتساب)</h2>
+        <p>مناسب للشركات وفرق المشتريات أو لو بتفضّل المراسلة عبر الموقع: املأ النموذج وهيوصلني طلبك مباشرة، وأرد عليك في أقرب وقت خلال ساعات العمل، أو استخدم زر النسخ لتجهيز طلب رسمي لمراسلاتك.</p>
         <form id="lead-form" action="https://formgong.com/submit" method="POST" novalidate>
           <input type="hidden" name="access_key" value="fk_syqSuGwzmtLFWrBxEQv6M6PA">
           <input type="hidden" name="_lang" value="ar">
           <div class="form-row">
-            <label for="cf-name">الاسم</label>
+            <label for="cf-name">الاسم / الشركة</label>
             <input id="cf-name" name="الاسم" type="text" required autocomplete="name">
           </div>
           <div class="form-row">
-            <label for="cf-phone">رقم التليفون / واتساب</label>
+            <label for="cf-phone">رقم التليفون / وسيلة الرد المفضلة</label>
             <input id="cf-phone" name="التليفون" type="tel" required autocomplete="tel" inputmode="tel" dir="ltr">
           </div>
           <div class="form-row">
             <label for="cf-type">نوع الخدمة</label>
-            <select id="cf-type" name="نوع الخدمة">
-              <option>مقايسة / حصر كميات</option>
+            <select id="cf-type" name="نوع الخدمة" class="calc-select">
+              <option>حصر كميات وتفصيل الأسعار</option>
               <option>رسومات تنفيذية (شوب دروينج)</option>
+              <option>استشارة فنية</option>
+              <option>التصميم الإنشائي</option>
               <option>مستخلص جارٍ أو ختامي</option>
               <option>ملاحظة على محتوى الموقع</option>
               <option>أخرى</option>
             </select>
           </div>
           <div class="form-row">
-            <label for="cf-msg">رسالتك</label>
-            <textarea id="cf-msg" name="الرسالة" rows="4" required placeholder="نوع المشروع وموقعه والمطلوب بالتحديد"></textarea>
+            <label for="cf-msg">تفاصيل المشروع / رسالتك</label>
+            <textarea id="cf-msg" name="الرسالة" rows="5" required placeholder="نوع المشروع، المساحة التقريبية، الموقع، اللوحات المتاحة، والمدة المطلوبة"></textarea>
           </div>
           <div aria-hidden="true" style="position:absolute;inset-inline-start:0;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><input name="botcheck" tabindex="-1" autocomplete="off"></div>
-          <button class="cta-button" type="submit" id="cf-submit">إرسال الطلب</button>
+          <div class="cf-actions">
+            <button class="cta-button" type="submit" id="cf-submit">إرسال الطلب</button>
+            <button class="cf-copy-btn" type="button" id="cf-copy">نسخ نص الطلب بصيغة رسمية</button>
+          </div>
           <p class="fg-credit"><a href="https://formgong.com/en/?ref=badge&amp;utm_source=badge&amp;utm_medium=form&amp;utm_campaign=designer" target="_blank" rel="noopener">Form by Formgong</a></p>
-          <p class="form-note">بضغط «إرسال الطلب»، بياناتك تُرسل مباشرة لتيليجرام م. محمود صابر صابر عبر خدمة Formgong، وتُحفظ لديهم حتى 30 يومًا، ولا تُستخدم لأي غرض آخر ولا تُشارك مع أي طرف ثالث. <a href="../privacy/">سياسة الخصوصية</a>.</p>
+          <p class="form-note">بضغط «إرسال الطلب»، بياناتك تُرسل مباشرة لتيليجرام م. محمود صابر عبر خدمة Formgong، وتُحفظ لديهم حتى 30 يومًا، ولا تُستخدم لأي غرض آخر ولا تُشارك مع أي طرف ثالث. <a href="../privacy/">سياسة الخصوصية</a>.</p>
           <p class="form-note" id="cf-status" role="status" aria-live="polite"></p>
         </form>
       </section>
@@ -105,7 +120,45 @@
 (function(){
   var form = document.getElementById('lead-form');
   var btn = document.getElementById('cf-submit');
+  var copyBtn = document.getElementById('cf-copy');
   var status = document.getElementById('cf-status');
+  var sel = document.getElementById('cf-type');
+  var msgEl = document.getElementById('cf-msg');
+  var nameEl = document.getElementById('cf-name');
+  var phoneEl = document.getElementById('cf-phone');
+  try {
+    var params = new URLSearchParams(window.location.search);
+    var svc = params.get('service');
+    var msg = params.get('msg');
+    if (svc && sel) {
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value === svc || sel.options[i].text === svc) { sel.selectedIndex = i; break; }
+      }
+    }
+    if (msg && msgEl && !msgEl.value) { msgEl.value = msg; }
+  } catch(e) {}
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var txt = 'طلب خدمة هندسية — المكتب الفني بالعربي\n'
+        + '- الاسم / الشركة: ' + (nameEl.value.trim() || 'غير محدد') + '\n'
+        + '- وسيلة التواصل: ' + (phoneEl.value.trim() || 'غير محددة') + '\n'
+        + '- نوع الخدمة: ' + sel.value + '\n'
+        + '- التفاصيل:\n' + (msgEl.value.trim() || 'غير محددة');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function(){
+          status.textContent = 'تم نسخ نص الطلب بصيغة رسمية.';
+        }).catch(fallbackCopy);
+      } else { fallbackCopy(); }
+      function fallbackCopy(){
+        var ta = document.createElement('textarea');
+        ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); status.textContent = 'تم نسخ نص الطلب بصيغة رسمية.'; }
+        catch(err) { status.textContent = 'تعذر النسخ التلقائي — حدد النص وانسخه يدويًا.'; }
+        document.body.removeChild(ta);
+      }
+    });
+  }
   form.addEventListener('submit', function(e){
     e.preventDefault();
     if (form.botcheck && form.botcheck.value) { return; }
@@ -124,5 +177,6 @@
   });
 })();
 </script>
+<script src="../assets/nav.js" defer></script>
 </body>
 </html>

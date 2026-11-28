@@ -8,7 +8,7 @@ pages=[]
 for dp,dn,fn in os.walk("."):
     if ".git" in dp:continue
     for f in fn:
-        p=os.path.join(dp,f)[2:]
+        p=os.path.join(dp,f)[2:].replace(os.sep,"/")
         if f.endswith((".html",".xml",".txt",".json",".js")) and p not in("site.config.json",) and not p.startswith("data/"):
             s=open(p,encoding="utf-8",errors="ignore").read()
             if old!=new and old in s:open(p,"w",encoding="utf-8").write(s.replace(old,new))

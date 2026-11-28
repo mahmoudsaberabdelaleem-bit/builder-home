@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="حاسبة حديد التسليح لكل عنصر خرساني">
   <meta name="twitter:description" content="احسب كمية حديد التسليح بالكيلو لكل عنصر خرساني (قاعدة، عمود، كمرة، بلاطة) مع معدل كجم/م³، وسطر جاهز لمنطوق بند الخرسانة في المقايسة.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,10 +27,6 @@
   <style>
     .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
     .calc-box h2{margin-top:0}
-    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-    .calc-grid label{display:block;font-size:.9rem;color:var(--muted)}
-    .calc-grid input,.calc-grid select{width:100%;margin-top:4px;padding:8px 10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit;font-size:1rem}
-    .calc-grid input:focus,.calc-grid select:focus{outline:none;border-color:var(--accent)}
     .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
     .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
     .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
@@ -41,10 +38,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إزاي بتتحسب الكانات؟", "acceptedAnswer": {"@type": "Answer", "text": "العدد = الطول ÷ التباعد + 1 مقربًا لأسفل، وطول الكانة = 2 × (العرض − 2 × الغطاء + العمق − 2 × الغطاء) + إضافة الأكواع."}}, {"@type": "Question", "name": "الهالك بيتحسب؟", "acceptedAnswer": {"@type": "Answer", "text": "صفر افتراضيًا. زوده لو تسعيرك يشمله."}}, {"@type": "Question", "name": "الأرقام من فين؟", "acceptedAnswer": {"@type": "Answer", "text": "من مدخلاتك أنت، والنتيجة تقديرية للحصر الأولي."}}]}</script>
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
       <a href="../../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -75,11 +78,23 @@
         <button class="calc-btn" type="button" id="add">+ أضف صف</button>
         <button class="calc-btn" type="button" id="go">احسب</button>
         <div class="calc-result" id="out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="copy-res">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
         <label style="display:block;margin-top:14px;color:var(--muted)">سطر جاهز للنسخ في منطوق البند
           <textarea id="boq" readonly rows="4" style="width:100%;margin-top:6px;padding:10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit"></textarea>
         </label>
         <button class="calc-btn" type="button" id="copy">انسخ السطر</button>
       </section>
+      <div class="cta-bridge-card">
+        <h3>محتاج حصر حديد وكميات BOQ كاملة أو رسومات تنفيذية من اللوحات؟</h3>
+        <p>ابعتلي تفاصيل المشروع واللوحات لتحديد النطاق والمدة والتكلفة كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات والمقايسات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%88%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20BOQ%20%D9%85%D9%86%20%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
       <section class="art-section">
         <h2>المعادلات والافتراضات</h2>
         <ul>
@@ -98,7 +113,7 @@
         <a class="cta-button" href="../../contact/">تواصل معنا</a>
       </div>
     </article>
-        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط: عمود 0.30 × 0.50 م وارتفاعه 3 م = 0.45 م³. 8 أسياخ قطر 16 مم، طول كل سيخ 3 م + 0.4 م إضافة أسياخ انتظار = وزن المتر 16² ÷ 162 = 1.58 كجم/م، فالوزن = 42.98 كجم. المعدل للأسياخ الرئيسية فقط = 42.98 ÷ 0.45 = 95.5 كجم/م³ (من غير الكانات).</p>
+        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط: عمود <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">0.30 × 0.50</span> م وارتفاعه 3 م = 0.45 م³. 8 أسياخ قطر 16 مم، طول كل سيخ 3 م + 0.4 م إضافة أسياخ انتظار = وزن المتر <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">16² ÷ 162 = 1.58</span> كجم/م، فالوزن = 42.98 كجم. المعدل للأسياخ الرئيسية فقط = <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">42.98 ÷ 0.45 = 95.5</span> كجم/م³ (من غير الكانات).</p>
       <h2>أخطاء شائعة</h2><ul><li>مقارنة معدل الحديد بكود. المعدل مرجع للمقارنة السريعة مش حد مطلوب.</li><li>حساب الأسياخ الرئيسية بدون الإضافة المطلوبة للثنيات والوصلات.</li><li>اعتبار إن الحاسبة بتصمم أو بتتحقق من كفاية التسليح. هي حصر بس.</li></ul>
       <h2>أسئلة شائعة</h2><h3>إزاي بتتحسب الكانات؟</h3><p>العدد = الطول ÷ التباعد + 1 مقربًا لأسفل، وطول الكانة = 2 × (العرض − 2 × الغطاء + العمق − 2 × الغطاء) + إضافة الأكواع.</p><h3>الهالك بيتحسب؟</h3><p>صفر افتراضيًا. زوده لو تسعيرك يشمله.</p><h3>الأرقام من فين؟</h3><p>من مدخلاتك أنت، والنتيجة تقديرية للحصر الأولي.</p></section>
       <div class="art-cta" data-funnel="1"><p>محتاج الرسومات التنفيذية لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20Shop%20Drawings.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor" href="../../services/shop-drawings/">تفاصيل الخدمة</a></div>
@@ -181,19 +196,34 @@
   }
   $('type').onchange=function(){applyType();$('go').onclick();};
   $('add').onclick=function(){$('rows').insertAdjacentHTML('beforeend',rowHtml(['صف جديد','main',12,2,3,0]));bindRows();};
+  var lastSummary='';
   $('go').onclick=function(){
     var o=$('out'),p=read();
-    if(!p){o.innerHTML='أدخل أرقامًا صحيحة (صفر أو أكبر، وعدد العناصر ١ على الأقل).';return;}
-    var r=calc(p),h='';
-    r.rows.forEach(function(x){h+='<div>'+x.name+': قطر '+f(x.d,0)+' مم × '+f(x.cnt,0)+(x.t==='stir'?' كانة':' سيخ')+' × '+f(x.len,2)+' م = <b>'+f(x.kg,1)+' كجم</b></div>';});
+    if(!p){lastSummary='';o.innerHTML='أدخل أرقامًا صحيحة (صفر أو أكبر، وعدد العناصر ١ على الأقل).';return;}
+    var r=calc(p),h='',lines=[];
+    r.rows.forEach(function(x){
+      var line=x.name+': قطر '+f(x.d,0)+' مم × '+f(x.cnt,0)+(x.t==='stir'?' كانة':' سيخ')+' × '+f(x.len,2)+' م = '+f(x.kg,1)+' كجم';
+      lines.push(line);
+      h+='<div>'+x.name+': قطر '+f(x.d,0)+' مم × '+f(x.cnt,0)+(x.t==='stir'?' كانة':' سيخ')+' × '+f(x.len,2)+' م = <b>'+f(x.kg,1)+' كجم</b></div>';
+    });
     h+='<div>حجم خرسانة العنصر الواحد: <b>'+f(r.vol,3)+' م³</b></div><div>حديد العنصر الواحد (صافي): <b>'+f(r.net,1)+' كجم</b></div>';
     h+='<div class="big">معدل الحديد: '+f(r.rate,0)+' كجم/م³ · الإجمالي لـ '+f(p.n,0)+' عنصر: '+f(r.total,0)+' كجم ('+f(r.total/1000,3)+' طن)</div>';
     h+='<div class="calc-formula">الوزن = القطر² ÷ ١٦٢ × الطول × العدد · المعدل = الحديد ÷ حجم الخرسانة</div>';
     o.innerHTML=h;$('boq').value=boqLine($('type').value,p,r);
+    lastSummary='حساب حديد '+NAMES[$('type').value]+' (العدد: '+f(p.n,0)+'):\n'+lines.join('\n')+'\nحجم خرسانة العنصر: '+f(r.vol,3)+' م³\nمعدل الحديد: '+f(r.rate,0)+' كجم/م³\nالإجمالي: '+f(r.total,0)+' كجم ('+f(r.total/1000,3)+' طن)';
+  };
+  $('copy-res').onclick=function(){
+    if(!lastSummary)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(function(){btn.textContent='نسخ النتيجة';btn.classList.remove('copied');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastSummary).then(done).catch(function(){var ta=document.createElement('textarea');ta.value=lastSummary;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();});
+    }else{var ta=document.createElement('textarea');ta.value=lastSummary;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
   };
   $('copy').onclick=function(){var t=$('boq');t.select();try{navigator.clipboard.writeText(t.value);}catch(e){document.execCommand('copy');}this.textContent='تم النسخ';var b=this;setTimeout(function(){b.textContent='انسخ السطر';},1500);};
   applyType();$('go').onclick();
 })(typeof window!=='undefined'?window:globalThis);
 </script>
+<script src="../../assets/nav.js" defer></script>
 </body>
 </html>

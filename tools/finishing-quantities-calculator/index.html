@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="حاسبة كميات المحارة والبلاط والدهان">
   <meta name="twitter:description" content="احسب مساحة المحارة وعدد البلاط والكراتين وكمية الدهان باللتر من أبعاد الغرفة والفتحات ونسبة الهالك. حصر أولي مجاني.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,10 +27,6 @@
   <style>
     .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
     .calc-box h2{margin-top:0}
-    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-    .calc-grid label{display:block;font-size:.9rem;color:var(--muted)}
-    .calc-grid input,.calc-grid select{width:100%;margin-top:4px;padding:8px 10px;background:#0a0a0a;color:var(--text);border:1px solid #444;border-radius:8px;font-family:inherit;font-size:1rem}
-    .calc-grid input:focus,.calc-grid select:focus{outline:none;border-color:var(--accent)}
     .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
     .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
     .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
@@ -41,10 +38,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إزاي بتتحسب المحارة؟", "acceptedAnswer": {"@type": "Answer", "text": "مساحة الحوائط (+ السقف لو اخترت) × عدد الغرف، وحجم المونة = المساحة × السمك × (1 + الهالك)."}}, {"@type": "Question", "name": "ليه مفيش أكياس أسمنت ورمل مباشرة؟", "acceptedAnswer": {"@type": "Answer", "text": "التحويل بيعتمد على نسبة الخلط في مواصفات مشروعك."}}, {"@type": "Question", "name": "الأرقام الافتراضية من كود؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. الهالك والتغطية والسمك قابلة للتعديل وليست قيمًا ثابتة من كود."}}]}</script>
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
     <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="site-nav-links">
-      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
       <a href="../../contact/" class="site-nav-cta">تواصل</a>
     </div>
   </nav>
@@ -87,7 +90,19 @@
         </div>
         <button class="calc-btn" type="button" id="go">احسب</button>
         <div class="calc-result" id="out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="copy-res">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
       </section>
+      <div class="cta-bridge-card">
+        <h3>محتاج حصر كميات ومقايسة تشطيبات كاملة من اللوحات؟</h3>
+        <p>أرسل اللوحات والتفاصيل لتجهيز جدول الكميات ومراجعة البنود كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA%20%D9%88%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20BOQ." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
       <section class="art-section">
         <h2>المعادلات والافتراضات</h2>
         <ul>
@@ -105,7 +120,7 @@
         <a class="cta-button" href="../../contact/">تواصل معنا</a>
       </div>
     </article>
-        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط: أرضية 20 م² وبلاط 60 × 60 سم (0.36 م²) = 55.56 بلاطة. مع هالك 10% = 61.11، تتقرب لأعلى إلى 62 بلاطة. لو الكرتونة 4 بلاطات تبقى 16 كرتونة.</p>
+        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط: أرضية 20 م² وبلاط <span dir="ltr" class="formula-ltr" style="unicode-bidi:isolate;display:inline-block">60 × 60</span> سم (0.36 م²) = 55.56 بلاطة. مع هالك 10% = 61.11، تتقرب لأعلى إلى 62 بلاطة. لو الكرتونة 4 بلاطات تبقى 16 كرتونة.</p>
       <h2>أخطاء شائعة</h2><ul><li>ترك الهالك صفر. الهالك قابل للتعديل، وغالبًا بتحتاج تزوده حسب نوع التركيب.</li><li>نسيان إن الحاسبة لا تحسب الوزرات.</li><li>اعتبار التغطية الافتراضية للدهان (10 م²/لتر) رقم مضمون. راجع ورقة بيانات المنتج.</li></ul>
       <h2>أسئلة شائعة</h2><h3>إزاي بتتحسب المحارة؟</h3><p>مساحة الحوائط (+ السقف لو اخترت) × عدد الغرف، وحجم المونة = المساحة × السمك × (1 + الهالك).</p><h3>ليه مفيش أكياس أسمنت ورمل مباشرة؟</h3><p>التحويل بيعتمد على نسبة الخلط في مواصفات مشروعك.</p><h3>الأرقام الافتراضية من كود؟</h3><p>لا. الهالك والتغطية والسمك قابلة للتعديل وليست قيمًا ثابتة من كود.</p></section>
       <div class="art-cta" data-funnel="1"><p>محتاج حصر الكميات لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor" href="../../services/quantity-surveying/">تفاصيل الخدمة</a></div>
@@ -132,19 +147,29 @@
   }
   root.FinCalc={fin:fin};
   if(typeof document==='undefined')return;
-  var ids=['fa','pr','ht','op','nr','pt','pc','pw','tl','tw','tp','tx','co','cl','pd'];
+  var ids=['fa','pr','ht','op','nr','pt','pc','pw','tl','tw','tp','tx','co','cl','pd'], lastText='';
   $('go').onclick=function(){
     var o=$('out'),p={};ids.forEach(function(k){p[k]=num($(k).value);});
-    if(ids.some(function(k){return isNaN(p[k]);})||p.tl<=0||p.tw<=0||p.tp<=0||p.cl<=0)return bad(o);
+    if(ids.some(function(k){return isNaN(p[k]);})||p.tl<=0||p.tw<=0||p.tp<=0||p.cl<=0){lastText='';return bad(o);}
     var r=fin(p);
     o.innerHTML='<div>مساحة الحوائط الصافية: <b>'+f(r.wall,2)+' م²</b></div>'+
     '<div class="big">المحارة: '+f(r.plasterA,2)+' م² · حجم المونة '+f(r.plasterV,2)+' م³ مع الهالك</div>'+
     '<div class="big">البلاط: '+f(r.tiles,0)+' بلاطة ('+f(r.boxes,0)+' كرتونة) لمساحة '+f(r.tileFloor,2)+' م²</div>'+
     '<div class="big">الدهان: '+f(r.liters,1)+' لتر لمساحة '+f(r.paintA,2)+' م² (الحوائط والأرضية كبديل للسقف)</div>'+
     '<div class="calc-formula">مساحة الحوائط = المحيط × الارتفاع − الفتحات · البلاطات = مساحة الأرضية ÷ مساحة البلاطة × (١ + الهالك)</div>';
+    lastText='حساب كميات التشطيبات:\nمساحة الحوائط الصافية: '+f(r.wall,2)+' م²\nالمحارة: '+f(r.plasterA,2)+' م² (حجم المونة مع الهالك: '+f(r.plasterV,2)+' م³)\nالبلاط: '+f(r.tiles,0)+' بلاطة ('+f(r.boxes,0)+' كرتونة) لمساحة '+f(r.tileFloor,2)+' م²\nالدهان: '+f(r.liters,1)+' لتر لمساحة '+f(r.paintA,2)+' م²';
+  };
+  $('copy-res').onclick=function(){
+    if(!lastText)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(function(){btn.textContent='نسخ النتيجة';btn.classList.remove('copied');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastText).then(done).catch(function(){var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();});
+    }else{var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
   };
   $('go').onclick();
 })(typeof window!=='undefined'?window:globalThis);
 </script>
+<script src="../../assets/nav.js" defer></script>
 </body>
 </html>
