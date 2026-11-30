@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات والقوالب وأنماط الطباعة</title>
+  <title>تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة</title>
   <meta name="description" content="نظام عملي لتنظيم الرسومات الإنشائية في أوتوكاد: تسمية الطبقات بالتخصص، سماكات الخطوط، البلوكات القياسية وقالب DWT موحد، أنماط النص والأبعاد، وإعدادات الطباعة CTB.">
   <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/autocad-structural-layers/">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات والقوالب وأنماط الطباعة">
+  <meta property="og:title" content="تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة">
   <meta property="og:description" content="نظام عملي لتنظيم الرسومات الإنشائية في أوتوكاد: تسمية الطبقات بالتخصص، سماكات الخطوط، البلوكات القياسية وقالب DWT موحد، أنماط النص والأبعاد، وإعدادات الطباعة CTB.">
   <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/autocad-structural-layers/">
   <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta property="og:locale" content="ar_EG">
   <meta property="og:site_name" content="المكتب الفني بالعربي">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات والقوالب وأنماط الطباعة">
+  <meta name="twitter:title" content="تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة">
   <meta name="twitter:description" content="نظام عملي لتنظيم الرسومات الإنشائية في أوتوكاد: تسمية الطبقات بالتخصص، سماكات الخطوط، البلوكات القياسية وقالب DWT موحد، أنماط النص والأبعاد، وإعدادات الطباعة CTB.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css">
   <!-- AdSense: عند اعتماد الحساب ضع كود التحميل هنا في كل الصفحات -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات والقوالب وأنماط الطباعة", "description": "نظام عملي لتنظيم الرسومات الإنشائية في أوتوكاد: تسمية الطبقات بالتخصص، سماكات الخطوط، البلوكات القياسية وقالب DWT موحد، أنماط النص والأبعاد، وإعدادات الطباعة CTB.", "inLanguage": "ar", "keywords": "طبقات أوتوكاد, layers اوتوكاد, قالب اوتوكاد انشائي, تنظيم الرسم الهندسي", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/autocad-structural-layers/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني ومدير مكتب فني", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "تنظيم لوحات أوتوكاد الإنشائية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/autocad-structural-layers/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه أحسن نظام تسمية للطبقات الإنشائية؟", "acceptedAnswer": {"@type": "Answer", "text": "أي نظام ثابت أفضل من الفوضى؛ الممارسة الشائعة بادئة التخصص ثم العنصر مثل S-GRID وS-COLS وS-REBAR، مع تثبيت اللون والسماكة في الطبقة لا على الخطوط الفردية."}}, {"@type": "Question", "name": "ليه أعمل قالب DWT للمشروع؟", "acceptedAnswer": {"@type": "Answer", "text": "لأنه يجمع الطبقات وأنماط النص والأبعاد وشريط العنوان وإعدادات الطباعة في ملف بداية واحد، فتخرج كل لوحات المشروع موحدة الشكل حتى لو رسمها أكثر من مهندس."}}, {"@type": "Question", "name": "إيه أكبر خطأ في الأبعاد في أوتوكاد؟", "acceptedAnswer": {"@type": "Answer", "text": "تعديل قيمة البُعد يدويًا بدل أن تكون القيمة الحقيقية من الرسم؛ الرقم المعدل يدويًا لا يتحدث مع تعديل الرسم وهو مصدر كوارث تنفيذية."}}, {"@type": "Question", "name": "أطبع بمقياس كام للوحات الإنشائية؟", "acceptedAnswer": {"@type": "Answer", "text": "استرشاديًا 1:50 للمساقط الإنشائية و1:20 أو 1:10 للتفاصيل حسب حجم العنصر، مع ملف CTB موحد يربط ألوان الطبقات بسماكات الطباعة، وطباعة PDF تجريبية قبل التسليم."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة", "description": "نظام عملي لتنظيم الرسومات الإنشائية في أوتوكاد: تسمية الطبقات بالتخصص، سماكات الخطوط، البلوكات القياسية وقالب DWT موحد، أنماط النص والأبعاد، وإعدادات الطباعة CTB.", "inLanguage": "ar", "keywords": "طبقات أوتوكاد, layers اوتوكاد, قالب اوتوكاد انشائي, تنظيم الرسم الهندسي", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/autocad-structural-layers/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني ومدير مكتب فني", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "تنظيم لوحات أوتوكاد الإنشائية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/autocad-structural-layers/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه أحسن نظام تسمية للطبقات الإنشائية؟", "acceptedAnswer": {"@type": "Answer", "text": "أي نظام ثابت أفضل من الفوضى؛ الممارسة الشائعة بادئة التخصص ثم العنصر مثل S-GRID وS-COLS وS-REBAR، مع تثبيت اللون والسماكة في الطبقة لا على الخطوط الفردية."}}, {"@type": "Question", "name": "ليه أعمل قالب DWT للمشروع؟", "acceptedAnswer": {"@type": "Answer", "text": "لأنه يجمع الطبقات وأنماط النص والأبعاد وشريط العنوان وإعدادات الطباعة في ملف بداية واحد، فتخرج كل لوحات المشروع موحدة الشكل حتى لو رسمها أكثر من مهندس."}}, {"@type": "Question", "name": "إيه أكبر خطأ في الأبعاد في أوتوكاد؟", "acceptedAnswer": {"@type": "Answer", "text": "تعديل قيمة البُعد يدويًا بدل أن تكون القيمة الحقيقية من الرسم؛ الرقم المعدل يدويًا لا يتحدث مع تعديل الرسم وهو مصدر كوارث تنفيذية."}}, {"@type": "Question", "name": "أطبع بمقياس كام للوحات الإنشائية؟", "acceptedAnswer": {"@type": "Answer", "text": "استرشاديًا 1:50 للمساقط الإنشائية و1:20 أو 1:10 للتفاصيل حسب حجم العنصر، مع ملف CTB موحد يربط ألوان الطبقات بسماكات الطباعة، وطباعة PDF تجريبية قبل التسليم."}}]}]}</script>
 <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
     <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
@@ -44,13 +44,19 @@
     <article>
       <header class="art-header">
         <span class="art-keyword">طبقات أوتوكاد الإنشائية</span>
-        <h1>تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات والقوالب وأنماط الطباعة</h1>
+        <h1>تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة</h1>
         <p class="art-meta">بقلم م. محمود صابر · وقت القراءة: 6 دقائق تقريبًا · بتاريخ 2026-11-30</p>
         <p class="art-intro">الفرق بين مكتب بيطلع لوحات موحدة ومكتب كل لوحة فيه شكل، مش في براعة الرسام؛ في نظام الطبقات والقالب. في المقال ده هنبني نظام عملي للرسومات الإنشائية في أوتوكاد: تسمية الطبقات، السماكات، البلوكات، قالب DWT، وإعدادات الطباعة — بحيث أي مهندس يفتح الملف يكمل من حيث انتهى غيره.</p>
       </header>
 
-      <!-- مساحة إعلانية جاهزة: ضع وحدة AdSense هنا بعد الاعتماد -->
-      <div class="ad-slot" aria-hidden="true"></div>
+<div class="cta-bridge-card">
+        <h3>استفدت من المقال؟ كمّل مع أدواتنا</h3>
+        <p>حاسبات مجانية للكميات والتسعير والمستخلصات، ومقالات تفصيلية لكل مرحلة في المشروع.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../tools/">تصفح الحاسبات المجانية</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../articles/">كل المقالات</a>
+        </div>
+      </div>
       <section class="art-section">
         <h2>ليه الطبقات هي أساس اللوحة النضيفة</h2>
         <p>لوحة إنشائية كلها على طبقة واحدة بتتحول لكارثة عند أول تعديل: تمسح خط محور فتمسح تسليح معاه. الطبقات (Layers) هي نظام فصل العناصر: كل نوع خط على طبقته بلونه وسمكه، فتقدر تخفي وتظهر وتطبع وتعدل كل مجموعة لوحدها. دي أول خطوة تفرق بين رسمة "شكلها حلو" ولوحة احترافية قابلة للمراجعة والطباعة.</p>

@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة والخامات بالموقع</title>
+  <title>إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة</title>
   <meta name="description" content="حساب المستخلص الجاري من الأعمال التراكمية والسابقة: المحتجز، استرداد الدفعة المقدمة، الخامات الموردة للموقع، الضرائب والخصومات، بمثال رقمي كامل وأخطاء شائعة.">
   <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/current-extract-calculation/">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة والخامات بالموقع">
+  <meta property="og:title" content="إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة">
   <meta property="og:description" content="حساب المستخلص الجاري من الأعمال التراكمية والسابقة: المحتجز، استرداد الدفعة المقدمة، الخامات الموردة للموقع، الضرائب والخصومات، بمثال رقمي كامل وأخطاء شائعة.">
   <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/current-extract-calculation/">
   <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
   <meta property="og:locale" content="ar_EG">
   <meta property="og:site_name" content="المكتب الفني بالعربي">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة والخامات بالموقع">
+  <meta name="twitter:title" content="إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة">
   <meta name="twitter:description" content="حساب المستخلص الجاري من الأعمال التراكمية والسابقة: المحتجز، استرداد الدفعة المقدمة، الخامات الموردة للموقع، الضرائب والخصومات، بمثال رقمي كامل وأخطاء شائعة.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css">
   <!-- AdSense: عند اعتماد الحساب ضع كود التحميل هنا في كل الصفحات -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة والخامات بالموقع", "description": "حساب المستخلص الجاري من الأعمال التراكمية والسابقة: المحتجز، استرداد الدفعة المقدمة، الخامات الموردة للموقع، الضرائب والخصومات، بمثال رقمي كامل وأخطاء شائعة.", "inLanguage": "ar", "keywords": "المستخلص الجاري, حساب المستخلص, محتجز ضمان, استرداد دفعة مقدمة, خامات بالموقع", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/current-extract-calculation/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني ومدير مكتب فني", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "حساب المستخلص الجاري", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/current-extract-calculation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أعمال المستخلص الحالي بتتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "الأعمال التراكمية المنفذة والمراجع عليها حتى تاريخه ناقص مجموع الأعمال في المستخلصات السابقة؛ إدخال التراكمي على إنه أعمال الفترة أخطر غلطة لأنها بترفع الصرف على غير حق."}}, {"@type": "Question", "name": "المحتجز بيتحسب على إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "حسب العقد: أغلب العقود على أعمال المستخلص الحالي، وبعضها على التراكمي أو بسقف معين؛ اتبع بند عقدك لأن الفرق مبالغ حقيقية، ويرجع المحتجز بعد الاستلام الابتدائي أو النهائي."}}, {"@type": "Question", "name": "الخامات الموردة للموقع بتتصرف إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "عقود كتير بتصرف نسبة من قيمتها (70-80% استرشاديًا) بفواتير معتمدة وتُضاف للمستخلص، ثم تُسوّى أو تُخصم بعد دخول الخامة في الأعمال حتى لا تُصرف مرتين."}}, {"@type": "Question", "name": "إزاي أتابع رصيد الدفعة المقدمة؟", "acceptedAnswer": {"@type": "Answer", "text": "سجل تراكمي: قيمة المقدمة الأصلية ناقص مجموع ما استُرد في المستخلصات السابقة؛ لازم الرصيد يوصل صفر قبل المستخلص الختامي وإلا هيتخصم منه دفعة واحدة."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة", "description": "حساب المستخلص الجاري من الأعمال التراكمية والسابقة: المحتجز، استرداد الدفعة المقدمة، الخامات الموردة للموقع، الضرائب والخصومات، بمثال رقمي كامل وأخطاء شائعة.", "inLanguage": "ar", "keywords": "المستخلص الجاري, حساب المستخلص, محتجز ضمان, استرداد دفعة مقدمة, خامات بالموقع", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/current-extract-calculation/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني ومدير مكتب فني", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "حساب المستخلص الجاري", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/current-extract-calculation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أعمال المستخلص الحالي بتتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "الأعمال التراكمية المنفذة والمراجع عليها حتى تاريخه ناقص مجموع الأعمال في المستخلصات السابقة؛ إدخال التراكمي على إنه أعمال الفترة أخطر غلطة لأنها بترفع الصرف على غير حق."}}, {"@type": "Question", "name": "المحتجز بيتحسب على إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "حسب العقد: أغلب العقود على أعمال المستخلص الحالي، وبعضها على التراكمي أو بسقف معين؛ اتبع بند عقدك لأن الفرق مبالغ حقيقية، ويرجع المحتجز بعد الاستلام الابتدائي أو النهائي."}}, {"@type": "Question", "name": "الخامات الموردة للموقع بتتصرف إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "عقود كتير بتصرف نسبة من قيمتها (70-80% استرشاديًا) بفواتير معتمدة وتُضاف للمستخلص، ثم تُسوّى أو تُخصم بعد دخول الخامة في الأعمال حتى لا تُصرف مرتين."}}, {"@type": "Question", "name": "إزاي أتابع رصيد الدفعة المقدمة؟", "acceptedAnswer": {"@type": "Answer", "text": "سجل تراكمي: قيمة المقدمة الأصلية ناقص مجموع ما استُرد في المستخلصات السابقة؛ لازم الرصيد يوصل صفر قبل المستخلص الختامي وإلا هيتخصم منه دفعة واحدة."}}]}]}</script>
 <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
     <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
@@ -44,13 +44,19 @@
     <article>
       <header class="art-header">
         <span class="art-keyword">المستخلص الجاري</span>
-        <h1>إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة والخامات بالموقع</h1>
+        <h1>إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة</h1>
         <p class="art-meta">بقلم م. محمود صابر · وقت القراءة: 7 دقائق تقريبًا · بتاريخ 2026-11-30</p>
         <p class="art-intro">المستخلص الجاري أهم ورقة مالية في المشروع، وأغلب خلافات المقاولين والملاك بيطلع منه: محتجز محسوب غلط، دفعة مقدمة ناسيها حد، خامات اتصرفت مرتين. في المقال ده هنمشي على الحساب خطوة خطوة بمثال رقمي كامل، من التراكمي لحد صافي المستحق.</p>
       </header>
 
-      <!-- مساحة إعلانية جاهزة: ضع وحدة AdSense هنا بعد الاعتماد -->
-      <div class="ad-slot" aria-hidden="true"></div>
+<div class="cta-bridge-card">
+        <h3>استفدت من المقال؟ كمّل مع أدواتنا</h3>
+        <p>حاسبات مجانية للكميات والتسعير والمستخلصات، ومقالات تفصيلية لكل مرحلة في المشروع.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../tools/">تصفح الحاسبات المجانية</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../articles/">كل المقالات</a>
+        </div>
+      </div>
       <section class="art-section">
         <h2>إيه هو المستخلص الجاري</h2>
         <p>المستخلص الجاري هو طلب صرف دوري (شهري غالبًا) بقيمة الأعمال اللي اتنفذت فعلًا لحد تاريخه. المعادلة الأساسية بسيطة: أعمال هذا المستخلص = الأعمال التراكمية حتى تاريخه − الأعمال في المستخلصات السابقة. اللي بيعقّد الموضوع مش المعادلة؛ البنود اللي بتتضاف وتتخصم من الرقم ده، وهي اللي بتعمل الخلافات لو مش مضبوطة من العقد.</p>
