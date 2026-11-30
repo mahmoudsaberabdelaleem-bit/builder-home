@@ -4,15 +4,15 @@
   <g>
     <line x1="400" y1="90" x2="600" y2="90" stroke="#7a6420" stroke-width="5"/>
     <line x1="330" y1="90" x2="470" y2="90" stroke="#c9a15a" stroke-width="5"/>
-    <text x="465" y="70" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="700">وصلة ≈ 60Ø</text>
-    <text x="620" y="95" text-anchor="end" font-size="12" fill="#666">السيخ الأول</text>
-    <text x="60" y="95" font-size="12" fill="#666" text-anchor="start">السيخ التالي</text>
+    <text x="465" y="72" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="700">وصلة ≈ 60Ø</text>
+    <text x="620" y="72" text-anchor="end" font-size="12" fill="#666">السيخ الأول</text>
+    <text x="330" y="72" text-anchor="end" font-size="12" fill="#666">السيخ التالي</text>
     <g stroke="#666" stroke-width="1"><line x1="400" y1="105" x2="400" y2="120"/><line x1="470" y1="105" x2="470" y2="120"/><line x1="400" y1="115" x2="470" y2="115"/></g>
   </g>
   <g>
     <rect x="380" y="150" width="220" height="70" fill="#e8e4dc"/>
     <rect x="380" y="150" width="220" height="18" fill="#c9a15a" opacity="0.5"/>
-    <text x="610" y="165" text-anchor="end" font-size="12" fill="#7a6420">غطاء ≈ 2.5 سم</text>
+    <text x="610" y="142" text-anchor="end" font-size="12" fill="#7a6420">غطاء ≈ 2.5 سم</text>
     <line x1="410" y1="200" x2="570" y2="200" stroke="#7a6420" stroke-width="4"/>
     <text x="490" y="240" text-anchor="middle" font-size="12" fill="#666">السيخ داخل العنصر</text>
   </g>
