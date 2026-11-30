@@ -27,7 +27,7 @@
   <!-- braces -->
   <line x1="138" y1="200" x2="308" y2="312" stroke="#b0665a" stroke-width="4"/>
   <line x1="308" y1="200" x2="488" y2="312" stroke="#b0665a" stroke-width="4"/>
-  <text x="240" y="330" font-size="12" fill="#7c3f34">براندات مائلة للتثبيت</text>
+  <text x="280" y="340" font-size="12" fill="#7c3f34">براندات مائلة للتثبيت</text>
   <!-- ground -->
   <rect x="60" y="312" width="520" height="10" fill="#bdbdbd"/>
   <text x="60" y="318" font-size="12" fill="#666" text-anchor="start">الأرضية</text>
