@@ -30,7 +30,7 @@
   <text x="280" y="340" font-size="12" fill="#7c3f34">براندات مائلة للتثبيت</text>
   <!-- ground -->
   <rect x="60" y="312" width="520" height="10" fill="#bdbdbd"/>
-  <text x="60" y="318" font-size="12" fill="#666" text-anchor="start">الأرضية</text>
+  <text x="56" y="306" font-size="12" fill="#666" text-anchor="start">الأرضية</text>
   <!-- grid note -->
   <g stroke="#5a87b0" stroke-width="1" stroke-dasharray="4 3">
     <line x1="133" y1="330" x2="133" y2="352"/>
