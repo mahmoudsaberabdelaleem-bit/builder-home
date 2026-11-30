@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="380" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">اللوحة الإنشائية = طبقات مفصولة تتركب معًا</text>
+  <g>
+    <g transform="translate(390,70)">
+      <rect x="-40" y="0" width="180" height="40" rx="6" fill="#c9a15a" opacity="0.35"/>
+      <text x="50" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">S-GRID محاور</text>
+      <rect x="-20" y="50" width="180" height="40" rx="6" fill="#c9a15a" opacity="0.5"/>
+      <text x="70" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">S-COLS قطاعات</text>
+      <rect x="0" y="100" width="180" height="40" rx="6" fill="#c9a15a" opacity="0.65"/>
+      <text x="90" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">S-BEAM كمرات</text>
+      <rect x="0" y="150" width="180" height="40" rx="6" fill="#c9a15a" opacity="0.8"/>
+      <text x="90" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">S-REBAR تسليح</text>
+      <rect x="10" y="200" width="180" height="40" rx="6" fill="#c9a15a"/>
+      <text x="100" y="225" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">S-DIMS + S-TEXT</text>
+    </g>
+    <g stroke="#7a6420" stroke-width="2"><line x1="400" y1="265" x2="370" y2="318"/></g>
+    <rect x="80" y="322" width="480" height="44" rx="6" fill="#fff" stroke="#c9a15a"/>
+    <text x="320" y="349" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">الطباعة: ملف CTB واحد يربط كل طبقة بسماكتها</text>
+  </g>
+</svg>

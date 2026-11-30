@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن</title>
+  <meta name="description" content="إزاي تعمل جدول تفريد الحديد من لوحة التسليح: أعمدة الجدول، خطوات التفريد، حساب طول القص مع الهوكات والغطاء، معادلة الوزن ق²/162، ومثال محسوب لكانة عمود.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/bar-bending-schedule/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن">
+  <meta property="og:description" content="إزاي تعمل جدول تفريد الحديد من لوحة التسليح: أعمدة الجدول، خطوات التفريد، حساب طول القص مع الهوكات والغطاء، معادلة الوزن ق²/162، ومثال محسوب لكانة عمود.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/bar-bending-schedule/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن">
+  <meta name="twitter:description" content="إزاي تعمل جدول تفريد الحديد من لوحة التسليح: أعمدة الجدول، خطوات التفريد، حساب طول القص مع الهوكات والغطاء، معادلة الوزن ق²/162، ومثال محسوب لكانة عمود.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <!-- AdSense: عند اعتماد الحساب ضع كود التحميل هنا في كل الصفحات -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن", "description": "إزاي تعمل جدول تفريد الحديد من لوحة التسليح: أعمدة الجدول، خطوات التفريد، حساب طول القص مع الهوكات والغطاء، معادلة الوزن ق²/162، ومثال محسوب لكانة عمود.", "inLanguage": "ar", "keywords": "جدول تفريد الحديد, bar bending schedule, حساب طول السيخ, وزن حديد التسليح", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/bar-bending-schedule/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني ومدير مكتب فني", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "جدول تفريد الحديد BBS", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/bar-bending-schedule/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه أعمدة جدول التفريد الأساسية؟", "acceptedAnswer": {"@type": "Answer", "text": "رقم السيخ أو العلامة، والشكل بأبعاده، والقطر، وطول القص، والعدد، والوزن. بدون رقم العلامة لا تستطيع ربط اللوحة بالموقع أو مراجعة المستخلص."}}, {"@type": "Question", "name": "إزاي أحسب وزن الحديد من الجدول؟", "acceptedAnswer": {"@type": "Answer", "text": "طول القص × العدد × وزن المتر الطولي، ووزن المتر الطولي يُحسب بمعادلة ق²/162 حيث ق القطر بالمليمتر والناتج كجم/م؛ مثلًا قطر 8 مم يعطي حوالي 0.395 كجم/م."}}, {"@type": "Question", "name": "ليه عدد الكانات بيتحسب بزيادة واحد؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن الكانة الأولى تكون عند بداية العنصر؛ المسافة 3.20 متر كل 15 سم تعطي 21 فراغًا و22 كانة، ونسيان الزيادة ينقص كانة من كل عنصر."}}, {"@type": "Question", "name": "إزاي أقلل هالك القص؟", "acceptedAnswer": {"@type": "Answer", "text": "بجدول قص يرتب الأشكال على طول السيخ التجاري 12 متر: جمع الأطوال المتقاربة واستغلال البواقي لسيخ أخرى، فينزل الهالك لأدنى حد بدل تقطيع كل سيخ منفردًا."}}]}]}</script>
+<script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../">المقالات</a> <span>/</span> <span>جدول تفريد الحديد BBS</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">جدول تفريد الحديد</span>
+        <h1>جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن</h1>
+        <p class="art-meta">بقلم م. محمود صابر · وقت القراءة: 7 دقائق تقريبًا · بتاريخ 2026-11-30</p>
+        <p class="art-intro">جدول التفريد هو الورقة الوحيدة اللي بتلمّ التصميم والحداد والمحاسب في نفس السطر: رقم سيخ واحد بيربط اللوحة بالقص بالوزن بالمستخلص. في المقال ده هنبني الجدول خطوة بخطوة من اللوحة، ونحسب كانة عمود كاملة بالأرقام، ونشوف إزاي ترتيب القص بيوفر في الهالك.</p>
+      </header>
+
+      <!-- مساحة إعلانية جاهزة: ضع وحدة AdSense هنا بعد الاعتماد -->
+      <div class="ad-slot" aria-hidden="true"></div>
+      <section class="art-section">
+        <h2>إيه هو جدول التفريد (BBS)؟</h2>
+        <p>جدول تفريد الحديد (Bar Bending Schedule) هو الترجمة العملية للوحة التسليح: كل سيخ في العنصر يتحول لصف في الجدول فيه رقمه وشكله وقطره وأطواله وعدده ووزنه. الحداد بيقص ويثني منه، والمهندس بيستلم عليه، والمحاسب بيحسب منه وزن الحديد للمستخلص. لوحة بدون تفريد = اجتهاد، وتفريد بدون مراجعة = هالك.</p>
+      </section>
+      <section class="art-section">
+        <h2>أعمدة الجدول الأساسية</h2>
+        <ul>
+          <li><strong>رقم السيخ/العلامة:</strong> مرجع مشترك بين اللوحة والجدول والموقع.</li>
+          <li><strong>الشكل:</strong> رسم مبسط للسيخ بأبعاده (شكل التفريد).</li>
+          <li><strong>القطر:</strong> بالمليمتر.</li>
+          <li><strong>أطوال الأجزاء وطول القص:</strong> مجموع أجزاء الشكل مع الهوكات.</li>
+          <li><strong>العدد:</strong> عدد السيخ من نفس الشكل.</li>
+          <li><strong>الوزن:</strong> طول القص × العدد × وزن المتر الطولي (ق²/162).</li>
+        </ul>
+      </section>
+      <section class="art-section">
+        <h2>خطوات التفريد من اللوحة</h2>
+        <h3>1) اقرأ العنصر وحدد سياخه</h3>
+        <p>من لوحة التسليح وجدول الأعمدة أو الكمرات، اكتب كل سيخ: أقطار رئيسية، كانات، كراسي، عوارض، تسليح إضافي.</p>
+        <h3>2) ارسم شكل كل سيخ بأبعاده</h3>
+        <p>حدد أجزاء السيخ وأطوالها من اللوحة مع قواعد التفصيل: الغطاء يُخصم من الأبعاد الخارجية، والوصلات والهوكات تُضاف.</p>
+        <h3>3) احسب طول القص والعدد والوزن</h3>
+        <p>اجمع أجزاء الشكل لطول القص، واضرب في العدد، وحوّل لوزن بمعادلة وزن المتر الطولي.</p>
+        <h3>4) راجع التجميع والإجماليات</h3>
+        <p>قارن إجمالي وزن العنصر بالمعدل الاسترشادي لنوعه؛ انحراف كبير يعني سيخ ناقص أو مكرر.</p>
+      </section>
+      <section class="art-section">
+        <h2>مثال محسوب: كانة عمود</h2>
+        <p>عمود قطاعه 25×60 سم، كانة قطر 8 مم بغطاء 2.5 سم، وهوكين 135 درجة بطول 10 سم لكل واحد استرشاديًا:</p>
+        <ul>
+          <li>أبعاد الكانة الداخلية: (25 − 5) × (60 − 5) = 20 × 55 سم.</li>
+          <li>المحيط = (20 + 55) × 2 = 150 سم، مع الهوكين: 150 + 20 = 170 سم = 1.70 متر طول قص الكانة.</li>
+          <li>عمود ارتفاعه 3.2 متر وكانات كل 15 سم: العدد ≈ 320 ÷ 15 + 1 ≈ 22 كانة.</li>
+          <li>الوزن: وزن متر القطر 8 = 8²/162 ≈ 0.395 كجم/م. الإجمالي = 1.70 × 22 × 0.395 ≈ 14.8 كجم.</li>
+        </ul>
+      </section>
+      <section class="art-section">
+        <h2>تحسين القص وتقليل الهالك</h2>
+        <p>السيخ التجاري طوله 12 متر؛ ترتيب القص من الجدول بيفرق كثير في البواقي. قص سيخ 6.40 متر يعني باقي 5.60 يُستغل لسيخ آخر قريب، والتجميع الذكي لأطوال الجدول كله على سيخ 12 متر بيقلل الهالك لأدنى حد. في المشاريع الكبيرة يُعمل جدول قص منفصل يجمع الأشكال المتقاربة، وهنا بيظهر فرق بين تفريد "صح" وتفريد "صح وموفر".</p>
+      </section>
+      <section class="art-section">
+        <h2>أخطاء شائعة في التفريد</h2>
+        <ul>
+          <li>نسيان خصم الغطاء من أبعاد الكانة فتطلع أكبر من مكانها.</li>
+          <li>نسيان الهوكات في طول القص.</li>
+          <li>عد الكانات بالمسافة بدون +1، فتنقص كانة عن كل عنصر.</li>
+          <li>تفريد من مراجعة قديمة للوحة.</li>
+          <li>جدول بدون أرقام علامات، فلا اللوحة تتربط بالموقع ولا المستخلص يتراجع.</li>
+        </ul>
+      </section>
+      <figure style="margin:20px 0;text-align:center">
+          <img src="diagram-bbs.svg" alt="رسم توضيحي لشكل كانة عمود مفرّدة بأبعادها: مستطيل 20 في 55 سم بهوكين 135 درجة، وطول القص 1.70 متر ووزن الكانة الواحدة" style="width:100%;max-width:640px;height:auto" loading="lazy">
+          <figcaption style="font-size:.9em;color:#aaa">مثال التفريد: كانة عمود 25×60 بغطاء 2.5 سم — من الأبعاد لطول القص للوزن.</figcaption>
+        </figure>
+      <section class="art-section art-sources">
+        <h2>مصادر ومراجع</h2>
+        <ul>
+          <li><a href="https://www.hbrc.edu.eg/ar/egyptian-code-2" target="_blank" rel="noopener">الكود المصري ومواصفات بنود الأعمال — المركز القومي لبحوث الإسكان والبناء</a> — قواعد التسليح والأغطية والوصلات وبنود الأعمال الإنشائية.</li>
+          <li><a href="https://www.eos.org.eg/ar/standards" target="_blank" rel="noopener">أدلة المواصفات القياسية المصرية — الهيئة المصرية العامة للمواصفات والجودة</a> — مواصفات حديد التسليح والخامات.</li>
+        </ul>
+      </section>
+      <section class="art-section" id="faq">
+        <h2>أسئلة شائعة</h2>
+        <h3>إيه أعمدة جدول التفريد الأساسية؟</h3>
+        <p>رقم السيخ أو العلامة، والشكل بأبعاده، والقطر، وطول القص، والعدد، والوزن. بدون رقم العلامة لا تستطيع ربط اللوحة بالموقع أو مراجعة المستخلص.</p>
+        <h3>إزاي أحسب وزن الحديد من الجدول؟</h3>
+        <p>طول القص × العدد × وزن المتر الطولي، ووزن المتر الطولي يُحسب بمعادلة ق²/162 حيث ق القطر بالمليمتر والناتج كجم/م؛ مثلًا قطر 8 مم يعطي حوالي 0.395 كجم/م.</p>
+        <h3>ليه عدد الكانات بيتحسب بزيادة واحد؟</h3>
+        <p>لأن الكانة الأولى تكون عند بداية العنصر؛ المسافة 3.20 متر كل 15 سم تعطي 21 فراغًا و22 كانة، ونسيان الزيادة ينقص كانة من كل عنصر.</p>
+        <h3>إزاي أقلل هالك القص؟</h3>
+        <p>بجدول قص يرتب الأشكال على طول السيخ التجاري 12 متر: جمع الأطوال المتقاربة واستغلال البواقي لسيخ أخرى، فينزل الهالك لأدنى حد بدل تقطيع كل سيخ منفردًا.</p>
+      </section>
+      <section class="art-section art-outro">
+        <p>التفريد الصح ثلاث خطوات منضبطة: اقرأ اللوحة، ارسم الشكل بأبعاده الحقيقية بعد الغطاء والهوك، واجمع الوزن وراجعه بالمعدل. وبعدين خلّي الجدول يشتغل: قص محسوب بأقل هالك وعلامات بتربط الموقع بالمستخلص.</p>
+      </section>
+
+      <div class="art-cta" data-funnel="1"><p>محتاج تفريد حديد كامل لعناصر مشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">تفاصيل الخدمة</a></div>
+
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>مقال: <a href="../../articles/rebar-detailing-rules/">قواعد تفصيل حديد التسليح</a></li>
+<li>مقال: <a href="../../articles/reading-rebar-drawings/">قراءة لوحات التسليح للمبتدئين</a></li>
+<li>مقال: <a href="../../articles/concrete-steel-quantities/">حساب كميات الخرسانة والحديد</a></li>
+<li>أداة مرتبطة: <a href="../../tools/rebar-per-element-calculator/">حاسبة حديد العناصر الخرسانية</a></li></ul></aside>
+
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+</body>
+</html>

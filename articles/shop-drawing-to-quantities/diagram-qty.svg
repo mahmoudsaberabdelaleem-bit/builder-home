@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">من اللوحة المعتمدة إلى جدول الكميات</text>
+  <g>
+    <rect x="400" y="60" width="220" height="60" rx="8" fill="#c9a15a"/>
+    <text x="510" y="85" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">الشوب دروينج المعتمد</text>
+    <text x="510" y="105" text-anchor="middle" font-size="11.5" fill="#fff">أبعاد + قطاعات + مناسيب</text>
+    <rect x="140" y="60" width="220" height="60" rx="8" fill="#c9a15a" opacity="0.85"/>
+    <text x="250" y="85" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">جدول التفريد BBS</text>
+    <text x="250" y="105" text-anchor="middle" font-size="11.5" fill="#fff">علامات + أطوال + أوزان</text>
+    <g stroke="#7a6420" stroke-width="2.5"><line x1="470" y1="120" x2="420" y2="150"/><line x1="290" y1="120" x2="340" y2="150"/></g>
+    <rect x="260" y="150" width="240" height="50" rx="8" fill="#c9a15a" opacity="0.7"/>
+    <text x="380" y="180" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">حصر البنود</text>
+    <g stroke="#7a6420" stroke-width="2.5"><line x1="380" y1="200" x2="380" y2="225"/></g>
+  </g>
+  <g>
+    <rect x="430" y="225" width="190" height="48" rx="6" fill="#fff" stroke="#c9a15a"/>
+    <text x="525" y="245" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1a1a1a">خرسانة م³</text>
+    <text x="525" y="263" text-anchor="middle" font-size="10.5" fill="#666">قطاع × طول</text>
+    <rect x="225" y="225" width="190" height="48" rx="6" fill="#fff" stroke="#c9a15a"/>
+    <text x="320" y="245" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1a1a1a">حديد كجم</text>
+    <text x="320" y="263" text-anchor="middle" font-size="10.5" fill="#666">من التفريد + هالك شراء</text>
+    <rect x="20" y="225" width="190" height="48" rx="6" fill="#fff" stroke="#c9a15a"/>
+    <text x="115" y="245" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1a1a1a">شدة م²</text>
+    <text x="115" y="263" text-anchor="middle" font-size="10.5" fill="#666">أسطح ملامسة</text>
+  </g>
+  <rect x="130" y="295" width="380" height="44" rx="6" fill="#c9a15a"/>
+  <text x="320" y="322" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">جدول الكميات والمستخلص</text>
+</svg>

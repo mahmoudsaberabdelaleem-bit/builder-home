@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">مثال تفريد: كانة عمود 25×60 سم (قطر 8 مم)</text>
+  <g>
+    <rect x="350" y="70" width="140" height="220" fill="none" stroke="#c9a15a" stroke-width="4"/>
+    <path d="M 350 70 L 335 55" stroke="#c9a15a" stroke-width="4"/>
+    <path d="M 490 290 L 505 305" stroke="#c9a15a" stroke-width="4"/>
+    <text x="420" y="320" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="700">شكل الكانة + هوكين 135°</text>
+    <text x="530" y="180" font-size="13" fill="#7a6420">55 سم</text>
+    <text x="420" y="55" text-anchor="middle" font-size="13" fill="#7a6420">20 سم</text>
+  </g>
+  <g font-size="13.5" fill="#333" text-anchor="end">
+    <text x="300" y="100">الأبعاد الداخلية:</text>
+    <text x="300" y="128">(25−5) × (60−5) سم</text>
+    <text x="300" y="172">المحيط + الهوكين:</text>
+    <text x="300" y="200">150 + 20 = 170 سم</text>
+    <text x="300" y="244">طول القص = <tspan font-weight="700" fill="#7a6420">1.70 م</tspan></text>
+    <text x="300" y="288">الوزن = 1.70 × 0.395 = <tspan font-weight="700" fill="#7a6420">0.67 كجم/كانة</tspan></text>
+  </g>
+</svg>

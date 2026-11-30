@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="400" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">مراحل مراجعة لوحة الشوب دروينج قبل الاعتماد</text>
+  <g>
+    <rect x="450" y="60" width="160" height="52" rx="8" fill="#c9a15a"/>
+    <text x="530" y="91" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1) الهوية والمراجعة</text>
+    <rect x="450" y="122" width="160" height="52" rx="8" fill="#c9a15a" opacity="0.85"/>
+    <text x="530" y="153" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2) التطابق مع التصميم</text>
+    <rect x="450" y="184" width="160" height="52" rx="8" fill="#c9a15a" opacity="0.7"/>
+    <text x="530" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3) التفاصيل الفنية</text>
+    <rect x="450" y="246" width="160" height="52" rx="8" fill="#c9a15a" opacity="0.55"/>
+    <text x="530" y="277" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4) قابلية التنفيذ</text>
+    <rect x="450" y="308" width="160" height="52" rx="8" fill="#1a1a1a"/>
+    <text x="530" y="339" text-anchor="middle" font-size="14" font-weight="700" fill="#c9a15a">5) الختم والسجل</text>
+  </g>
+  <g font-size="12.5" fill="#333" text-anchor="end">
+    <text x="420" y="80">رقم اللوحة · رقم المراجعة · التاريخ</text>
+    <text x="420" y="142">محاور · مناسيب · قطاعات · ملاحظات سابقة</text>
+    <text x="420" y="204">تفريد · وصلات · غطاء · تكثيف · إضافي</text>
+    <text x="420" y="266">قص وثني واقعي · لا تعارض · فواصل صب</text>
+    <text x="420" y="328">توقيع وختم · قيد في سجل اللوحات</text>
+  </g>
+  <text x="320" y="390" text-anchor="middle" font-size="13" fill="#666">لا تنفيذ إلا من نسخة "للتنفيذ" بآخر مراجعة معتمدة</text>
+</svg>

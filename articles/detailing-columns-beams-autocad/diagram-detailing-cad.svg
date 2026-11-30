@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">ترتيب تفصيل الأعمدة والكمرات في أوتوكاد</text>
+  <g>
+    <rect x="470" y="70" width="150" height="56" rx="8" fill="#c9a15a"/>
+    <text x="545" y="95" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">1) المحاور</text>
+    <text x="545" y="115" text-anchor="middle" font-size="11.5" fill="#fff">مطابقة للتصميم</text>
+    <rect x="290" y="70" width="150" height="56" rx="8" fill="#c9a15a" opacity="0.85"/>
+    <text x="365" y="95" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">2) مسقط التقعيد</text>
+    <text x="365" y="115" text-anchor="middle" font-size="11.5" fill="#fff">قطاعات + ترقيم</text>
+    <rect x="110" y="70" width="150" height="56" rx="8" fill="#c9a15a" opacity="0.7"/>
+    <text x="185" y="95" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">3) جدول الأعمدة</text>
+    <text x="185" y="115" text-anchor="middle" font-size="11.5" fill="#fff">تسليح + كانات</text>
+    <g stroke="#7a6420" stroke-width="2.5"><line x1="470" y1="98" x2="440" y2="98"/><line x1="290" y1="98" x2="260" y2="98"/></g>
+  </g>
+  <g>
+    <rect x="290" y="170" width="150" height="56" rx="8" fill="#c9a15a" opacity="0.55"/>
+    <text x="365" y="195" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">4) قطاعات نمطية</text>
+    <text x="365" y="215" text-anchor="middle" font-size="11.5" fill="#fff">يشاور لها الجدول</text>
+    <rect x="110" y="170" width="150" height="56" rx="8" fill="#c9a15a" opacity="0.4"/>
+    <text x="185" y="195" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">5) جدول التفريد</text>
+    <text x="185" y="215" text-anchor="middle" font-size="11.5" fill="#fff">علامة لكل سيخ</text>
+    <g stroke="#7a6420" stroke-width="2.5"><line x1="185" y1="126" x2="185" y2="150"/><line x1="290" y1="198" x2="260" y2="198"/></g>
+  </g>
+  <rect x="60" y="270" width="520" height="50" rx="6" fill="#fff" stroke="#c9a15a"/>
+  <text x="320" y="301" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">كل سيخ له علامة تربط اللوحة بالتفريد بالموقع</text>
+</svg>

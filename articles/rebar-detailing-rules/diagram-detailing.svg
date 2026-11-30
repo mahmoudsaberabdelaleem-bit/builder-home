@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">قواعد تفصيل الحديد الأساسية (قيم استرشادية)</text>
+  <g>
+    <line x1="400" y1="90" x2="600" y2="90" stroke="#7a6420" stroke-width="5"/>
+    <line x1="330" y1="90" x2="470" y2="90" stroke="#c9a15a" stroke-width="5"/>
+    <text x="465" y="70" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="700">وصلة ≈ 60Ø</text>
+    <text x="620" y="95" text-anchor="end" font-size="12" fill="#666">السيخ الأول</text>
+    <text x="60" y="95" font-size="12" fill="#666" text-anchor="start">السيخ التالي</text>
+    <g stroke="#666" stroke-width="1"><line x1="400" y1="105" x2="400" y2="120"/><line x1="470" y1="105" x2="470" y2="120"/><line x1="400" y1="115" x2="470" y2="115"/></g>
+  </g>
+  <g>
+    <rect x="380" y="150" width="220" height="70" fill="#e8e4dc"/>
+    <rect x="380" y="150" width="220" height="18" fill="#c9a15a" opacity="0.5"/>
+    <text x="610" y="165" text-anchor="end" font-size="12" fill="#7a6420">غطاء ≈ 2.5 سم</text>
+    <line x1="410" y1="200" x2="570" y2="200" stroke="#7a6420" stroke-width="4"/>
+    <text x="490" y="240" text-anchor="middle" font-size="12" fill="#666">السيخ داخل العنصر</text>
+  </g>
+  <g>
+    <path d="M 80 300 L 160 300 L 160 260" stroke="#c9a15a" stroke-width="4" fill="none"/>
+    <path d="M 160 260 L 175 240" stroke="#c9a15a" stroke-width="4" fill="none"/>
+    <text x="90" y="330" font-size="13" fill="#1a1a1a" font-weight="700">هوك 135° للكانة</text>
+  </g>
+  <text x="320" y="345" text-anchor="middle" font-size="12.5" fill="#666">القيم النهائية من الكود المصري ومواصفات المشروع</text>
+</svg>

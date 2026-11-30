@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات خطوة بخطوة</title>
+  <meta name="description" content="إزاي تفصّل الأعمدة والكمرات في أوتوكاد عمليًا: مسقط التقعيد وجدول الأعمدة وقطاع العمود، مسقط الكمرات والقطاع الطولي والعرضي، وقواعد التفصيل والأخطاء الشائعة.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/detailing-columns-beams-autocad/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات خطوة بخطوة">
+  <meta property="og:description" content="إزاي تفصّل الأعمدة والكمرات في أوتوكاد عمليًا: مسقط التقعيد وجدول الأعمدة وقطاع العمود، مسقط الكمرات والقطاع الطولي والعرضي، وقواعد التفصيل والأخطاء الشائعة.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/detailing-columns-beams-autocad/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات خطوة بخطوة">
+  <meta name="twitter:description" content="إزاي تفصّل الأعمدة والكمرات في أوتوكاد عمليًا: مسقط التقعيد وجدول الأعمدة وقطاع العمود، مسقط الكمرات والقطاع الطولي والعرضي، وقواعد التفصيل والأخطاء الشائعة.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <!-- AdSense: عند اعتماد الحساب ضع كود التحميل هنا في كل الصفحات -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات خطوة بخطوة", "description": "إزاي تفصّل الأعمدة والكمرات في أوتوكاد عمليًا: مسقط التقعيد وجدول الأعمدة وقطاع العمود، مسقط الكمرات والقطاع الطولي والعرضي، وقواعد التفصيل والأخطاء الشائعة.", "inLanguage": "ar", "keywords": "تفصيل أعمدة اوتوكاد, جدول الأعمدة, تفصيل كمرات, رسم إنشائي أوتوكاد", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/detailing-columns-beams-autocad/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني ومدير مكتب فني", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "تفصيل الأعمدة والكمرات في أوتوكاد", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/detailing-columns-beams-autocad/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أبدأ تفصيل الأعمدة منين؟", "acceptedAnswer": {"@type": "Answer", "text": "من المحاور أولًا ثم مسقط التقعيد: ارسم قطاع كل عمود في مكانه ورقمه، ثم ابنِ جدول الأعمدة بالقطاع والتسليح والكانات والمناسيب، وأخيرًا ارسم القطاعات النمطية التي يشاور عليها الجدول."}}, {"@type": "Question", "name": "هل أرسم قطاع لكل عمود؟", "acceptedAnswer": {"@type": "Answer", "text": "لا؛ القطاعات النمطية تُرسم مرة ويُشار إليها من جدول الأعمدة، ويُرسم قطاع خاص فقط للعمود المختلف في قطاعه أو تسليحه أو منسوبه."}}, {"@type": "Question", "name": "إيه أشهر غلطة في جدول الأعمدة؟", "acceptedAnswer": {"@type": "Answer", "text": "عمود موجود في المسقط بدون صف في الجدول أو العكس، ونسيان تغيير التسليح مع تغيير الأدوار؛ مراجعة التطابق بين المسقط والجدول عمودًا عمودًا إلزامية قبل الاعتماد."}}, {"@type": "Question", "name": "إمتى ترسم الكمرة قطاعًا طوليًا؟", "acceptedAnswer": {"@type": "Answer", "text": "عندما تكون غير نمطية: بحور متغيرة، تسليح متدرج، وصلات في أماكن محددة، أو تلاقيات معقدة؛ الكمرة النمطية يكفيها المسقط والقطاع العرضي مع الجدول."}}]}]}</script>
+<script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../">المقالات</a> <span>/</span> <span>تفصيل الأعمدة والكمرات في أوتوكاد</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">تفصيل الأعمدة والكمرات</span>
+        <h1>تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات خطوة بخطوة</h1>
+        <p class="art-meta">بقلم م. محمود صابر · وقت القراءة: 7 دقائق تقريبًا · بتاريخ 2026-11-30</p>
+        <p class="art-intro">تفصيل الأعمدة والكمرات هو عضل الشوب دروينج الإنشائي: لوحة غلط فيها تعني حديد متقص غلط بالجملة. في المقال ده هنمشي بالترتيب العملي: المحاور ثم مسقط التقعيد ثم جدول الأعمدة وقطاعاته، وبعدين مسقط الكمرات وقطاعاتها الطولية والعرضية، مع القواعد اللي بتحفظ اللوحة من الأخطاء المكررة.</p>
+      </header>
+
+      <!-- مساحة إعلانية جاهزة: ضع وحدة AdSense هنا بعد الاعتماد -->
+      <div class="ad-slot" aria-hidden="true"></div>
+      <section class="art-section">
+        <h2>ترتيب الشغل قبل أول خط</h2>
+        <p>تفصيل الأعمدة والكمرات في أوتوكاد مش بيبدأ بالرسم؛ بيبدأ بتجميع المدخلات: لوحة التصميم الإنشائي، المسقط المعماري، جدول الأعمدة إن وجد، ومناسيب الأدوار. افتح قالب المشروع الموحد، وارسم المحاور الأول، ورقّمها مطابقًا للوحة التصميم. أي خط محور غلط في البداية بيتكاثر في كل تفصيلة بعده.</p>
+      </section>
+      <section class="art-section">
+        <h2>تفصيل الأعمدة</h2>
+        <h3>مسقط التقعيد</h3>
+        <p>ارسم قطاع كل عمود في مكانه على المحاور ورقّمه (C1, C2...). طابق الترقيم مع جدول الأعمدة، وانتبه للأعمدة المائلة أو المنتقلة بين الأدوار لأنها تحتاج تفصيلة خاصة.</p>
+        <h3>جدول الأعمدة</h3>
+        <p>الطريقة الأنضف: جدول بكل عمود: القطاع، عدد وقطر السيخ، الكانة ومسافتها ومناطق التكثيف، ومناسيب بداية ونهاية كل قطاع. القطاع النمطي يُرسم مرة ويُشار له من الجدول، بدل رسم كل عمود لوحده.</p>
+        <h3>قطاع العمود</h3>
+        <p>ارسم القطاع بمقياس أكبر (1:20 أو 1:25 استرشاديًا): حدود العمود، السيخ بأقطارها الحقيقية في أماكنها، شكل الكانة وهوكها، وسم التسليح نص مرتب بالبعد عن الوش.</p>
+      </section>
+      <section class="art-section">
+        <h2>تفصيل الكمرات</h2>
+        <h3>المسقط</h3>
+        <p>حدود الكمرات بخطين بعرضها الحقيقي، ورقمها وقطاعها فوقها أو في جدول. الكمرة المدفونة (بسماكة السقف) تُميز برمز أو نمط خط مختلف عن الساقطة.</p>
+        <h3>القطاع الطولي</h3>
+        <p>للكمرات المهمة أو غير النمطية ارسم قطاعًا طوليًا يوضح: التسليح السفلي والعلوي، أماكن الوصلات، الكانات ومناطق التكثيف عند المساند، وأماكن تغيير القطاع.</p>
+        <h3>قطاع عرضي مرقم</h3>
+        <p>قطاع أو قطاعان لكل نوع كمرة يوضحان السيخ في العرض: أسفل، أعلى، أجناب، والكانة. ارقام القطاعات على المسقط تشير للقطاع المرسوم.</p>
+      </section>
+      <section class="art-section">
+        <h2>قواعد تفصيل تحفظ اللوحة</h2>
+        <ul>
+          <li>كل سيخ له علامة تربطه بجدول التفريد، ولا سيخ "عار" بدون رقم.</li>
+          <li>الأبعاد قيم حقيقية من الرسم، والمناسيب بعلامة موحدة في كل اللوحات.</li>
+          <li>لا تكرر نفس المعلومة في مكانين؛ التكرار يعني اختلاف مضمون بعد أول تعديل.</li>
+          <li>فصّل التداخلات: التقاء كمرتين بعمود، أو كمرة مع فتحة، يحتاج تفصيلة خاصة لا تُترك للموقع.</li>
+        </ul>
+      </section>
+      <section class="art-section">
+        <h2>أخطاء شائعة في تفصيل الأعمدة والكمرات</h2>
+        <ul>
+          <li>جدول أعمدة لا يغطي كل الأعمدة في المسقط، أو عمود في المسقط بلا صف في الجدول.</li>
+          <li>نسيان تغيير التسليح مع تغيير الأدوار رغم تغيير الجدول.</li>
+          <li>كانات بمسافة واحدة على طول العمود بدون مناطق تكثيف عند التلاقي.</li>
+          <li>كمرات "متشابهة" رُسمت بنسخ لوحة أخرى مع اختلاف بحر أو منسوب لم يُراجع.</li>
+          <li>تسليح إضافي عند الفتحات غير مرسوم لأنه "معروف للحداد" — وهو غير معروف أبدًا.</li>
+        </ul>
+      </section>
+      <figure style="margin:20px 0;text-align:center">
+          <img src="diagram-detailing-cad.svg" alt="رسم توضيحي لترتيب تفصيل الأعمدة والكمرات في أوتوكاد: المحاور ثم مسقط التقعيد ثم جدول الأعمدة ثم القطاعات النمطية ثم جدول التفريد" style="width:100%;max-width:640px;height:auto" loading="lazy">
+          <figcaption style="font-size:.9em;color:#aaa">ترتيب تفصيل الأعمدة والكمرات: من المحاور إلى التفريد، وكل خطوة تبني على اللي قبلها.</figcaption>
+        </figure>
+      <section class="art-section art-sources">
+        <h2>مصادر ومراجع</h2>
+        <ul>
+          <li><a href="https://www.hbrc.edu.eg/ar/egyptian-code-2" target="_blank" rel="noopener">الكود المصري ومواصفات بنود الأعمال — المركز القومي لبحوث الإسكان والبناء</a> — قواعد التسليح والأغطية والوصلات وبنود الأعمال الإنشائية.</li>
+          <li>دليل ACI 315 لتفصيل حديد التسليح (Details and Detailing of Concrete Reinforcement) — مرجع نصي.</li>
+        </ul>
+      </section>
+      <section class="art-section" id="faq">
+        <h2>أسئلة شائعة</h2>
+        <h3>أبدأ تفصيل الأعمدة منين؟</h3>
+        <p>من المحاور أولًا ثم مسقط التقعيد: ارسم قطاع كل عمود في مكانه ورقمه، ثم ابنِ جدول الأعمدة بالقطاع والتسليح والكانات والمناسيب، وأخيرًا ارسم القطاعات النمطية التي يشاور عليها الجدول.</p>
+        <h3>هل أرسم قطاع لكل عمود؟</h3>
+        <p>لا؛ القطاعات النمطية تُرسم مرة ويُشار إليها من جدول الأعمدة، ويُرسم قطاع خاص فقط للعمود المختلف في قطاعه أو تسليحه أو منسوبه.</p>
+        <h3>إيه أشهر غلطة في جدول الأعمدة؟</h3>
+        <p>عمود موجود في المسقط بدون صف في الجدول أو العكس، ونسيان تغيير التسليح مع تغيير الأدوار؛ مراجعة التطابق بين المسقط والجدول عمودًا عمودًا إلزامية قبل الاعتماد.</p>
+        <h3>إمتى ترسم الكمرة قطاعًا طوليًا؟</h3>
+        <p>عندما تكون غير نمطية: بحور متغيرة، تسليح متدرج، وصلات في أماكن محددة، أو تلاقيات معقدة؛ الكمرة النمطية يكفيها المسقط والقطاع العرضي مع الجدول.</p>
+      </section>
+      <section class="art-section art-outro">
+        <p>اللوحة النضيفة وصفة ثابتة: محاور مضبوطة، جدول يغطي كل عنصر، قطاعات نمطية تشاور عليها، وعلامة لكل سيخ تربطه بالتفريد. اعملها مرة صح في القالب، وهتشتغل بيها كل مشروع.</p>
+      </section>
+
+      <div class="art-cta" data-funnel="1"><p>محتاج إعداد لوحات تفصيل إنشائية لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">تفاصيل الخدمة</a></div>
+
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>مقال: <a href="../../articles/autocad-structural-layers/">تنظيم طبقات أوتوكاد الإنشائية</a></li>
+<li>مقال: <a href="../../articles/bar-bending-schedule/">جدول تفريد الحديد BBS</a></li>
+<li>مقال: <a href="../../articles/rebar-detailing-rules/">قواعد تفصيل حديد التسليح</a></li>
+<li>مقال: <a href="../../articles/structural-shop-drawing/">إيه هو الشوب دروينج الإنشائي</a></li></ul></aside>
+
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+</body>
+</html>
