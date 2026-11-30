@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>حاسبة الحفر والردم والإحلال: الحجم بالمتر المكعب وعدد النقالات</title>
+  <meta name="description" content="احسب حجم الحفر والردم والإحلال مع معامل الانتفاخ وزيادة الدمك، وعدد نقالات النقل للحفر والردم والفائض الذي يخرج من الموقع.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/excavation-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="حاسبة الحفر والردم والإحلال: الحجم بالمتر المكعب وعدد النقالات">
+  <meta property="og:description" content="احسب حجم الحفر والردم والإحلال مع معامل الانتفاخ وزيادة الدمك، وعدد نقالات النقل للحفر والردم والفائض الذي يخرج من الموقع.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/excavation-calculator/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة الحفر والردم والإحلال: الحجم بالمتر المكعب وعدد النقالات">
+  <meta name="twitter:description" content="احسب حجم الحفر والردم والإحلال مع معامل الانتفاخ وزيادة الدمك، وعدد نقالات النقل للحفر والردم والفائض الذي يخرج من الموقع.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة الحفر والردم والإحلال مع النقالات", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/excavation-calculator/", "inLanguage": "ar", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "description": "احسب حجم الحفر والردم والإحلال مع معامل الانتفاخ وزيادة الدمك، وعدد نقالات النقل للحفر والردم والفائض الذي يخرج من الموقع.", "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}</script>
+  <style>
+    .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
+    .calc-box h2{margin-top:0}
+    .calc-box h3.grp{margin:14px 0 4px;font-size:1rem;color:var(--accent)}
+    .calc-box .calc-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));align-items:stretch}
+    .calc-box .calc-grid label{justify-content:flex-start}
+    .calc-grid .lbl-text{margin-bottom:auto;padding-bottom:4px;line-height:1.5}
+    .calc-grid input,.calc-grid select{direction:ltr;text-align:right;font-variant-numeric:tabular-nums}
+    .field-hint{min-height:1.4em;font-size:.78rem;color:var(--muted);line-height:1.4}
+    .field-hint .num-fmt{color:#d9bf63;font-weight:700;direction:ltr;unicode-bidi:isolate;display:inline-block}
+    .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
+    .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
+    .calc-formula{font-size:.85rem;color:var(--muted);margin-top:8px;direction:rtl}
+    .calc-btn{margin-top:14px;background:var(--accent);color:#0a0a0a;font-family:inherit;font-weight:700;border:none;border-radius:24px;padding:8px 26px;cursor:pointer;font-size:1rem}
+  </style>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "معامل الانتفاخ بأجيبه منين؟", "acceptedAnswer": {"@type": "Answer", "text": "قيمة استرشادية حسب نوع التربة: رمل 10-15%، طفل 20-30%، صخر مفكك 40% أو أكثر. عند وجود تقرير تربة للمشروع استخدم قيمه."}}, {"@type": "Question", "name": "الردم بيتحسب مضغوط ولا فضفاض؟", "acceptedAnswer": {"@type": "Answer", "text": "في الحصر والمقايسة يُحسب مضغوطًا في مكانه، لكن الشراء والنقل يتم فضفاضًا؛ لذلك الحاسبة تديك الاثنين مع معامل زيادة الدمك."}}, {"@type": "Question", "name": "عدد النقالات بيتقرب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "لأعلى دائمًا؛ نقالة ناقصة لا تُحتسب كسرًا، والفائض المحسوب تقريبي لأن الردم يستهلك جزءًا من فضفاض الحفر."}}, {"@type": "Question", "name": "هل الحاسبة تناسب حفر القواعد المتفرقة؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم بشرط تجميع الأحجام: احسب كل نوع قاعدة لوحده (عدد × أبعاد) واجمع الأحجام، أو أدخل الإجمالي كطول مكافئ مع ضبط العرض والعمق."}}]}</script>
+</head>
+<body>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../../tools/">الحاسبات</a> <span>/</span> <span>حاسبة الحفر والردم</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">أدوات كميات</span>
+        <h1>حاسبة الحفر والردم والإحلال (مع عدد النقالات)</h1>
+      </header>
+      <p class="art-intro">ادخل أبعاد الحفر واحسب الحجم الطبيعي والفضفاض بعد الانتفاخ، وحجم الردم المضغوط والفضفاض المطلوب له، وحجم الإحلال، وعدد النقالات لكل بند والفائض الذي يُنقل خارج الموقع. المعاملات قواعد إبهامية استرشادية تتغير بنوع التربة.</p>
+      <section class="calc-box" id="exc">
+        <h2>الحفر والردم والإحلال</h2>
+        <h3 class="grp">أبعاد الحفر</h3>
+        <div class="calc-grid">
+          <label><span class="lbl-text">الطول (م)</span><input id="l" type="number" min="0" step="any" value="20"><small class="field-hint">إجمالي طول الحفر أو الخنادق</small></label>
+          <label><span class="lbl-text">العرض (م)</span><input id="w" type="number" min="0" step="any" value="10"><small class="field-hint">عرض الحفر</small></label>
+          <label><span class="lbl-text">العمق (م)</span><input id="d" type="number" min="0" step="any" value="1.5"><small class="field-hint">منسوب الحفر من سطح الأرض</small></label>
+        </div>
+        <h3 class="grp">النقل والردم</h3>
+        <div class="calc-grid">
+          <label><span class="lbl-text">معامل الانتفاخ (%)</span><input id="swell" type="number" min="0" step="any" value="25"><small class="field-hint">استرشادي: رمل 10-15%، طفل 20-30%، صخر 40%+</small></label>
+          <label><span class="lbl-text">سعة النقالة (م³)</span><input id="truck" type="number" min="0" step="any" value="10"><small class="field-hint">تريلا أو قلاب حسب المتاح</small></label>
+          <label><span class="lbl-text">نسبة الردم من حجم الحفر (%)</span><input id="bf" type="number" min="0" step="any" value="60"><small class="field-hint">الباقي يشغله الخرسانة والأساسات ويُنقل خارجًا</small></label>
+          <label><span class="lbl-text">زيادة حجم الدمك (%)</span><input id="comp" type="number" min="0" step="any" value="12"><small class="field-hint">الفضفاض المطلوب للحصول على مضغوط، استرشادي 10-15%</small></label>
+          <label><span class="lbl-text">سماكة الإحلال (م)</span><input id="rpl" type="number" min="0" step="any" value="0.15"><small class="field-hint">صفر لو مفيش إحلال؛ المساحة = الطول × العرض</small></label>
+        </div>
+        <button class="calc-btn" type="button" id="go">احسب</button>
+        <div class="calc-result" id="out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="copy-res">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
+      </section>
+      <div class="cta-bridge-card">
+        <h3>محتاج حصر أعمال حفر وردم كامل من اللوحات؟</h3>
+        <p>ابعتلي اللوحات والمناسيب وأجهز لك حصر الحفر والردم والإحلال بندًا بندًا كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات والمقايسات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D9%88%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
+      <section class="art-section">
+        <h2>المعادلات والافتراضات</h2>
+        <ul>
+          <li><strong>حجم الحفر الطبيعي</strong> = الطول × العرض × العمق. للخنادق والقواعد المتفرقة اجمع كل قطاع لوحده.</li>
+          <li><strong>معامل الانتفاخ</strong>: التربة بعد الحفر بتزيد حجمها (رمل 10-15%، طفل 20-30%، صخر 40% أو أكثر — قيم استرشادية)؛ حجم النقل = الطبيعي × (1 + الانتفاخ).</li>
+          <li><strong>الردم:</strong> الحجم المضغوط المطلوب = حجم الحفر × نسبة الردم (الباقي تشغله الأساسات). الفضفاض الذي تشتريه أو تنقله = المضغوط × (1 + زيادة الدمك 10-15% استرشاديًا).</li>
+          <li><strong>النقالات</strong> = الحجم ÷ سعة النقالة، مقربًا لأعلى دائمًا.</li>
+          <li><strong>الفائض</strong> = فضفاض الحفر − الفضفاض المستخدم في الردم، وهو ما يُنقل خارج الموقع تقريبيًا.</li>
+        </ul>
+        <div class="key-note">النتائج تقديرية للحصر الأولي والتسعير فقط، ولا تغني عن الحصر التفصيلي من اللوحات ولا عن حساب المهندس المسؤول. راجع مواصفات المشروع وعقده، والكود المصري لتصميم وتنفيذ المنشآت الخرسانية (ECP 203) عند التصميم.</div>
+        <p><a href="../../articles/excavation-backfill-quantities/">حساب كميات الحفر والردم بالتفصيل</a> · <a href="../../articles/site-safety-checklist/">اشتراطات السلامة في الحفر</a> · <a href="../calculator/">حاسبة الخرسانة والحديد والبلوك</a></p>
+      </section>
+      <div class="art-cta">
+        <p>محتاج حصر كميات أو مقايسة لمشروعك؟</p>
+        <a class="cta-button" href="../../contact/">تواصل معنا</a>
+      </div>
+    </article>
+        <section class="art-section" data-extra="1"><h2>مثال محلول</h2><p>أرقام افتراضية للتوضيح فقط:</p><ul>
+<li>حفر 20×10×1.5 م = <b>300 م³</b> طبيعي.</li>
+          <li>بعد انتفاخ 25%: 300 × 1.25 = <b>375 م³</b> فضفاض، أي <b>38 نقالة</b> بسعة 10 م³.</li>
+          <li>ردم 60%: 180 م³ مضغوط، يحتاج فضفاض 180 × 1.12 = <b>201.6 م³</b> أي <b>21 نقالة</b>.</li>
+          <li>إحلال 0.15 م: 20 × 10 × 0.15 = <b>30 م³</b> أي <b>3 نقالات</b> رمل إحلال.</li>
+          <li>الفائض الخارج من الموقع ≈ 375 − 201.6 = <b>173.4 م³</b> (حوالي 18 نقالة).</li>
+        </ul>
+      <h2>أخطاء شائعة</h2><ul>
+<li>حساب نقالات الحفر على الحجم الطبيعي ونسيان الانتفاخ، فتقل النقالات المحجوزة عن المطلوب.</li>
+          <li>الخلط بين حجم الردم المضغوط والفضفاض؛ الرمل يُشترى ويُنقل فضفاضًا ويُحسب في الحصر مضغوطًا.</li>
+          <li>نسيان حجم الأساسات والخرسانة العادية التي تشغل جزءًا من الحفر، فيزيد الردم المحسوب.</li>
+          <li>عدم حساب فواصل الحفر الجانبية (سقوط جوانب أو ميول أمان) في التربة الضعيفة.</li>
+      </ul>
+      <h2>أسئلة شائعة</h2><h3>معامل الانتفاخ بأجيبه منين؟</h3><p>قيمة استرشادية حسب نوع التربة: رمل 10-15%، طفل 20-30%، صخر مفكك 40% أو أكثر. عند وجود تقرير تربة للمشروع استخدم قيمه.</p>
+<h3>الردم بيتحسب مضغوط ولا فضفاض؟</h3><p>في الحصر والمقايسة يُحسب مضغوطًا في مكانه، لكن الشراء والنقل يتم فضفاضًا؛ لذلك الحاسبة تديك الاثنين مع معامل زيادة الدمك.</p>
+<h3>عدد النقالات بيتقرب إزاي؟</h3><p>لأعلى دائمًا؛ نقالة ناقصة لا تُحتسب كسرًا، والفائض المحسوب تقريبي لأن الردم يستهلك جزءًا من فضفاض الحفر.</p>
+<h3>هل الحاسبة تناسب حفر القواعد المتفرقة؟</h3><p>نعم بشرط تجميع الأحجام: احسب كل نوع قاعدة لوحده (عدد × أبعاد) واجمع الأحجام، أو أدخل الإجمالي كطول مكافئ مع ضبط العرض والعمق.</p></section>
+      <div class="art-cta" data-funnel="1"><p>محتاج الاستشارة الفنية لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%81%D9%86%D9%8A%D8%A9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor" href="../../services/consultation/">تفاصيل الخدمة</a></div>
+      <div class="ad-slot" aria-hidden="true"></div>
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>مقال: <a href="../../articles/excavation-backfill-quantities/">حساب كميات الحفر والردم والإحلال بمثال</a></li><li>مقال: <a href="../../articles/site-safety-checklist/">السلامة في موقع البناء: فحص الحفر والحواف</a></li><li>حاسبة: <a href="../calculator/">حاسبة كميات الخرسانة والحديد والبلوك</a></li></ul></aside>
+  </main>
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+<script>
+(function(root){
+  function f(x,d){return x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:0});}
+  function $(id){return document.getElementById(id);}
+  function num(v){var x=parseFloat(v);return isFinite(x)&&x>=0?x:NaN;}
+  function bad(o){o.innerHTML='أدخل أرقامًا صحيحة (صفر أو أكبر).';}
+  var lastText='';
+  $('go').onclick=function(){
+    var o=$('out'),ids=['l','w','d','swell','truck','bf','comp','rpl'],p={};
+    ids.forEach(function(k){p[k]=num($(k).value);});
+    if(ids.some(function(k){return isNaN(p[k]);})||p.truck===0){lastText='';return bad(o);}
+    var v=p.l*p.w*p.d;
+    var loose=v*(1+p.swell/100);
+    var tripsDig=Math.ceil(loose/p.truck);
+    var bfCompact=v*p.bf/100;
+    var bfLoose=bfCompact*(1+p.comp/100);
+    var tripsBf=Math.ceil(bfLoose/p.truck);
+    var rpl=p.l*p.w*p.rpl;
+    var tripsRpl=Math.ceil(rpl/p.truck);
+    var surplus=loose-bfLoose;
+    var tripsOut=Math.ceil(Math.max(surplus,0)/p.truck);
+    o.innerHTML='<div>حجم الحفر (طبيعي): <b>'+f(v,2)+'</b> م³</div>'+
+    '<div>حجم النقل الفضفاض بعد الانتفاخ: <b>'+f(loose,2)+'</b> م³ · نقالات الحفر: <b>'+f(tripsDig,0)+'</b></div>'+
+    '<div>حجم الردم المضغوط المطلوب: <b>'+f(bfCompact,2)+'</b> م³ · الفضفاض المطلوب للردم: <b>'+f(bfLoose,2)+'</b> م³ · نقالات: <b>'+f(tripsBf,0)+'</b></div>'+
+    '<div>حجم الإحلال: <b>'+f(rpl,2)+'</b> م³ · نقالات إحلال: <b>'+f(tripsRpl,0)+'</b></div>'+
+    '<div class="big">فائض تقريبي يُنقل خارج الموقع: '+f(Math.max(surplus,0),2)+' م³ ('+f(tripsOut,0)+' نقالة)</div>'+
+    '<div class="calc-formula">الحفر = طول × عرض × عمق · الفضفاض = الطبيعي × (1 + الانتفاخ) · الردم الفضفاض = (الحفر × نسبة الردم) × (1 + زيادة الدمك) · النقالات = الحجم ÷ سعة النقالة مقربًا لأعلى</div>';
+    lastText='حصر الحفر والردم:\nحجم الحفر: '+f(v,2)+' م³ | فضفاض النقل: '+f(loose,2)+' م³ ('+f(tripsDig,0)+' نقالة)\nردم مضغوط: '+f(bfCompact,2)+' م³ | فضفاض مطلوب: '+f(bfLoose,2)+' م³ ('+f(tripsBf,0)+' نقالة)\nإحلال: '+f(rpl,2)+' م³ ('+f(tripsRpl,0)+' نقالة)\nفائض يُنقل خارجًا: '+f(Math.max(surplus,0),2)+' م³ ('+f(tripsOut,0)+' نقالة)';
+  };
+  $('copy-res').onclick=function(){
+    if(!lastText)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(function(){btn.textContent='نسخ النتيجة';btn.classList.remove('copied');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastText).then(done).catch(function(){var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();});
+    }else{var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
+  };
+  $('go').onclick();
+})(typeof window!=='undefined'?window:globalThis);
+</script>
+<script src="../../assets/nav.js" defer></script>
+</body>
+</html>

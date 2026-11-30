@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب</title>
+  <meta name="description" content="إزاي تحسب طول قص الكانة من المحيط الداخلي والهوكين، وعدد الكانات بالمسافة ومناطق التكثيف مع كانة البداية، ووزنها بمعادلة ق²/162، بأمثلة محسوبة لكمرة وعمود.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/stirrup-length-count/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب">
+  <meta property="og:description" content="إزاي تحسب طول قص الكانة من المحيط الداخلي والهوكين، وعدد الكانات بالمسافة ومناطق التكثيف مع كانة البداية، ووزنها بمعادلة ق²/162، بأمثلة محسوبة لكمرة وعمود.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/stirrup-length-count/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب">
+  <meta name="twitter:description" content="إزاي تحسب طول قص الكانة من المحيط الداخلي والهوكين، وعدد الكانات بالمسافة ومناطق التكثيف مع كانة البداية، ووزنها بمعادلة ق²/162، بأمثلة محسوبة لكمرة وعمود.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <!-- AdSense: عند اعتماد الحساب ضع كود التحميل هنا في كل الصفحات -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب", "description": "إزاي تحسب طول قص الكانة من المحيط الداخلي والهوكين، وعدد الكانات بالمسافة ومناطق التكثيف مع كانة البداية، ووزنها بمعادلة ق²/162، بأمثلة محسوبة لكمرة وعمود.", "inLanguage": "ar", "keywords": "عدد الكانات, طول قص الكانة, وزن الكانات, تفريد كانات, حساب كانات كمرة", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/stirrup-length-count/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني ومدير مكتب فني", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "حساب عدد الكانات وطول قصها", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/stirrup-length-count/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "طول قص الكانة بيتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "المحيط الداخلي للقطاع بعد خصم الغطاء من كل الجهات + الهوكين (حوالي 10Ø للهوك الواحد استرشاديًا)، مثال: قطاع 25×60 وغطاء 2.5 سم وقطر 8 مم يعطي حوالي 1.66 متر."}}, {"@type": "Question", "name": "ليه بنزود +1 في عدد الكانات؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن القسمة بتديك عدد الفراغات مش عدد الكانات؛ كانة البداية عند أول العنصر لازم تتحسب، فالعدد = (الطول ÷ المسافة) + 1."}}, {"@type": "Question", "name": "إزاي أحسب العدد مع مناطق التكثيف؟", "acceptedAnswer": {"@type": "Answer", "text": "قسّم العنصر لمناطق (تكثيف عند المساند ووسط)، واحسب كل منطقة بطولها ومسافتها لوحدها ثم اجمع وزود كانة الحدود، والرقم النهائي دايمًا من اللوحة المعتمدة."}}, {"@type": "Question", "name": "وزن الكانة بيتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "طول القص بالمتر × وزن المتر الطولي للقطر (ق²/162)؛ قطر 8 مم وزنه 0.395 كجم/متر، فكانة 1.66 متر تزن حوالي 0.656 كجم."}}]}]}</script>
+<script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../">المقالات</a> <span>/</span> <span>حساب عدد الكانات وطول قصها</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">حساب الكانات</span>
+        <h1>حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب</h1>
+        <p class="art-meta">بقلم م. محمود صابر · وقت القراءة: 6 دقائق تقريبًا · بتاريخ 2026-11-30</p>
+        <p class="art-intro">الكانات أصغر بند في التفريد وأكتر بند بيتغلط فيه: كانة بداية منسية، غطاء مش مخصوم، هوكين مش محسوبين. في المقال ده هنحسب الكانة من الأول للآخر: طول القص، العدد بالمسافات ومناطق التكثيف، والوزن — بأمثلة محسوبة على كمرة وعمود.</p>
+      </header>
+
+      <!-- مساحة إعلانية جاهزة: ضع وحدة AdSense هنا بعد الاعتماد -->
+      <div class="ad-slot" aria-hidden="true"></div>
+      <section class="art-section">
+        <h2>طول قص الكانة</h2>
+        <p>الكانة بتتقص بطول = المحيط الداخلي للقطاع + الهوكين. المحيط الداخلي بيتحسب بعد خصم الغطاء الخرساني من كل الجهات: لقطاع مستطيل a×b وغطاء c، المحيط = <span dir="ltr">2 × ((a − 2c) + (b − 2c))</span>. الهوك 135 درجة طوله استرشاديًا 10 أقطار (10Ø) للهوك الواحد، يعني 20Ø للكانة الواحدة.</p>
+        <p><strong>مثال:</strong> كانة عمود 25×60 سم، غطاء 2.5 سم، قطر 8 مم (قاعدة إبهامية استرشادية للتوضيح): المحيط الداخلي = <span dir="ltr">2 × ((25 − 5) + (60 − 5)) = 2 × 75 = 150</span> سم. الهوكين = 20 × 0.8 = 16 سم. طول القص = 150 + 16 = <strong>166 سم = 1.66 متر</strong>.</p>
+      </section>
+      <section class="art-section">
+        <h2>عدد الكانات</h2>
+        <h3>بمسافة واحدة</h3>
+        <p>العدد = (الطول الصافي ÷ المسافة) + 1. كمرة طولها الصافي 4.80 متر وكانات كل 15 سم: 480 ÷ 15 = 32، +1 = <strong>33 كانة</strong>. الواحدة الإضافية دي كانة البداية، ونسيانها من أكتر الغلطات تكرارًا.</p>
+        <h3>مع مناطق تكثيف</h3>
+        <p>لو اللوحة فيها تكثيف عند المساند (زي ما بيحصل في الكمرات والأعمدة)، قسّم العنصر لمناطق واحسب كل منطقة لوحدها. مثال استرشادي: نفس الكمرة، تكثيف 1.20 متر من كل طرف بمسافة 10 سم، والوسط 2.40 متر بمسافة 15 سم: الطرفان = 2 × (120 ÷ 10) = 24، الوسط = 240 ÷ 15 = 16، المجموع 40 + كانة حدود = <strong>41 كانة تقريبًا</strong>. الرقم النهائي دايمًا من اللوحة المعتمدة مش من القاعدة الاسترشادية.</p>
+      </section>
+      <section class="art-section">
+        <h2>وزن الكانات</h2>
+        <p>وزن المتر الطولي لأي قطر = ق² ÷ 162 (ق بالمللي). قطر 8 مم: 64 ÷ 162 = <strong>0.395 كجم/متر</strong>. وزن الكانة الواحدة في مثالنا = 1.66 × 0.395 = <strong>0.656 كجم</strong>. لو العمود عنده 40 كانة: 40 × 0.656 = <strong>26.2 كجم كانات</strong> للعمود الواحد. الأوزان دي بوزن المتر القياسي وبتتطابق مع جداول الحديد التجارية.</p>
+      </section>
+      <section class="art-section">
+        <h2>خطوات عملية للتفريد</h2>
+        <ul>
+          <li>اقرأ القطاع والغطاء والقطر والمسافات من اللوحة المعتمدة، مش من افتراضك.</li>
+          <li>احسب طول قص واحد وتأكد إنه أقل من طول السيخ التجاري (12 متر) مع مراعاة بقايا القص.</li>
+          <li>احسب العدد بالمناطق: تكثيف + وسط + كانة الحدود.</li>
+          <li>اضرب في وزن المتر واجمع على مستوى الدور، وزود نسبة هالك استرشادية للشراء.</li>
+          <li>سجّل كل كانة في جدول التفريد بعلامة تربطها باللوحة.</li>
+        </ul>
+      </section>
+      <section class="art-section">
+        <h2>أخطاء شائعة في حساب الكانات</h2>
+        <ul>
+          <li>نسيان كانة البداية (+1) فيقل العدد عن المطلوب.</li>
+          <li>حساب المحيط بأبعاد القطاع الخارجية بدون خصم الغطاء، فيطول القص وتضيع خامة.</li>
+          <li>نسيان الهوكين أو حسابهم بطول واحد لكل الأقطار.</li>
+          <li>تطبيق مسافة واحدة على عنصر فيه مناطق تكثيف.</li>
+          <li>قص الكانات من سيخ 12 متر بدون خطة تقسيم، فتزيد البقايا والهالك.</li>
+        </ul>
+      </section>
+      <figure style="margin:20px 0;text-align:center">
+          <img src="diagram-stirrups.svg" alt="رسم توضيحي لكمرة مقسمة لمنطقتي تكثيف عند المساند بمسافة 10 سم ومنطقة وسط بمسافة 15 سم مع توزيع الكانات على الطول ومعادلة العدد" style="width:100%;max-width:640px;height:auto" loading="lazy">
+          <figcaption style="font-size:.9em;color:#aaa">عدد الكانات بيتحسب لكل منطقة لوحدها، مع كانة البداية (+1).</figcaption>
+        </figure>
+      <section class="art-section art-sources">
+        <h2>مصادر ومراجع</h2>
+        <ul>
+          <li><a href="https://www.hbrc.edu.eg/ar/egyptian-code-2" target="_blank" rel="noopener">الكود المصري ومواصفات بنود الأعمال — المركز القومي لبحوث الإسكان والبناء</a> — قواعد التسليح وبنود الأعمال وقواعد الحصر.</li>
+          <li>دليل ACI 315 لتفصيل حديد التسليح (Details and Detailing of Concrete Reinforcement) — مرجع نصي.</li>
+        </ul>
+      </section>
+      <section class="art-section" id="faq">
+        <h2>أسئلة شائعة</h2>
+        <h3>طول قص الكانة بيتحسب إزاي؟</h3>
+        <p>المحيط الداخلي للقطاع بعد خصم الغطاء من كل الجهات + الهوكين (حوالي 10Ø للهوك الواحد استرشاديًا)، مثال: قطاع 25×60 وغطاء 2.5 سم وقطر 8 مم يعطي حوالي 1.66 متر.</p>
+        <h3>ليه بنزود +1 في عدد الكانات؟</h3>
+        <p>لأن القسمة بتديك عدد الفراغات مش عدد الكانات؛ كانة البداية عند أول العنصر لازم تتحسب، فالعدد = (الطول ÷ المسافة) + 1.</p>
+        <h3>إزاي أحسب العدد مع مناطق التكثيف؟</h3>
+        <p>قسّم العنصر لمناطق (تكثيف عند المساند ووسط)، واحسب كل منطقة بطولها ومسافتها لوحدها ثم اجمع وزود كانة الحدود، والرقم النهائي دايمًا من اللوحة المعتمدة.</p>
+        <h3>وزن الكانة بيتحسب إزاي؟</h3>
+        <p>طول القص بالمتر × وزن المتر الطولي للقطر (ق²/162)؛ قطر 8 مم وزنه 0.395 كجم/متر، فكانة 1.66 متر تزن حوالي 0.656 كجم.</p>
+      </section>
+      <section class="art-section art-outro">
+        <p>احفظ الترتيب: محيط داخلي بعد خصم الغطاء، هوكين 10Ø لكل هوك، عدد بالمناطق مع كانة البداية، ووزن بمعادلة ق²/162. جرب الحاسبة بأبعاد قطاعاتك وقارن النتيجة بتفريدك.</p>
+      </section>
+
+      <div class="art-cta" data-funnel="1"><p>محتاج تفريد حديد كامل لعناصر مشروعك من اللوحات؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">تفاصيل الخدمة</a></div>
+
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>حاسبة: <a href="../../tools/rebar-per-element-calculator/">حاسبة حديد التسليح لكل عنصر خرساني</a></li>
+<li>حاسبة: <a href="../../tools/slab-reinforcement-calculator/">حاسبة حديد البلاطات المصمتة</a></li>
+<li>مقال: <a href="../../articles/bar-bending-schedule/">جدول تفريد الحديد BBS خطوة بخطوة</a></li>
+<li>مقال: <a href="../../articles/rebar-detailing-rules/">قواعد تفصيل حديد التسليح</a></li></ul></aside>
+
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+</body>
+</html>

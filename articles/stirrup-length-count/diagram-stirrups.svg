@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">توزيع الكانات على كمرة: تكثيف + وسط + تكثيف</text>
+  <g>
+    <rect x="60" y="120" width="520" height="70" fill="#e8e4dc"/>
+    <g stroke="#c9a15a" stroke-width="2">
+      <line x1="90" y1="125" x2="90" y2="185"/><line x1="114" y1="125" x2="114" y2="185"/><line x1="138" y1="125" x2="138" y2="185"/><line x1="162" y1="125" x2="162" y2="185"/>
+      <line x1="478" y1="125" x2="478" y2="185"/><line x1="502" y1="125" x2="502" y2="185"/><line x1="526" y1="125" x2="526" y2="185"/><line x1="550" y1="125" x2="550" y2="185"/>
+      <line x1="230" y1="125" x2="230" y2="185"/><line x1="290" y1="125" x2="290" y2="185"/><line x1="350" y1="125" x2="350" y2="185"/><line x1="410" y1="125" x2="410" y2="185"/>
+    </g>
+    <text x="130" y="105" text-anchor="middle" font-size="12" fill="#7a6420">تكثيف: كل 10 سم</text>
+    <text x="320" y="105" text-anchor="middle" font-size="12" fill="#7a6420">وسط: كل 15 سم</text>
+    <text x="514" y="105" text-anchor="middle" font-size="12" fill="#7a6420">تكثيف: كل 10 سم</text>
+    <g stroke="#666" stroke-width="1"><line x1="60" y1="200" x2="580" y2="200"/><line x1="60" y1="196" x2="60" y2="204"/><line x1="580" y1="196" x2="580" y2="204"/></g>
+    <text x="320" y="220" text-anchor="middle" font-size="12" fill="#666">الطول الصافي للكمرة (مثال: 4.80 م)</text>
+  </g>
+  <g text-anchor="end" font-size="13" fill="#333">
+    <text x="620" y="265">الطرفان: 2 × (120 ÷ 10) = 24 كانة</text>
+    <text x="620" y="292">الوسط: 240 ÷ 15 = 16 كانة</text>
+  </g>
+  <text x="320" y="330" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1a1a1a">الإجمالي = 24 + 16 + كانة البداية = 41 كانة (قيمة استرشادية)</text>
+</svg>
