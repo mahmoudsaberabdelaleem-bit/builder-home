@@ -3,16 +3,10 @@
   <text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">وزن المتر الطولي النظري لكل قطر (كجم/م)</text>
   <text x="620" y="52" text-anchor="end" font-size="11" fill="#888">الوزن = القطر² ÷ 162</text>
   <!-- bars: diameters 8..32, weights 0.395..6.31 ; scale: 6.31kg -> 260px ; baseline x=560 grows left -->
-  <g font-size="12" fill="#333" text-anchor="middle">
-    <!-- 8 -->
-    <rect x="539" y="290" width="34" height="16" fill="#5a87b0"/>
-    <text x="556" y="278">0.40</text><text x="556" y="316">8 مم</text>
-    <!-- 10 -->
-    <rect x="513" y="290" width="34" height="26" fill="#5a87b0"/>
-    <text x="530" y="278" visibility="hidden">0</text>
-    <rect x="505" y="290" width="34" height="26" fill="#5a87b0" visibility="hidden"/>
-    <!-- explicit bars below -->
-  </g>
+  <!-- 8 mm (smallest) -->
+  <rect x="32" y="287" width="40" height="13" fill="#5a87b0"/>
+  <text x="52" y="277" text-anchor="middle" font-size="12" fill="#2f5578">0.40</text>
+  <text x="52" y="316" text-anchor="middle" font-size="12" fill="#333">8 مم</text>
   <!-- Redraw clean: columns from left(largest) to right(smallest) -->
   <g>
     <rect x="500" y="90" width="40" height="210" fill="#b0665a"/>
@@ -51,6 +45,6 @@
     <text x="104" y="261" text-anchor="middle" font-size="12" fill="#2f5578">0.89</text>
     <text x="104" y="316" text-anchor="middle" font-size="12" fill="#333">12 مم</text>
   </g>
-  <line x1="70" y1="300" x2="560" y2="300" stroke="#999"/>
+  <line x1="20" y1="300" x2="560" y2="300" stroke="#999"/>
   <text x="620" y="352" text-anchor="end" font-size="10" fill="#999">أوزان نظرية مقربة — التفاوت المسموح تحدده المواصفات</text>
 </svg>

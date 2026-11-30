@@ -9,18 +9,18 @@
     <text x="330" y="270">سيراميك أرضيات (مليس+مساعد)</text>
   </g>
   <g fill="#c9a15a">
-    <rect x="350" y="72" width="90" height="26"/>
-    <rect x="350" y="117" width="270" height="26"/>
-    <rect x="350" y="162" width="330" height="26" opacity="0.8"/>
-    <rect x="350" y="207" width="200" height="26" opacity="0.8"/>
-    <rect x="350" y="252" width="270" height="26" opacity="0.6"/>
+    <rect x="350" y="72" width="77" height="26"/>
+    <rect x="350" y="117" width="231" height="26"/>
+    <rect x="350" y="162" width="282" height="26" opacity="0.8"/>
+    <rect x="350" y="207" width="171" height="26" opacity="0.8"/>
+    <rect x="350" y="252" width="231" height="26" opacity="0.6"/>
   </g>
   <g font-size="12" fill="#1a1a1a" font-weight="700">
-    <text x="352" y="90">2.5–3.5 م³</text>
-    <text x="352" y="135">8–12 م²</text>
-    <text x="352" y="180">10–15 م²</text>
-    <text x="352" y="225">0.5–1 طن</text>
-    <text x="352" y="270">8–12 م²</text>
+    <text x="419" y="90" text-anchor="end">2.5–3.5 م³</text>
+    <text x="573" y="135" text-anchor="end">8–12 م²</text>
+    <text x="624" y="180" text-anchor="end">10–15 م²</text>
+    <text x="513" y="225" text-anchor="end">0.5–1 طن</text>
+    <text x="573" y="270" text-anchor="end">8–12 م²</text>
   </g>
   <rect x="60" y="300" width="520" height="46" rx="6" fill="#fff" stroke="#c9a15a"/>
   <text x="320" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">المدة = الكمية ÷ (المعدل × عدد الطواقم)</text>

@@ -3,18 +3,18 @@
   <text x="620" y="30" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">مخطط جانت مبسط لمبنى سكني (16 شهرًا)</text>
   <!-- month grid: months 1..16 mapped to x from 560 (m0) down to 80 (m16); width per month = 30px -->
   <g stroke="#e5e2da">
-    <line x1="560" y1="50" x2="560" y2="290"/>
-    <line x1="440" y1="50" x2="440" y2="290"/>
-    <line x1="320" y1="50" x2="320" y2="290"/>
-    <line x1="200" y1="50" x2="200" y2="290"/>
-    <line x1="80" y1="50" x2="80" y2="290"/>
+    <line x1="500" y1="50" x2="560" y2="290"/>
+    <line x1="380" y1="50" x2="440" y2="290"/>
+    <line x1="260" y1="50" x2="320" y2="290"/>
+    <line x1="140" y1="50" x2="200" y2="290"/>
+    <line x1="20" y1="50" x2="20" y2="290"/>
   </g>
   <g font-size="10" fill="#999" text-anchor="middle">
-    <text x="560" y="305">بداية</text>
-    <text x="440" y="305">شهر 4</text>
-    <text x="320" y="305">شهر 8</text>
-    <text x="200" y="305">شهر 12</text>
-    <text x="80" y="305">شهر 16</text>
+    <text x="500" y="305">بداية</text>
+    <text x="380" y="305">شهر 4</text>
+    <text x="260" y="305">شهر 8</text>
+    <text x="140" y="305">شهر 12</text>
+    <text x="20" y="305">شهر 16</text>
   </g>
   <g font-size="12" fill="#333" text-anchor="end">
     <text x="615" y="74">تراخيص وتصميم</text>
@@ -26,14 +26,14 @@
     <text x="615" y="254">مرافق وتسليم</text>
   </g>
   <!-- bars: x = 560 - 30*month -->
-  <rect x="470" y="62" width="90" height="16" fill="#5a87b0"/>
-  <rect x="470" y="92" width="60" height="16" fill="#5a87b0"/>
-  <rect x="380" y="122" width="150" height="16" fill="#c9a15a"/>
-  <rect x="290" y="152" width="90" height="16" fill="#7d9c6a"/>
-  <rect x="230" y="182" width="120" height="16" fill="#7d9c6a"/>
-  <rect x="110" y="212" width="150" height="16" fill="#b0665a"/>
-  <rect x="80" y="242" width="60" height="16" fill="#9c6aa0"/>
+  <rect x="410" y="62" width="90" height="16" fill="#5a87b0"/>
+  <rect x="410" y="92" width="60" height="16" fill="#5a87b0"/>
+  <rect x="320" y="122" width="150" height="16" fill="#c9a15a"/>
+  <rect x="230" y="152" width="90" height="16" fill="#7d9c6a"/>
+  <rect x="170" y="182" width="120" height="16" fill="#7d9c6a"/>
+  <rect x="50" y="212" width="150" height="16" fill="#b0665a"/>
+  <rect x="20" y="242" width="60" height="16" fill="#9c6aa0"/>
   <!-- overlap note -->
-  <text x="335" y="148" text-anchor="middle" font-size="10" fill="#fff">تداخل مع الهيكل</text>
+  <text x="275" y="148" text-anchor="middle" font-size="10" fill="#fff">تداخل مع الهيكل</text>
   <text x="620" y="332" text-anchor="end" font-size="10" fill="#999">أطوال استرشادية — تُفصّل حسب مشروعك في الجدولة المكتوبة</text>
 </svg>
