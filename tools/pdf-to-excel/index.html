@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>تحويل PDF إلى Excel: جداول المقايسات</title>
   <meta name="description" content="حوّل جداول PDF (جدول كميات، مستخلص) إلى Excel (xlsx) داخل المتصفح بدون رفع الملف. أرقام فعلية وصفحة لكل جدول، مع توضيح حدود الأداة.">
   <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/pdf-to-excel/">
@@ -93,8 +95,12 @@
         <p>الملف بيتقرأ داخل صفحتك فقط ومش بيتحمّل على أي سيرفر. الصفحة بتحمّل مكتبات التحويل من شبكة توصيل عامة (jsDelivr)، لكن محتوى ملفك مش بيروح لها.</p>
         <p>تحويل أنواع أخرى: <a href="../pdf-to-word/">PDF إلى Word</a> · <a href="../">كل الأدوات</a> · <a href="../../articles/boq-types/">أنواع المقايسات</a></p>
       </section>
-      <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
-      <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+      <script type="module">
+import * as pdfjsLib from "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.2.67/legacy/build/pdf.min.mjs";
+pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.2.67/legacy/build/pdf.worker.min.mjs";
+window.pdfjsLib = pdfjsLib;
+</script>
+      <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js" integrity="sha384-EnyY0/GSHQGSxSgMwaIPzSESbqoOLSexfnSMN2AP+39Ckmn92stwABZynq1JyzdT" crossorigin="anonymous"></script>
       <section class="art-section">
         <h2>المعادلات والافتراضات</h2>
         <ul>
@@ -294,17 +300,21 @@
       }
     });
   }
-  pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
   $('go').onclick=async function(){
     var f=$('file').files[0];
     dl.style.display='none';
     if(!f){out.textContent='اختار ملف PDF الأول.';return;}
     if(!/\.pdf$/i.test(f.name)&&f.type!=='application/pdf'){out.textContent='الملف لازم يكون PDF.';return;}
     if(f.size>60*1024*1024){out.textContent='الملف كبير (أكتر من 60 ميجا). جرب ملف أصغر.';return;}
+    if(!window.pdfjsLib){out.textContent='جاري تحميل مكتبة قراءة PDF...';
+      var _t0=Date.now();
+      while(!window.pdfjsLib && Date.now()-_t0<20000){ await new Promise(function(r){setTimeout(r,150);}); }
+      if(!window.pdfjsLib){ out.textContent='تعذر تحميل مكتبة قراءة PDF. اتأكد من الإنترنت وحدّث الصفحة وجرّب تاني.'; return; }
+    }
     try{
       out.textContent='جاري قراءة الملف...';
       var buf=await f.arrayBuffer();
-      var doc=await pdfjsLib.getDocument({data:new Uint8Array(buf)}).promise,pages=[],chars=0;
+      var doc=await window.pdfjsLib.getDocument({data:new Uint8Array(buf)}).promise,pages=[],chars=0;
       for(var n=1;n<=doc.numPages;n++){
         out.textContent='جاري قراءة الصفحة '+n+' من '+doc.numPages+'...';
         var pg=await doc.getPage(n),tc=await pg.getTextContent();

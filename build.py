@@ -17,7 +17,7 @@ def is_stub(p):return 'http-equiv="refresh"' in open(p,encoding="utf-8").read(20
 PRI={"index.html":"1.0","tools/index.html":"0.9","prices/index.html":"0.9","services/index.html":"0.8","articles/index.html":"0.8"}
 urls=[]
 for p in sorted(pages):
-    if p.startswith("googlea") or is_stub(p):continue
+    if p.startswith("googlea") or p=="404.html" or is_stub(p):continue
     loc=new+(p[:-len("index.html")] if p.endswith("index.html") else p)
     try:
         d=subprocess.check_output(["git","log","-1","--format=%cs","--",p],text=True).strip()

@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>استخراج النص من الصورة OCR عربي وإنجليزي</title>
   <meta name="description" content="استخرج النص العربي والإنجليزي من صورة أو سكرين شوت داخل المتصفح بدون رفع الصورة لأي سيرفر. مع توضيح حدود الدقة للجداول وخط اليد.">
   <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/image-to-text-ocr/">
@@ -103,7 +105,7 @@
         <p>الصورة بتتقرأ داخل جهازك فقط. الصفحة بتحمّل مكتبة التعرف (Tesseract.js) وملف اللغة من شبكة توصيل عامة (jsDelivr وموقع بيانات Tesseract)، لكن صورتك والنص المستخرج مش بيروحوا لأي مكان.</p>
         <p>أدوات تانية: <a href="../pdf-to-excel/">PDF إلى Excel</a> · <a href="../pdf-to-word/">PDF إلى Word</a> · <a href="../">كل الأدوات</a></p>
       </section>
-      <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js" integrity="sha384-GJqSu7vueQ9qN0E9yLPb3Wtpd7OrgK8KmYzC8T1IysG1bcvxvIO4qtYR/D3A991F" crossorigin="anonymous"></script>
 
       <section class="art-section">
         <h2>المعادلات والافتراضات</h2>
