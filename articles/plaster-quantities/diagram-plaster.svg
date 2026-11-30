@@ -11,7 +11,7 @@
   <rect x="350" y="220" width="60" height="32" fill="#c9a15a" opacity="0.7"/>
   <g font-size="12" fill="#7a6420">
     <text x="452" y="97">مونة 1:3</text>
-    <text x="636" y="169" text-anchor="end" font-size="11">أكتر استهلاكًا للخامات</text>
+    <text x="528" y="169" font-size="11" fill="#7a6420">أكتر استهلاك للخامات</text>
     <text x="422" y="241">الاستلام عليها</text>
   </g>
   <rect x="60" y="290" width="520" height="46" rx="6" fill="#fff" stroke="#c9a15a"/>
