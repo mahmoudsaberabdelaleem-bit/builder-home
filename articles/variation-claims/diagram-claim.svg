@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">مسار المطالبة المنظم</text>
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#999"/></marker></defs>
+  <!-- flow boxes RTL: first on right -->
+  <g font-size="12" fill="#333" text-anchor="middle">
+    <rect x="480" y="70" width="140" height="44" rx="8" fill="#5a87b0"/>
+    <text x="550" y="88" fill="#fff">1. رصد الحدث</text>
+    <text x="550" y="105" fill="#e8f0f7" font-size="10">وتوثيقه فورًا</text>
+
+    <rect x="280" y="70" width="140" height="44" rx="8" fill="#5a87b0"/>
+    <text x="350" y="88" fill="#fff">2. الإخطار الرسمي</text>
+    <text x="350" y="105" fill="#e8f0f7" font-size="10">في الميعاد التعاقدي</text>
+
+    <rect x="80" y="70" width="140" height="44" rx="8" fill="#5a87b0"/>
+    <text x="150" y="88" fill="#fff">3. جمع الأدلة</text>
+    <text x="150" y="105" fill="#e8f0f7" font-size="10">يوميات ومراسلات وصور</text>
+
+    <rect x="280" y="170" width="140" height="44" rx="8" fill="#c9a15a"/>
+    <text x="350" y="188" fill="#fff">4. تقديم المطالبة</text>
+    <text x="350" y="205" fill="#fff" font-size="10">وصف وأساس وحساب</text>
+
+    <rect x="80" y="170" width="140" height="44" rx="8" fill="#7d9c6a"/>
+    <text x="150" y="188" fill="#fff">5. المتابعة والاعتماد</text>
+    <text x="150" y="205" fill="#fff" font-size="10">كتابيًا حتى القرار</text>
+
+    <rect x="180" y="270" width="140" height="44" rx="8" fill="#b0665a"/>
+    <text x="250" y="288" fill="#fff">6. عند الرفض</text>
+    <text x="250" y="305" fill="#fff" font-size="10">التصعيد حسب العقد</text>
+  </g>
+  <g stroke="#999" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="480" y1="92" x2="420" y2="92"/>
+    <line x1="280" y1="92" x2="220" y2="92"/>
+    <line x1="150" y1="114" x2="150" y2="140"/>
+    <line x1="150" y1="140" x2="350" y2="140"/>
+    <line x1="350" y1="140" x2="350" y2="170"/>
+    <line x1="280" y1="192" x2="220" y2="192"/>
+    <line x1="150" y1="214" x2="150" y2="292"/>
+    <line x1="150" y1="292" x2="180" y2="292"/>
+  </g>
+  <text x="620" y="348" text-anchor="end" font-size="10" fill="#999">اعرف ميعاد الإخطار في عقدك قبل وقوع أي حدث</text>
+</svg>

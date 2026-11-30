@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif"><rect width="640" height="420" fill="#fafaf8"/>
+<text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">دورة عمل المكتب الفني</text>
+<circle cx="570" cy="72" r="14" fill="#5a87b0"/><text x="570" y="77" text-anchor="middle" font-size="12" fill="#fff">1</text>
+<text x="540" y="77" text-anchor="end" font-size="13" fill="#333">دراسة العطاء والتسعير</text>
+<line x1="570" y1="86" x2="570" y2="116" stroke="#999" stroke-width="2"/>
+<circle cx="570" cy="138" r="14" fill="#5a87b0"/><text x="570" y="143" text-anchor="middle" font-size="12" fill="#fff">2</text>
+<text x="540" y="143" text-anchor="end" font-size="13" fill="#333">الجدول الزمني وخطة التنفيذ</text>
+<line x1="570" y1="152" x2="570" y2="182" stroke="#999" stroke-width="2"/>
+<circle cx="570" cy="204" r="14" fill="#5a87b0"/><text x="570" y="209" text-anchor="middle" font-size="12" fill="#fff">3</text>
+<text x="540" y="209" text-anchor="end" font-size="13" fill="#333">الحصر وطلبات الخامات</text>
+<line x1="570" y1="218" x2="570" y2="248" stroke="#999" stroke-width="2"/>
+<circle cx="570" cy="270" r="14" fill="#5a87b0"/><text x="570" y="275" text-anchor="middle" font-size="12" fill="#fff">4</text>
+<text x="540" y="275" text-anchor="end" font-size="13" fill="#333">المستخلصات والاعتمادات</text>
+<line x1="570" y1="284" x2="570" y2="314" stroke="#999" stroke-width="2"/>
+<circle cx="570" cy="336" r="14" fill="#5a87b0"/><text x="570" y="341" text-anchor="middle" font-size="12" fill="#fff">5</text>
+<text x="540" y="341" text-anchor="end" font-size="13" fill="#333">التوثيق والتسليم</text>
+<text x="620" y="410" text-anchor="end" font-size="10" fill="#999">قبل وأثناء وبعد التنفيذ</text>
+</svg>

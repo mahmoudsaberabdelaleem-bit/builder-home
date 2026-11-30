@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">من المساحة إلى الكراتين: مثال 50 م² ببلاط 60×60</text>
+  <g>
+    <rect x="470" y="70" width="130" height="56" rx="8" fill="#c9a15a"/>
+    <text x="535" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">مساحة صافية</text>
+    <text x="535" y="116" text-anchor="middle" font-size="13" fill="#fff">50 م²</text>
+    <rect x="255" y="70" width="160" height="56" rx="8" fill="#c9a15a" opacity="0.75"/>
+    <text x="335" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">+ هالك 7%</text>
+    <text x="335" y="116" text-anchor="middle" font-size="13" fill="#fff">53.5 م²</text>
+    <rect x="60" y="70" width="140" height="56" rx="8" fill="#c9a15a" opacity="0.55"/>
+    <text x="130" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">÷ 1.44 م²</text>
+    <text x="130" y="116" text-anchor="middle" font-size="13" fill="#fff">= 38 كرتونة</text>
+    <g stroke="#7a6420" stroke-width="2"><line x1="470" y1="98" x2="415" y2="98"/><line x1="255" y1="98" x2="200" y2="98"/></g>
+  </g>
+  <g font-size="13" fill="#333" text-anchor="end">
+    <text x="620" y="180">بلاطات المتر المربع حسب المقاس (استرشادي):</text>
+  </g>
+  <g font-size="13" fill="#333" text-anchor="end">
+    <text x="300" y="216">60×60</text><text x="300" y="252">80×80</text><text x="300" y="288">40×40</text><text x="300" y="324">25×50 حيطة</text>
+  </g>
+  <g font-size="13" fill="#7a6420" font-weight="700">
+    <rect x="330" y="200" width="80" height="24" fill="#c9a15a" opacity="0.6"/><text x="420" y="217">2.78 بلاطة</text>
+    <rect x="330" y="236" width="45" height="24" fill="#c9a15a" opacity="0.6"/><text x="385" y="253">1.56 بلاطة</text>
+    <rect x="330" y="272" width="180" height="24" fill="#c9a15a" opacity="0.6"/><text x="520" y="289">6.25 بلاطة</text>
+    <rect x="330" y="308" width="230" height="24" fill="#c9a15a" opacity="0.6"/><text x="570" y="325">8 بلاطات</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="380" fill="#fafaf8"/>
+  <text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">اختبار الهبوط (Slump Test)</text>
+  <!-- step 1: filled cone -->
+  <text x="520" y="70" text-anchor="middle" font-size="13" fill="#333">1. القمع مملوء على 3 طبقات</text>
+  <polygon points="470,90 570,90 545,190 495,190" fill="#9fb6c9" stroke="#5a87b0" stroke-width="2"/>
+  <line x1="478" y1="123" x2="562" y2="123" stroke="#5a87b0" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="486" y1="156" x2="554" y2="156" stroke="#5a87b0" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="600" y="127" text-anchor="start" font-size="11" fill="#555">طبقة</text>
+  <text x="600" y="160" text-anchor="start" font-size="11" fill="#555">طبقة</text>
+  <text x="600" y="190" text-anchor="start" font-size="11" fill="#555">طبقة</text>
+  <!-- step 2: lifted cone + slumped concrete -->
+  <text x="200" y="70" text-anchor="middle" font-size="13" fill="#333">2. رفع القمع وقياس الهبوط</text>
+  <polygon points="150,60 250,60 225,160 175,160" fill="none" stroke="#5a87b0" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="168" y="120" width="64" height="120" rx="6" fill="#9fb6c9" stroke="#5a87b0" stroke-width="2"/>
+  <path d="M168,128 q32,-22 64,0 l0,-8 -64,0 z" fill="#9fb6c9"/>
+  <!-- ruler -->
+  <rect x="280" y="80" width="14" height="160" fill="#f0e6c8" stroke="#b3a267"/>
+  <g stroke="#b3a267"><line x1="280" y1="100" x2="294" y2="100"/><line x1="280" y1="120" x2="294" y2="120"/><line x1="280" y1="140" x2="294" y2="140"/><line x1="280" y1="160" x2="294" y2="160"/><line x1="280" y1="180" x2="294" y2="180"/><line x1="280" y1="200" x2="294" y2="200"/><line x1="280" y1="220" x2="294" y2="220"/></g>
+  <!-- arrow between cone top level and slumped top -->
+  <line x1="232" y1="70" x2="232" y2="120" stroke="#b0665a" stroke-width="2" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b0665a"/></marker></defs>
+  <line x1="200" y1="70" x2="280" y2="70" stroke="#b0665a" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="200" y1="120" x2="280" y2="120" stroke="#b0665a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="180" y="200" text-anchor="middle" font-size="12" fill="#7c3f34">قيمة الهبوط بالسنتيمتر</text>
+  <!-- base -->
+  <rect x="80" y="240" width="480" height="12" fill="#bdbdbd"/>
+  <text x="320" y="285" text-anchor="middle" font-size="13" fill="#333">كل طبقة تُدك 25 دكة بالقضيب القياسي قبل ملء اللي بعدها</text>
+  <text x="320" y="310" text-anchor="middle" font-size="13" fill="#333">تُقارن النتيجة بالقيمة المطلوبة في المواصفات أو إذن الصب</text>
+  <text x="620" y="366" text-anchor="end" font-size="10" fill="#999">رسم توضيحي — القيم المقبولة تؤخذ من مواصفات المشروع</text>
+</svg>

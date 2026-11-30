@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">أخطاء الصب على الخط الزمني</text>
+  <g>
+    <rect x="430" y="60" width="170" height="240" rx="8" fill="#c9a15a" opacity="0.35"/>
+    <rect x="235" y="60" width="170" height="240" rx="8" fill="#c9a15a" opacity="0.55"/>
+    <rect x="40" y="60" width="170" height="240" rx="8" fill="#c9a15a" opacity="0.8"/>
+    <g font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">
+      <text x="515" y="90">قبل الصب</text>
+      <text x="320" y="90">أثناء الصب</text>
+      <text x="125" y="90">بعد الصب</text>
+    </g>
+    <g font-size="12.5" fill="#333" text-anchor="middle">
+      <text x="515" y="125">شدة وحديد ناقص</text>
+      <text x="515" y="150">سطح متسخ جاف</text>
+      <text x="515" y="175">لا معدات احتياطية</text>
+      <text x="320" y="125">مياه زيادة</text>
+      <text x="320" y="150">رمي من ارتفاع</text>
+      <text x="320" y="175">هزاز زيادة/أقل</text>
+      <text x="320" y="200">فاصل صب عشوائي</text>
+      <text x="125" y="125">معالجة متأخرة</text>
+      <text x="125" y="150">فك شدة بدري</text>
+      <text x="125" y="175">تحميل مبكر</text>
+    </g>
+    <g stroke="#7a6420" stroke-width="2.5"><line x1="430" y1="180" x2="405" y2="180"/><line x1="235" y1="180" x2="210" y2="180"/></g>
+  </g>
+  <text x="320" y="335" text-anchor="middle" font-size="13" fill="#666">كل غلطة لها قائمة فحص تمنعها قبل ما تحصل</text>
+</svg>

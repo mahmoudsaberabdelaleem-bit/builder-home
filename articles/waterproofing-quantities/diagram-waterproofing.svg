@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="340" fill="#fafaf8"/>
+  <text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">مقطع سطح معزول باللفائف</text>
+  <!-- wall -->
+  <rect x="470" y="70" width="60" height="180" fill="#d9c8a9" stroke="#a9905f"/>
+  <text x="560" y="100" text-anchor="start" font-size="12" fill="#6b531f">الحائط</text>
+  <!-- parapet upstand area: membrane climbing wall -->
+  <rect x="462" y="100" width="8" height="90" fill="#b0665a"/>
+  <text x="456" y="120" text-anchor="end" font-size="11" fill="#7c3f34">وزرة الصعود</text>
+  <text x="456" y="135" text-anchor="end" font-size="11" fill="#7c3f34">≈ 30 سم</text>
+  <line x1="456" y1="145" x2="420" y2="190" stroke="#7c3f34" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- slab -->
+  <rect x="80" y="190" width="450" height="34" fill="#cfcfcf" stroke="#999"/>
+  <text x="80" y="240" font-size="12" fill="#555">البلاطة الخرسانية</text>
+  <!-- membrane on slab -->
+  <rect x="80" y="182" width="390" height="8" fill="#b0665a"/>
+  <text x="230" y="172" text-anchor="middle" font-size="12" fill="#7c3f34">طبقة العزل المائي (لفائف)</text>
+  <!-- protection -->
+  <rect x="80" y="166" width="390" height="16" fill="#7d9c6a"/>
+  <text x="150" y="152" text-anchor="middle" font-size="12" fill="#4a6339">طبقة الحماية</text>
+  <!-- overlap detail -->
+  <g>
+    <rect x="150" y="186" width="60" height="4" fill="#8a4a40"/>
+    <line x1="150" y1="200" x2="150" y2="230" stroke="#5a87b0" stroke-width="1" stroke-dasharray="4 3"/>
+    <line x1="210" y1="200" x2="210" y2="230" stroke="#5a87b0" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="180" y="246" text-anchor="middle" font-size="11" fill="#2f5578">تراكب اللفات ≈ 10 سم</text>
+  </g>
+  <!-- formula -->
+  <rect x="60" y="272" width="520" height="44" rx="6" fill="#fff" stroke="#ddd"/>
+  <text x="570" y="299" text-anchor="end" font-size="13" fill="#333">كمية العزل = (المسطح الصافي + الوزرات) × معامل التراكب 1.15 × عدد الطبقات</text>
+  <text x="620" y="332" text-anchor="end" font-size="10" fill="#999">رسم توضيحي مبسط — التفاصيل التنفيذية حسب نظام العزل المعتمد</text>
+</svg>

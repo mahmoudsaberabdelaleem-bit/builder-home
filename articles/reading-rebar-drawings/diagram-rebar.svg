@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">رموز التسليح في اللوحة الإنشائية</text>
+  <g font-size="14" fill="#1a1a1a">
+    <rect x="330" y="60" width="270" height="90" rx="8" fill="#fff" stroke="#c9a15a"/>
+    <text x="465" y="95" text-anchor="middle" font-size="18" font-weight="700" fill="#7a6420">5Ø16</text>
+    <text x="465" y="125" text-anchor="middle" font-size="13">5 سيخ × قطر 16 مم</text>
+    <rect x="40" y="60" width="270" height="90" rx="8" fill="#fff" stroke="#c9a15a"/>
+    <text x="175" y="95" text-anchor="middle" font-size="18" font-weight="700" fill="#7a6420">Ø8@200</text>
+    <text x="175" y="125" text-anchor="middle" font-size="13">كانة 8 مم كل 200 مم</text>
+  </g>
+  <g>
+    <text x="620" y="200" text-anchor="end" font-size="14" font-weight="700" fill="#1a1a1a">قطاع بلاطة: الفرش والغطاء</text>
+    <rect x="80" y="220" width="480" height="70" fill="#e8e4dc"/>
+    <line x1="90" y1="235" x2="550" y2="235" stroke="#c9a15a" stroke-width="3"/>
+    <line x1="90" y1="275" x2="550" y2="275" stroke="#c9a15a" stroke-width="3"/>
+    <text x="565" y="240" font-size="12" fill="#7a6420">غطاء (علوي)</text>
+    <text x="565" y="280" font-size="12" fill="#7a6420">فرش (سفلي)</text>
+  </g>
+  <text x="320" y="335" text-anchor="middle" font-size="13" fill="#666">اقرأ القيمة المكتوبة دائمًا، لا القياس بمقياس الرسم</text>
+</svg>

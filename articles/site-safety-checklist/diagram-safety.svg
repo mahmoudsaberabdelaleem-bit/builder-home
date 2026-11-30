@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">مناطق فحص السلامة الست في الموقع</text>
+  <g font-size="13.5" fill="#1a1a1a" text-anchor="middle" font-weight="700">
+    <rect x="430" y="60" width="170" height="80" rx="8" fill="#c9a15a"/><text x="515" y="95" fill="#fff">سقالات وحواف</text><text x="515" y="118" fill="#fff" font-size="12">ألواح · رباطات · حواجز</text>
+    <rect x="235" y="60" width="170" height="80" rx="8" fill="#c9a15a" opacity="0.8"/><text x="320" y="95" fill="#fff">كهرباء مؤقتة</text><text x="320" y="118" fill="#fff" font-size="12">لوحات · كابلات</text>
+    <rect x="40" y="60" width="170" height="80" rx="8" fill="#c9a15a" opacity="0.65"/><text x="125" y="95" fill="#fff">معدات رفع</text><text x="125" y="118" fill="#fff" font-size="12">وايرات · خطافات</text>
+    <rect x="430" y="170" width="170" height="80" rx="8" fill="#c9a15a" opacity="0.8"/><text x="515" y="205" fill="#fff">حفر مفتوح</text><text x="515" y="228" fill="#fff" font-size="12">تكسيح · حواجز</text>
+    <rect x="235" y="170" width="170" height="80" rx="8" fill="#c9a15a" opacity="0.65"/><text x="320" y="205" fill="#fff">إطفاء وإسعاف</text><text x="320" y="228" fill="#fff" font-size="12">طفايات · حقيبة</text>
+    <rect x="40" y="170" width="170" height="80" rx="8" fill="#c9a15a" opacity="0.5"/><text x="125" y="205" fill="#fff">وقاية شخصية</text><text x="125" y="228" fill="#fff" font-size="12">خوذة · حذاء · سترة</text>
+  </g>
+  <rect x="60" y="285" width="520" height="50" rx="6" fill="#fff" stroke="#c9a15a"/>
+  <text x="320" y="316" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">يوميًا: جولة 10 دقائق — أسبوعيًا: قائمة موقعة بتاريخها</text>
+</svg>

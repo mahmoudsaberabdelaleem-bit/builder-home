@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">وزن المتر الطولي النظري لكل قطر (كجم/م)</text>
+  <text x="620" y="52" text-anchor="end" font-size="11" fill="#888">الوزن = القطر² ÷ 162</text>
+  <!-- bars: diameters 8..32, weights 0.395..6.31 ; scale: 6.31kg -> 260px ; baseline x=560 grows left -->
+  <g font-size="12" fill="#333" text-anchor="middle">
+    <!-- 8 -->
+    <rect x="539" y="290" width="34" height="16" fill="#5a87b0"/>
+    <text x="556" y="278">0.40</text><text x="556" y="316">8 مم</text>
+    <!-- 10 -->
+    <rect x="513" y="290" width="34" height="26" fill="#5a87b0"/>
+    <text x="530" y="278" visibility="hidden">0</text>
+    <rect x="505" y="290" width="34" height="26" fill="#5a87b0" visibility="hidden"/>
+    <!-- explicit bars below -->
+  </g>
+  <!-- Redraw clean: columns from left(largest) to right(smallest) -->
+  <g>
+    <rect x="500" y="90" width="40" height="210" fill="#b0665a"/>
+    <text x="520" y="80" text-anchor="middle" font-size="12" fill="#7c3f34">6.31</text>
+    <text x="520" y="316" text-anchor="middle" font-size="12" fill="#333">32 مم</text>
+
+    <rect x="448" y="139" width="40" height="161" fill="#c07a6e"/>
+    <text x="468" y="129" text-anchor="middle" font-size="12" fill="#7c3f34">4.83</text>
+    <text x="468" y="316" text-anchor="middle" font-size="12" fill="#333">28 مم</text>
+
+    <rect x="396" y="172" width="40" height="128" fill="#c98a70"/>
+    <text x="416" y="162" text-anchor="middle" font-size="12" fill="#8a4a30">3.85</text>
+    <text x="416" y="316" text-anchor="middle" font-size="12" fill="#333">25 مم</text>
+
+    <rect x="344" y="201" width="40" height="99" fill="#c9a15a"/>
+    <text x="364" y="191" text-anchor="middle" font-size="12" fill="#7a6420">2.98</text>
+    <text x="364" y="316" text-anchor="middle" font-size="12" fill="#333">22 مم</text>
+
+    <rect x="292" y="218" width="40" height="82" fill="#c9a15a"/>
+    <text x="312" y="208" text-anchor="middle" font-size="12" fill="#7a6420">2.47</text>
+    <text x="312" y="316" text-anchor="middle" font-size="12" fill="#333">20 مم</text>
+
+    <rect x="240" y="234" width="40" height="66" fill="#7d9c6a"/>
+    <text x="260" y="224" text-anchor="middle" font-size="12" fill="#4a6339">2.00</text>
+    <text x="260" y="316" text-anchor="middle" font-size="12" fill="#333">18 مم</text>
+
+    <rect x="188" y="248" width="40" height="52" fill="#7d9c6a"/>
+    <text x="208" y="238" text-anchor="middle" font-size="12" fill="#4a6339">1.58</text>
+    <text x="208" y="316" text-anchor="middle" font-size="12" fill="#333">16 مم</text>
+
+    <rect x="136" y="260" width="40" height="40" fill="#5a87b0"/>
+    <text x="156" y="250" text-anchor="middle" font-size="12" fill="#2f5578">1.21</text>
+    <text x="156" y="316" text-anchor="middle" font-size="12" fill="#333">14 مم</text>
+
+    <rect x="84" y="271" width="40" height="29" fill="#5a87b0"/>
+    <text x="104" y="261" text-anchor="middle" font-size="12" fill="#2f5578">0.89</text>
+    <text x="104" y="316" text-anchor="middle" font-size="12" fill="#333">12 مم</text>
+  </g>
+  <line x1="70" y1="300" x2="560" y2="300" stroke="#999"/>
+  <text x="620" y="352" text-anchor="end" font-size="10" fill="#999">أوزان نظرية مقربة — التفاوت المسموح تحدده المواصفات</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif"><rect width="640" height="200" fill="#fafaf8"/>
+<text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">أوراق ملف متابعة التكاليف</text>
+<rect x="450" y="52" width="170" height="34" rx="6" fill="#5a87b0"/>
+<text x="535" y="74" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">الميزانية</text>
+<text x="535" y="100" text-anchor="middle" font-size="12" fill="#333">قيمة كل بند تعاقدي</text>
+<text x="535" y="140" text-anchor="middle" font-size="12" fill="#333">مرجع المقارنة</text>
+<rect x="255" y="52" width="170" height="34" rx="6" fill="#5a87b0"/>
+<text x="340" y="74" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">المصروفات</text>
+<text x="340" y="100" text-anchor="middle" font-size="12" fill="#333">تسجيل يومي بالفواتير</text>
+<text x="340" y="140" text-anchor="middle" font-size="12" fill="#333">خامات وعمالة ومعدات</text>
+<rect x="60" y="52" width="170" height="34" rx="6" fill="#5a87b0"/>
+<text x="145" y="74" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">الملخص</text>
+<text x="145" y="100" text-anchor="middle" font-size="12" fill="#333">مصروف مقابل معتمد</text>
+<text x="145" y="140" text-anchor="middle" font-size="12" fill="#333">إنذار تجاوز مبكر</text>
+<text x="620" y="190" text-anchor="end" font-size="10" fill="#999">الفكرة: رقم واحد يقولك واقف فين</text>
+</svg>

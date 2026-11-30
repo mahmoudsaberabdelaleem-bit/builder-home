@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">خلطة 1:2:4 — مكونات المتر المكعب (استرشادي)</text>
+  <g>
+    <rect x="470" y="70" width="110" height="110" fill="#c9a15a"/>
+    <text x="525" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">أسمنت</text>
+    <text x="525" y="140" text-anchor="middle" font-size="13" fill="#fff">≈ 7 شكاير</text>
+    <rect x="300" y="70" width="130" height="110" fill="#c9a15a" opacity="0.75"/>
+    <text x="365" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">رمل</text>
+    <text x="365" y="140" text-anchor="middle" font-size="13" fill="#fff">≈ 0.42 م³</text>
+    <rect x="60" y="70" width="200" height="110" fill="#c9a15a" opacity="0.55"/>
+    <text x="160" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">سن</text>
+    <text x="160" y="140" text-anchor="middle" font-size="13" fill="#fff">≈ 0.85 م³</text>
+  </g>
+  <text x="330" y="225" text-anchor="middle" font-size="16" font-weight="700" fill="#7a6420">⬇ خلط ودمك ⬇</text>
+  <rect x="190" y="245" width="260" height="70" rx="8" fill="#1a1a1a"/>
+  <text x="320" y="288" text-anchor="middle" font-size="16" font-weight="700" fill="#c9a15a">= 1 م³ خرسانة مسلحة</text>
+</svg>

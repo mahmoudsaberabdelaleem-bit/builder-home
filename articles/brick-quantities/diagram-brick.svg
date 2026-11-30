@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">عدد الطوب الأحمر لكل م² حسب سماكة الحائط (استرشادي)</text>
+  <g font-size="13" fill="#333" text-anchor="end">
+    <text x="370" y="100">ربع طوبة (6 سم)</text>
+    <text x="370" y="180">نص طوبة (12 سم)</text>
+    <text x="370" y="260">طوبة كاملة (25 سم)</text>
+  </g>
+  <rect x="380" y="82" width="52" height="30" fill="#c9a15a"/>
+  <rect x="380" y="162" width="110" height="30" fill="#c9a15a"/>
+  <rect x="380" y="242" width="220" height="30" fill="#c9a15a"/>
+  <g font-size="14" font-weight="700" fill="#7a6420">
+    <text x="442" y="102">≈ 26</text>
+    <text x="500" y="182">≈ 55</text>
+    <text x="610" y="262" text-anchor="end">≈ 110</text>
+  </g>
+  <text x="620" y="320" text-anchor="end" font-size="12" fill="#666">وحدة القياس: طوبة / م² — طوب 25×12×6 سم مع مونة عادية</text>
+</svg>

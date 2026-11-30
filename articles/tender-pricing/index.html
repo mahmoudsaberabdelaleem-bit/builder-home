@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع (التكلفة + الأتعاب + الربح)</title>
+  <meta name="description" content="إزاي تسعّر عطاء أو مناقصة خطوة بخطوة: حساب التكلفة المباشرة للبند، إضافة المصاريف العمومية والإشراف والمخاطر، وصياغة سعر البيع والربح — بمثال رقمي كامل والفرق بين تكلفة البند وسعر بيعه.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/tender-pricing/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع">
+  <meta property="og:description" content="تسعير العطاء خطوة بخطوة: التكلفة المباشرة، المصاريف العمومية، المخاطر، وسعر البيع — بمثال رقمي كامل.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/tender-pricing/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تسعير العطاءات والمناقصات">
+  <meta name="twitter:description" content="من التكلفة المباشرة لسعر البيع: المصاريف العمومية والمخاطر والربح بمثال رقمي كامل.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <!-- AdSense: عند اعتماد الحساب ضع كود التحميل هنا في كل الصفحات -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع (التكلفة + الأتعاب + الربح)","description":"تسعير العطاء خطوة بخطوة: التكلفة المباشرة، المصاريف العمومية، المخاطر، وسعر البيع — بمثال رقمي كامل.","inLanguage":"ar","keywords":"تسعير العطاءات, تسعير المناقصات, تحليل أسعار, تكلفة البند وسعر البيع, مصاريف عمومية","datePublished":"2026-11-30","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/tender-pricing/"},"author":{"@type":"Person","name":"محمود صابر","jobTitle":"مهندس مدني ومدير مكتب فني","url":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"},"publisher":{"@type":"Organization","name":"المكتب الفني بالعربي","url":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"},{"@type":"ListItem","position":2,"name":"المقالات","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"},{"@type":"ListItem","position":3,"name":"تسعير العطاءات والمناقصات","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/tender-pricing/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه الفرق بين تكلفة البند وسعر بيع البند؟","acceptedAnswer":{"@type":"Answer","text":"تكلفة البند هي ما يدفعه المقاول فعلًا لتنفيذ وحدة واحدة منه: خامات وعمالة ومعدات. سعر البيع هو التكلفة بعد إضافة نصيب البند من المصاريف العمومية والإدارية والمخاطر ثم هامش الربح. البيع بالتكلفة أو أقل يعني خسارة محققة مهما كان حجم المشروع."}},{"@type":"Question","name":"كام نسبة المصاريف العمومية والربح في التسعير؟","acceptedAnswer":{"@type":"Answer","text":"لا توجد نسبة إلزامية. المتداول استرشاديًا مصاريف عمومية وإدارية في حدود 5% إلى 10% من التكلفة المباشرة، ومخاطر حسب طبيعة المشروع، وربح في حدود 5% إلى 15%، وتتغير كلها حسب حجم المشروع والمنافسة وسرعة التحصيل."}},{"@type":"Question","name":"إزاي أسعّر بند مش موجود في جدول الكميات؟","acceptedAnswer":{"@type":"Answer","text":"بتحليل سعر جديد: تحدد مكونات البند من خامات وعمالة ومعدات بكمياتها الواقعية لكل وحدة، وتسعرها بأسعار السوق الحالية محدثة، ثم تضيف الأتعاب والربح، وتوثق التحليل لأنه مرجعك عند الاعتماد أو الخلاف."}}]}]}</script>
+<script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a><a href="../../tools/">الحاسبات</a><a href="../../prices/">الأسعار</a><a href="../../articles/">المقالات</a><a href="../../services/">الخدمات</a><a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../">المقالات</a> <span>/</span> <span>تسعير العطاءات والمناقصات</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">تسعير العطاءات</span>
+        <h1>تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع (التكلفة + الأتعاب + الربح)</h1>
+        <p class="art-meta">بقلم م. محمود صابر · وقت القراءة: 7 دقائق تقريبًا · بتاريخ 2026-11-30</p>
+        <p class="art-intro">أخطر قرار مالي في حياة أي مقاول بيتاخد قبل أول يوم شغل: تسعير العطاء. سعر أقل من تكلفتك الحقيقية معناه إنك بتدفع من جيبك عشان تشتغل، وسعر مبالغ فيه معناه خسارة الترسية. في مقالنا عن تحليل سعر متر الخرسانة شرحنا بناء سعر البند الواحد بالتفصيل، وهنا بنكمل الصورة الأكبر: إزاي تسعّر عطاء كامل، من التكلفة المباشرة لسعر البيع، بمثال رقمي. كل النسب في المقال استرشادية وبتتظبط على مشروعك.</p>
+      </header>
+
+      <!-- مساحة إعلانية جاهزة: ضع وحدة AdSense هنا بعد الاعتماد -->
+      <div class="ad-slot" aria-hidden="true"></div>
+      <section class="art-section">
+        <h2>الطبقات الأربع لأي سعر</h2>
+        <p>أي سعر وحدة في جدول الكميات بيتبني من طبقات متراكبة:</p>
+        <ol>
+          <li>التكلفة المباشرة: خامات + عمالة + معدات لتنفيذ وحدة واحدة من البند (متر مكعب خرسانة، متر مربع محارة...).</li>
+          <li>التكاليف غير المباشرة للموقع: إدارة الموقع، سكن وانتقالات، أمن، مرافق مؤقتة، تجهيزات — موزعة على مدة المشروع.</li>
+          <li>المصاريف العمومية والإدارية: إدارة الشركة، محاسبة، تأمينات، تمويل — نسبة على التكلفة.</li>
+          <li>المخاطر والربح: نسبة مخاطر حسب حالة السوق والمشروع، ثم هامش الربح المستهدف.</li>
+        </ol>
+        <figure style="margin:20px 0;text-align:center">
+          <img src="diagram-pricing.svg" alt="رسم شريطي مكدس يوضح بنية سعر البيع: التكلفة المباشرة (خامات وعمالة ومعدات) تشكل القاعدة، وفوقها التكاليف غير المباشرة للموقع، ثم المصاريف العمومية والإدارية، ثم المخاطر، وأخيرًا هامش الربح في القمة" style="width:100%;max-width:640px;height:auto" loading="lazy">
+          <figcaption style="font-size:.9em;color:#aaa">بنية سعر البيع: كل طبقة ناقصة في حسابك بتتخصم من ربحك الحقيقي.</figcaption>
+        </figure>
+      </section>
+      <section class="art-section">
+        <h2>الخطوة 1: التكلفة المباشرة لكل بند</h2>
+        <p>لكل بند في الجدول اعمل تحليل سعر: حدد كمية كل خامة وعدد العمالة والمعدات اللازمة لتنفيذ الوحدة، وسعّرها بأسعار اليوم الفعلية من موردينك مش من ذاكرتك ولا من مشروع قديم. الأرقام دي بتتجمع في شيت تحاليل، وكل تحليل له تاريخ ومرجع أسعار، لأنك هترجع له في التفاوض وفي تسعير الأعمال الإضافية بعدين.</p>
+        <p>متنساش الهالك: خامة بيضيع منها 5% في التنفيذ تكلفتها الحقيقية أعلى من سعر المورد بنفس النسبة. راجع مقال نسب الهالك في الخامات للجدول الكامل.</p>
+      </section>
+      <section class="art-section">
+        <h2>الخطوة 2: التكاليف غير المباشرة</h2>
+        <p>احسب تكلفة بقاء الموقع شغال شهريًا: مهندسين ومراقبين، إدارة، سكن عمال، أوناش ومعدات ثابتة، مياه وكهرباء مؤقتة، أمن ونظافة. اضرب في مدة المشروع بالشهور، وبعدين وزع الإجمالي على قيمة الأعمال، فتطلع نسبة تضاف على التكلفة المباشرة. مشروع مدته سنة موقعه بياكل ضعف مشروع 6 شهور حتى لو نفس الحجم.</p>
+      </section>
+      <section class="art-section">
+        <h2>الخطوة 3: العموميات والمخاطر والربح</h2>
+        <p>المتداول استرشاديًا: مصاريف عمومية وإدارية 5% إلى 10% من التكلفة، نسبة مخاطر حسب المشروع (موقع بعيد، مالك بطيء التحصيل، أسعار خامات متحركة = مخاطر أعلى)، وربح 5% إلى 15% حسب المنافسة وقيمة المشروع الاستراتيجية. النسب دي مش مقدسة: المهم إنك تعرف رقمك أنت من حسابات شركتك الفعلية، مش رقم بتسمعه.</p>
+      </section>
+      <section class="art-section">
+        <h2>مثال رقمي على بند واحد</h2>
+        <p>بند خرسانة مسلحة، تكلفة مباشرة محسوبة بالتحليل: 2,000 جنيه للمتر المكعب (رقم افتراضي للتوضيح):</p>
+        <table>
+          <thead>
+            <tr><th>الطبقة</th><th>النسبة / القيمة</th><th>الناتج (ج/م³)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>تكلفة مباشرة (شاملة الهالك)</td><td>—</td><td>2,000</td></tr>
+            <tr><td>تكاليف موقع غير مباشرة</td><td>8%</td><td>160</td></tr>
+            <tr><td>مصاريف عمومية وإدارية</td><td>7%</td><td>140</td></tr>
+            <tr><td>مخاطر</td><td>5%</td><td>100</td></tr>
+            <tr><td>التكلفة الكاملة</td><td>—</td><td>2,400</td></tr>
+            <tr><td>ربح مستهدف</td><td>10%</td><td>240</td></tr>
+            <tr><td>سعر البيع للبند</td><td>—</td><td>2,640</td></tr>
+          </tbody>
+        </table>
+        <p>لو قدمت بالتكلفة المباشرة 2,000 ظنًا إنك كاسب، فأنت فعليًا خسران 640 جنيه في كل متر مكعب قبل ما تبدأ. الفرق بين التكلفة المباشرة والتكلفة الكاملة هو بالظبط اللي بيضيع على المقاولين الجدد.</p>
+      </section>
+      <section class="art-section">
+        <h2>نصايح تسعير عطاء كامل</h2>
+        <ul>
+          <li>سعّر كل بند بتحليله، وراجع الكميات الكبيرة أولًا: غلطة في أكبر 5 بنود قيمة بتساوي كل البنود الصغيرة مجتمعة.</li>
+          <li>قارن إجمالي عرضك بطريقة تانية مستقلة (تكلفة متر مربع إجمالية مثلًا) كفحص سلامة سريع.</li>
+          <li>ادرس تدفقك النقدي: عطاء بربح 12% وتحصيل بعد 90 يوم ممكن يكون أخطر من عطاء بربح 8% ودفعة مقدمة.</li>
+          <li>وثّق افتراضاتك: أسعار أي مورد اعتمدت، وأي بند سعرته على مواصفة معينة. الافتراض الموثق بيحميك في التفاوض والأوامر التغييرية.</li>
+          <li>لو الكميات غير مؤكدة أو اللوحات ناقصة، سجّل تحفظك كتابة مع العرض بدل ما تدفعه في الأسعار وتخسر الترسية.</li>
+        </ul>
+      </section>
+      <section class="art-section art-sources">
+        <h2>مصادر ومراجع</h2>
+        <ul>
+          <li>قانون تنظيم التعاقدات التي تبرمها الجهات العامة رقم 182 لسنة 2018 — للمناقصات الحكومية — مرجع نصي.</li>
+          <li><a href="https://www.hbrc.edu.eg/ar/egyptian-code-2" target="_blank" rel="noopener">الكود المصري ومواصفات بنود الأعمال — المركز القومي لبحوث الإسكان والبناء</a> — تعريف البنود ووحدات القياس وقواعد الحصر والتنفيذ.</li>
+        </ul>
+      </section>
+      <section class="art-section" id="faq">
+        <h2>أسئلة شائعة</h2>
+        <h3>إيه الفرق بين تكلفة البند وسعر بيع البند؟</h3>
+        <p>تكلفة البند هي ما يدفعه المقاول فعلًا لتنفيذ وحدة واحدة منه: خامات وعمالة ومعدات. سعر البيع هو التكلفة بعد إضافة نصيب البند من المصاريف العمومية والإدارية والمخاطر ثم هامش الربح. البيع بالتكلفة أو أقل يعني خسارة محققة مهما كان حجم المشروع.</p>
+        <h3>كام نسبة المصاريف العمومية والربح في التسعير؟</h3>
+        <p>لا توجد نسبة إلزامية. المتداول استرشاديًا مصاريف عمومية وإدارية في حدود 5% إلى 10% من التكلفة المباشرة، ومخاطر حسب طبيعة المشروع، وربح في حدود 5% إلى 15%، وتتغير كلها حسب حجم المشروع والمنافسة وسرعة التحصيل.</p>
+        <h3>إزاي أسعّر بند مش موجود في جدول الكميات؟</h3>
+        <p>بتحليل سعر جديد: تحدد مكونات البند من خامات وعمالة ومعدات بكمياتها الواقعية لكل وحدة، وتسعرها بأسعار السوق الحالية محدثة، ثم تضيف الأتعاب والربح، وتوثق التحليل لأنه مرجعك عند الاعتماد أو الخلاف.</p>
+      </section>
+      <section class="art-section art-outro">
+        <p>التسعير الصح مش تنزيل أسعار عشان تاخد الشغل، هو معرفة رقمك الحقيقي وبناء السعر فوقه بطبقات مفهومة. اللي بيعرف تكلفته الكاملة بيفاوض بثقة، واللي مش عارفها بيكسب المناقصة ويخسر المشروع.</p>
+      </section>
+
+      <div class="art-cta" data-funnel="1"><p>محتاج حصر الكميات لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">تفاصيل الخدمة</a></div>
+      <div class="ad-slot" aria-hidden="true"></div>
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>مقال: <a href="../../articles/concrete-price-analysis/">تحليل بنود الأسعار: سعر المتر المكعب للخرسانة المسلحة</a></li><li>مقال: <a href="../../articles/waste-ratios/">نسب الهالك في الخامات</a></li><li>مقال: <a href="../../articles/contractor-contract-clauses/">عقد المقاولة: البنود اللي تراجعها قبل التوقيع</a></li><li>أداة مرتبطة: <a href="../../tools/building-quick-estimate/">حاسبة التوقع السريع لكميات وتكلفة المبنى</a></li></ul></aside>
+
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+</body>
+</html>

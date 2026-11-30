@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="260" fill="#fafaf8"/>
+  <text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">الخط الزمني لنهاية المشروع</text>
+  <line x1="60" y1="130" x2="600" y2="130" stroke="#999" stroke-width="2"/>
+  <!-- milestones RTL: rightmost = first -->
+  <g>
+    <circle cx="560" cy="130" r="10" fill="#5a87b0"/>
+    <text x="560" y="105" text-anchor="middle" font-size="12" fill="#333">انتهاء الأعمال</text>
+    <text x="560" y="118" text-anchor="middle" font-size="11" fill="#777">وإخطار المعاينة</text>
+
+    <circle cx="455" cy="130" r="10" fill="#5a87b0"/>
+    <text x="455" y="105" text-anchor="middle" font-size="12" fill="#333">معاينة + قائمة</text>
+    <text x="455" y="118" text-anchor="middle" font-size="11" fill="#777">الملاحظات</text>
+
+    <circle cx="350" cy="130" r="12" fill="#c9a15a"/>
+    <text x="350" y="105" text-anchor="middle" font-size="12" fill="#7a6420" font-weight="700">الاستلام الابتدائي</text>
+    <text x="350" y="118" text-anchor="middle" font-size="11" fill="#777">بداية فترة الصيانة</text>
+
+    <rect x="150" y="124" width="150" height="12" fill="#e5d9bd"/>
+    <text x="225" y="118" text-anchor="middle" font-size="11" fill="#7a6420">فترة الصيانة (غالبًا سنة)</text>
+
+    <circle cx="130" cy="130" r="12" fill="#7d9c6a"/>
+    <text x="130" y="105" text-anchor="middle" font-size="12" fill="#4a6339" font-weight="700">الاستلام النهائي</text>
+    <text x="130" y="118" text-anchor="middle" font-size="11" fill="#777">قفل الملاحظات</text>
+
+    <circle cx="60" cy="130" r="8" fill="#4a6339"/>
+    <text x="60" y="105" text-anchor="middle" font-size="11" fill="#4a6339">إفراج التأمينات</text>
+  </g>
+  <g font-size="11" fill="#666">
+    <text x="350" y="160" text-anchor="middle">تحرير/تخفيض تأمين التنفيذ</text>
+    <text x="130" y="160" text-anchor="middle">تحرير المحتجزات</text>
+  </g>
+  <text x="620" y="246" text-anchor="end" font-size="10" fill="#999">المدد والإفراجات تحكمها نصوص العقد</text>
+</svg>

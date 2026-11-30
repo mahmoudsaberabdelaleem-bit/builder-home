@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">معدلات أداء استرشادية للطاقم / اليوم</text>
+  <g font-size="13" fill="#333" text-anchor="end">
+    <text x="330" y="90">مباني طوب (بنّاء+مساعدان)</text>
+    <text x="330" y="135">محارة حيطان (مليس+مساعد)</text>
+    <text x="330" y="180">نجارة شدة سقف (طاقم)</text>
+    <text x="330" y="225">حدادة تسليح (طاقم)</text>
+    <text x="330" y="270">سيراميك أرضيات (مليس+مساعد)</text>
+  </g>
+  <g fill="#c9a15a">
+    <rect x="350" y="72" width="90" height="26"/>
+    <rect x="350" y="117" width="270" height="26"/>
+    <rect x="350" y="162" width="330" height="26" opacity="0.8"/>
+    <rect x="350" y="207" width="200" height="26" opacity="0.8"/>
+    <rect x="350" y="252" width="270" height="26" opacity="0.6"/>
+  </g>
+  <g font-size="12" fill="#1a1a1a" font-weight="700">
+    <text x="352" y="90">2.5–3.5 م³</text>
+    <text x="352" y="135">8–12 م²</text>
+    <text x="352" y="180">10–15 م²</text>
+    <text x="352" y="225">0.5–1 طن</text>
+    <text x="352" y="270">8–12 م²</text>
+  </g>
+  <rect x="60" y="300" width="520" height="46" rx="6" fill="#fff" stroke="#c9a15a"/>
+  <text x="320" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">المدة = الكمية ÷ (المعدل × عدد الطواقم)</text>
+</svg>

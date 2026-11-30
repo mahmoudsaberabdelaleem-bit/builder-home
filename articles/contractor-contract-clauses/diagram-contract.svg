@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="400" fill="#fafaf8"/>
+  <text x="620" y="34" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">خريطة مراجعة عقد المقاولة قبل التوقيع</text>
+  <!-- vertical spine -->
+  <line x1="560" y1="60" x2="560" y2="360" stroke="#c9a15a" stroke-width="3"/>
+  <!-- items -->
+  <g font-size="13" fill="#333">
+    <circle cx="560" cy="70" r="13" fill="#5a87b0"/><text x="560" y="75" text-anchor="middle" font-size="12" fill="#fff">1</text>
+    <text x="535" y="75" text-anchor="end">النطاق والمستندات المعتمدة</text>
+
+    <circle cx="560" cy="112" r="13" fill="#5a87b0"/><text x="560" y="117" text-anchor="middle" font-size="12" fill="#fff">2</text>
+    <text x="535" y="117" text-anchor="end">نوع العقد: قياس أم مقطوعية</text>
+
+    <circle cx="560" cy="154" r="13" fill="#5a87b0"/><text x="560" y="159" text-anchor="middle" font-size="12" fill="#fff">3</text>
+    <text x="535" y="159" text-anchor="end">الدفعة المقدمة ودورة المستخلصات</text>
+
+    <circle cx="560" cy="196" r="13" fill="#5a87b0"/><text x="560" y="201" text-anchor="middle" font-size="12" fill="#fff">4</text>
+    <text x="535" y="201" text-anchor="end">التأمينات وخطابات الضمان</text>
+
+    <circle cx="560" cy="238" r="13" fill="#b0665a"/><text x="560" y="243" text-anchor="middle" font-size="12" fill="#fff">5</text>
+    <text x="535" y="243" text-anchor="end">الشرط الجزائي: نسبة وسقف وسماح</text>
+
+    <circle cx="560" cy="280" r="13" fill="#b0665a"/><text x="560" y="285" text-anchor="middle" font-size="12" fill="#fff">6</text>
+    <text x="535" y="285" text-anchor="end">تسوية الأسعار بطريقة معلنة</text>
+
+    <circle cx="560" cy="322" r="13" fill="#b0665a"/><text x="560" y="327" text-anchor="middle" font-size="12" fill="#fff">7</text>
+    <text x="535" y="327" text-anchor="end">الأوامر التغييرية وحل النزاع</text>
+  </g>
+  <text x="620" y="386" text-anchor="end" font-size="10" fill="#999">أي بند غير واضح يُسأل عنه كتابيًا قبل التوقيع</text>
+</svg>

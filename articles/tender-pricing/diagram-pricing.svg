@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fafaf8"/>
+  <text x="620" y="32" text-anchor="end" font-size="17" font-weight="700" fill="#1a1a1a">بنية سعر البيع للبند</text>
+  <!-- stacked bar centered -->
+  <g>
+    <rect x="270" y="200" width="180" height="80" fill="#5a87b0"/>
+    <text x="360" y="244" text-anchor="middle" font-size="13" fill="#fff">التكلفة المباشرة</text>
+    <text x="360" y="262" text-anchor="middle" font-size="11" fill="#e8f0f7">خامات + عمالة + معدات (+ الهالك)</text>
+
+    <rect x="270" y="164" width="180" height="36" fill="#7d9c6a"/>
+    <text x="360" y="187" text-anchor="middle" font-size="12" fill="#fff">تكاليف الموقع غير المباشرة</text>
+
+    <rect x="270" y="132" width="180" height="32" fill="#c9a15a"/>
+    <text x="360" y="153" text-anchor="middle" font-size="12" fill="#fff">مصاريف عمومية وإدارية</text>
+
+    <rect x="270" y="104" width="180" height="28" fill="#b0665a"/>
+    <text x="360" y="123" text-anchor="middle" font-size="12" fill="#fff">مخاطر</text>
+
+    <rect x="270" y="68" width="180" height="36" fill="#9c6aa0"/>
+    <text x="360" y="91" text-anchor="middle" font-size="12" fill="#fff">هامش الربح</text>
+  </g>
+  <!-- braces -->
+  <line x1="470" y1="104" x2="470" y2="280" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="482" y="195" font-size="12" fill="#666">التكلفة الكاملة</text>
+  <line x1="470" y1="68" x2="470" y2="104" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- total -->
+  <text x="360" y="310" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">سعر البيع = تكلفة كاملة + ربح</text>
+  <text x="360" y="332" text-anchor="middle" font-size="11" fill="#777">البيع بالتكلفة المباشرة يعني خسارة كل الطبقات اللي فوقها</text>
+  <text x="620" y="352" text-anchor="end" font-size="10" fill="#999">النسب تُشتق من حسابات شركتك الفعلية</text>
+</svg>
