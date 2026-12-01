@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://tessdata.projectnaptha.com; worker-src 'self' blob: https://cdn.jsdelivr.net; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>تحويل PDF إلى DXF بدون رفع الملف | المكتب الفني بالعربي</title>
+  <meta name="description" content="حوّل رسومات PDF المتجهية (من أوتوكاد وما شابه) إلى DXF بنفس الإحداثيات داخل المتصفح، بدون رفع الملف. الملف الممسوح ضوئيًا بيتكشف ومش بيتخمّن.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/pdf-to-dxf/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="تحويل PDF إلى DXF بدون رفع الملف">
+  <meta property="og:description" content="حوّل رسومات PDF المتجهية (من أوتوكاد وما شابه) إلى DXF بنفس الإحداثيات داخل المتصفح، بدون رفع الملف. الملف الممسوح ضوئيًا بيتكشف ومش بيتخمّن.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/pdf-to-dxf/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og/tools-pdf-to-dxf.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تحويل PDF إلى DXF بدون رفع الملف">
+  <meta name="twitter:description" content="حوّل رسومات PDF المتجهية (من أوتوكاد وما شابه) إلى DXF بنفس الإحداثيات داخل المتصفح، بدون رفع الملف. الملف الممسوح ضوئيًا بيتكشف ومش بيتخمّن.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og/tools-pdf-to-dxf.png">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "تحويل PDF إلى DXF", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/pdf-to-dxf/", "inLanguage": "ar", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "description": "حوّل رسومات PDF المتجهية (من أوتوكاد وما شابه) إلى DXF بنفس الإحداثيات داخل المتصفح، بدون رفع الملف. الملف الممسوح ضوئيًا بيتكشف ومش بيتخمّن.", "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}</script>
+  <style>
+    .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
+    .calc-box h2{margin-top:0}
+    .calc-btn{margin-top:14px;background:var(--accent);color:#0a0a0a;font-family:inherit;font-weight:700;border:none;border-radius:24px;padding:8px 26px;cursor:pointer;font-size:1rem}
+    .calc-btn:disabled{opacity:.45;cursor:not-allowed}
+    #cancel{background:transparent;border:1px solid var(--accent);color:var(--accent);margin-inline-start:8px}
+    #drop.over{border-color:var(--accent);background:rgba(212,175,55,.1)}
+    .dxf-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}
+    .dxf-opts label{display:block;font-weight:700;font-size:.92rem;margin-bottom:4px}
+    .dxf-opts .chk{display:flex;align-items:center;gap:8px;font-weight:600}
+    .dxf-opts .chk input{width:auto}
+    #status{margin-top:10px;color:var(--muted)}
+    progress{width:100%;height:8px;margin-top:6px;accent-color:var(--accent)}
+    .dl{display:inline-block;margin:8px 0 0 8px;background:var(--accent);color:#0a0a0a;padding:8px 16px;border-radius:24px;font-weight:700;direction:ltr;text-decoration:none}
+    .pg{background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.3);border-radius:12px;padding:14px 18px;margin:14px 0}
+    .pg h3{margin:0 0 6px}
+    .pg small{color:var(--muted);font-weight:400}
+    .pg .ok{color:#7fd8a0;font-weight:700}
+    .pg .warn{background:rgba(240,179,92,.12);border:1px solid #f0b35c;border-radius:8px;padding:10px 12px;font-weight:700}
+    .pg table{border-collapse:collapse;width:100%;font-size:.9rem}
+    .pg th{text-align:right;width:30%;vertical-align:top;color:var(--muted)}
+    .pg td,.pg th{border-top:1px solid #2f2f2f;padding:6px 4px}
+    .pg td{overflow-wrap:anywhere}
+  </style>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+</head>
+<body>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../../tools/">الحاسبات</a> <span>/</span> <span>PDF إلى DXF</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">أدوات PDF</span>
+        <h1>تحويل PDF إلى DXF</h1>
+      </header>
+      <p class="art-intro">حوّل رسم PDF متجهي (طالع من أوتوكاد أو برنامج رسم) إلى ملف DXF بنفس الإحداثيات، من غير ما الملف يخرج من جهازك.</p>
+      <section class="calc-box" id="conv">
+        <h2>تحويل PDF إلى DXF</h2>
+        <p>يعمل بالكامل داخل المتصفح والملف لا يُرفع لأي سيرفر. يقرأ خطوط ومنحنيات ونصوص الـPDF المتجهي وينقلها إلى DXF بصيغة R2000 تفتح في AutoCAD وLibreCAD. لو الملف صورة ممسوحة ضوئيًا هيقولك كده ومش هيخمّن الخطوط.</p>
+        <div class="file-dropzone" id="drop">
+          <input id="file" class="file-dropzone-input" type="file" accept="application/pdf,.pdf" aria-label="اختر ملف PDF">
+          <span class="file-dropzone-title">اختر ملف PDF من جهازك أو اسحبه هنا</span>
+          <span class="file-dropzone-hint">رسم متجهي (Vector) وليس صورة ممسوحة</span>
+          <span class="file-dropzone-name" id="fileinfo">لم يتم اختيار ملف بعد</span>
+        </div>
+        <div class="dxf-opts">
+          <div><label for="pagesel">الصفحات</label><select id="pagesel" class="calc-select"><option value="all">كل الصفحات</option></select></div>
+          <div><label for="unit">وحدة الرسم الناتج</label><select id="unit" class="calc-select"><option value="mm" selected>مليمتر (مقاس الورقة)</option><option value="cm">سنتيمتر</option><option value="m">متر</option><option value="in">بوصة</option><option value="pt">نقطة PDF (1/72 بوصة)</option></select></div>
+          <div><label for="scale">مقياس الرسم المطبوع 1 : N</label><input id="scale" type="number" min="0.0001" step="any" value="1" dir="ltr"></div>
+          <div><label for="layers">الطبقات</label><select id="layers" class="calc-select"><option value="auto" selected>طبقات الـPDF، وإلا حسب اللون</option><option value="single">طبقة واحدة (0)</option></select></div>
+          <div><label for="curves">المنحنيات</label><select id="curves" class="calc-select"><option value="arcs" selected>أقواس ودوائر حقيقية عند الإمكان، وإلا SPLINE دقيق</option><option value="splines">كل المنحنيات SPLINE دقيق</option></select></div>
+          <div><label class="chk"><input id="fills" type="checkbox" checked> تصدير التظليل الممتلئ (HATCH)</label></div>
+        </div>
+        <button class="calc-btn" type="button" id="convert" disabled>حوّل إلى DXF</button><button class="calc-btn" type="button" id="cancel" hidden>إلغاء</button>
+        <p id="status" aria-live="polite"></p><progress id="bar" value="0" max="1"></progress>
+        <div id="downloads"></div>
+        <div id="report"></div>
+        <p>لو الرسم مطبوع بمقياس 1:50 اكتب 50 في خانة المقياس عشان تاخد أبعاد الواقع. الإحداثيات بتبدأ من الركن السفلي الأيسر للصفحة كما تظهر (بعد الدوران وحدود القص).</p>
+      </section>
+      <div class="cta-bridge-card">
+        <h3>محتاج رسومات تنفيذية أو حصر كميات من اللوحات؟</h3>
+        <p>ابعتلي تفاصيل المشروع واللوحات لتحديد النطاق والمدة والتكلفة كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/shop-drawings/">خدمة الرسومات التنفيذية</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">خدمة حصر الكميات والمقايسات</a>
+        </div>
+      </div>
+      <section class="art-section">
+        <h2>إزاي بيحوّل؟</h2>
+        <ul>
+          <li>الخطوط المستقيمة بتبقى LINE، والخطوط المتصلة بتبقى LWPOLYLINE (بما فيها الأقواس)، والقوس المفرد ARC والدايرة CIRCLE.</li>
+          <li>المنحنى بيتحول لقوس حقيقي بس لو داخل في حدود 0.05% من نصف القطر عن دايرة واحدة (الطريقة المعتادة لرسم الدواير في الـPDF). غير كده بيفضل SPLINE بنقط التحكم الأصلية من الـPDF.</li>
+          <li>الأشكال الممتلئة بتبقى HATCH، والنص الحقيقي بيبقى TEXT بموضعه وارتفاعه ودورانه. النص العربي بيتجمّع في سطر واحد بترتيبه المنطقي ومحاذي لليمين.</li>
+          <li>الطبقات: لو الـPDF فيه طبقات (أوتوكاد بيحفظها) بتتنقل بأسمائها، وإلا طبقة لكل لون.</li>
+          <li>الاختبار على رسم معروف: 330 من 330 خط مستقيم و88 من 88 قوس ودايرة اتطابقوا، والنص بنفس الموضع والارتفاع والدوران، والصفحات المدورة سليمة. صفحة فيها 300 ألف خط اتحولت في حوالي ثانيتين.</li>
+        </ul>
+        <h2>حدود الأداة بصراحة</h2>
+        <ul>
+          <li>الملفات الممسوحة (صور) مبتتحوّلش: مفيش فيها خطوط ولا إحداثيات، والأداة بترفضها ومبتعملش ملف DXF.</li>
+          <li>الدقة هي دقة الـPDF نفسه. الـPDF بيحفظ الإحداثيات بعدد محدود من الخانات العشرية، ومع مقياس الطباعة (مثلًا 1:100) ممكن تحصل خطوات في حدود 0.1 مم في الواقع. الأداة نفسها مبتضيفش فرق ملحوظ.</li>
+          <li>النص اللي مرسوم كخطوط مفرغة (Outline) بيجي HATCH ومش بيرجع نص. مفيش OCR.</li>
+          <li>النص بيتكتب بخط Standard (arial.ttf) وعرض الحرف 1، فعرض الجملة في برنامج الرسم ممكن يختلف عن الـPDF لو الخط مختلف. الموضع والارتفاع والدوران هي الدقيقة. مفيش MTEXT، كل سطر TEXT لوحده.</li>
+          <li>الـClipping مبيتطبقش، والـPatterns والشفافية وأشكال نهايات الخطوط مبتتنقلش. سمك الخط بيتقرب لأقرب سمك قياسي في DXF، والـDash phase بيتشال.</li>
+          <li>الطبقات المخفية في الـPDF مبتتصدّرش. الملفات المحمية بكلمة مرور بتترفض.</li>
+          <li>الصفحة اتجربت على Chrome بس. أوتوكاد نفسه ماكانش متاح للتجربة، لكن الملف بيعدي قراءة وفحص ezdxf الصارم وبيتفتح في LibreOffice. افتح أول ملف واتأكد منه قبل ما تعتمد على الباقي.</li>
+        </ul>
+        <div class="key-note">الأداة مجانية. راجع ملف الـDXF الناتج في برنامج الرسم قبل ما تعتمد عليه في الحصر أو التنفيذ.</div>
+        <h2>خصوصية ملفاتك</h2>
+        <p>الملف بيتقرأ داخل صفحتك فقط ومش بيتحمّل على أي سيرفر. مكتبة قراءة الـPDF (pdf.js) محفوظة على الموقع نفسه ومش بتتحمّل من خدمة خارجية.</p>
+        <p>أدوات تانية: <a href="../pdf-to-excel/">PDF إلى Excel</a> · <a href="../pdf-to-word/">PDF إلى Word</a> · <a href="../">كل الأدوات</a></p>
+      </section>
+      <div class="art-cta">
+        <p>محتاج رسومات تنفيذية أو حصر كميات لمشروعك؟</p>
+        <a class="cta-button" href="../../contact/">تواصل معنا</a>
+      </div>
+    </article>
+      <div class="ad-slot" aria-hidden="true"></div>
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>خدمة مرتبطة: <a href="../../services/shop-drawings/">الرسومات التنفيذية</a></li></ul></aside>
+  </main>
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+<script type="module" src="app.js"></script>
+<script src="../../assets/nav.js" defer></script>
+</body>
+</html>
