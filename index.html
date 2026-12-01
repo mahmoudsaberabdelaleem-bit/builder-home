@@ -62,6 +62,12 @@ gtag('config', 'G-HV4ZL11CNP');
     .qf-field input::placeholder { color: #7d7d7d; }
     .qf-field input:focus, .qf-field select:focus { outline: 2px solid var(--accent-color); outline-offset: 1px; }
     .qf-actions { margin-top: 20px; display: flex; flex-direction: column; gap: 20px; align-items: center; justify-content: center; }
+    .qf-prices-wrap { max-width: 640px; margin: 18px auto 0; text-align: right; }
+    .qf-prices { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 22px; }
+    .qf-prices li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px dashed #2e2e2e; font-size: .92rem; color: var(--text-muted); }
+    .qf-prices li b { color: var(--accent-color); white-space: nowrap; }
+    .cta-band .qf-price-note { font-size: .82rem; color: var(--text-muted); margin: 8px auto 0; text-align: right; max-width: 640px; }
+    @media (max-width: 560px) { .qf-prices { grid-template-columns: 1fr; } }
     .cta-band .qf-more { color: var(--accent-color) !important; font-size: .9rem; text-decoration: underline; white-space: nowrap; }
     .cta-band .qf-fallback { color: var(--accent-color) !important; font-size: .85rem; text-decoration: underline; opacity: .9; }
     @media (max-width: 640px) {
@@ -189,6 +195,16 @@ gtag('config', 'G-HV4ZL11CNP');
         <section class="cta-band quote-band fade-in" id="quote">
             <h2>اطلب مقايسة</h2>
             <p>ابعت تفاصيل مشروعك من النموذج، وأرد عليك بعرض مكتوب بالنطاق والمدة قبل ما نبدأ. <a class="qf-more" href="quote/">تفاصيل الخدمة وطريقة الشغل ←</a></p>
+            <div class="qf-prices-wrap">
+                <ul class="qf-prices">
+                    <li><span>حصر كميات ومقايسة</span><b>10 ج/م²، بحد أدنى 5000 ج</b></li>
+                    <li><span>رسم تنفيذي</span><b>600 ج/لوحة، بحد أدنى 6000 ج</b></li>
+                    <li><span>استشارة فنية</span><b>1500 ج/ساعة</b></li>
+                    <li><span>مراجعة تصميم</span><b>من 3500 ج</b></li>
+                </ul>
+                <p class="qf-price-note">الأسعار لا تشمل ضريبة الجدول 10%.</p>
+                <p class="qf-price-note">للمشاريع فوق 5000 م² السعر مقطوع بالاتفاق.</p>
+            </div>
             <form class="quote-form" id="quote-form" action="https://formgong.com/submit" method="POST" novalidate>
                 <input type="hidden" name="access_key" value="fk_syqSuGwzmtLFWrBxEQv6M6PA">
                 <input type="hidden" name="_lang" value="ar">
