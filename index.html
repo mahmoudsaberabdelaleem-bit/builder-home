@@ -50,9 +50,10 @@ gtag('config', 'G-HV4ZL11CNP');
     <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
 
     <style>
-    /* ---- quote form (WhatsApp, no backend) ---- */
-    .quote-form { margin: 20px auto 0; max-width: 780px; text-align: right; }
-    .qf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+    /* ---- quote form (Formgong endpoint) ---- */
+    .quote-form { margin: 20px auto 0; max-width: 640px; text-align: right; }
+    .qf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 560px) { .qf-grid { grid-template-columns: 1fr; } }
     .qf-field { display: flex; flex-direction: column; gap: 6px; font-size: .88rem; color: var(--text-muted); }
     .qf-field input, .qf-field select {
         background: #141414; border: 1px solid #343434; border-radius: 8px; padding: 10px 12px;
@@ -61,9 +62,10 @@ gtag('config', 'G-HV4ZL11CNP');
     .qf-field input::placeholder { color: #7d7d7d; }
     .qf-field input:focus, .qf-field select:focus { outline: 2px solid var(--accent-color); outline-offset: 1px; }
     .qf-actions { margin-top: 20px; display: flex; flex-direction: column; gap: 20px; align-items: center; justify-content: center; }
+    .cta-band .qf-more { color: var(--accent-color) !important; font-size: .9rem; text-decoration: underline; white-space: nowrap; }
     .cta-band .qf-fallback { color: var(--accent-color) !important; font-size: .85rem; text-decoration: underline; opacity: .9; }
     @media (max-width: 640px) {
-        .cta-band.quote-band { padding-bottom: 110px; }
+        .cta-band.quote-band { padding-bottom: 140px; }
     }
     .cta-band .qf-note { margin: 12px auto 0; font-size: .8rem; line-height: 1.7; color: var(--text-muted); text-align: center; max-width: 640px; }
 </style>
@@ -185,41 +187,37 @@ gtag('config', 'G-HV4ZL11CNP');
 
         <!-- =================== QUOTE CTA BAND =================== -->
         <section class="cta-band quote-band fade-in" id="quote">
-            <h2>جاهز تطلب عرض سعر؟</h2>
-            <p>ابعتلي تفاصيل مشروعك على <a href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener" class="inline-whatsapp">واتساب</a>، وأحدد لك النطاق والتكلفة كتابيًا قبل ما نبدأ.</p>
-            <form class="quote-form" id="quote-form" novalidate>
+            <h2>اطلب مقايسة</h2>
+            <p>ابعت تفاصيل مشروعك من النموذج، وأرد عليك بعرض مكتوب بالنطاق والمدة قبل ما نبدأ. <a class="qf-more" href="quote/">تفاصيل الخدمة وطريقة الشغل ←</a></p>
+            <form class="quote-form" id="quote-form" action="https://formgong.com/submit" method="POST" novalidate>
+                <input type="hidden" name="access_key" value="fk_syqSuGwzmtLFWrBxEQv6M6PA">
+                <input type="hidden" name="_lang" value="ar">
+                <input type="hidden" name="الصفحة" value="الرئيسية — اطلب مقايسة">
                 <div class="qf-grid">
-                    <label class="qf-field">نوع الخدمة
-                        <select id="qf-service">
-                            <option value="حصر كميات">حصر كميات</option>
-                            <option value="مقايسة وتسعير">مقايسة وتسعير</option>
-                            <option value="مستخلصات">مستخلصات</option>
-                            <option value="مراجعة شوب دروينج">مراجعة شوب دروينج</option>
-                            <option value="استشارة فنية">استشارة فنية</option>
+                    <label class="qf-field">الاسم
+                        <input id="qf-name" name="الاسم" type="text" required autocomplete="name">
+                    </label>
+                    <label class="qf-field">تليفون أو واتساب
+                        <input id="qf-phone" name="التليفون" type="tel" required autocomplete="tel" inputmode="tel" dir="ltr" placeholder="01xxxxxxxxx">
+                    </label>
+                    <label class="qf-field">نوع الشغل
+                        <select id="qf-service" name="نوع العمل">
+                            <option>مقايسة</option>
+                            <option>مراجعة تصميم</option>
+                            <option>استشارة</option>
                         </select>
                     </label>
-                    <label class="qf-field">المساحة التقريبية (م²)
-                        <input id="qf-area" type="text" inputmode="numeric" placeholder="مثال: 250">
-                    </label>
-                    <label class="qf-field">الموقع أو المدينة
-                        <input id="qf-place" type="text" placeholder="مثال: القاهرة الجديدة">
-                    </label>
-                    <label class="qf-field">اللوحات متاحة؟
-                        <select id="qf-drawings">
-                            <option value="نعم، لوحات كاملة">نعم، لوحات كاملة</option>
-                            <option value="لوحات جزئية">لوحات جزئية</option>
-                            <option value="لا، وصف فقط">لا، وصف فقط</option>
-                        </select>
-                    </label>
-                    <label class="qf-field">المدة المطلوبة
-                        <input id="qf-duration" type="text" placeholder="مثال: أسبوع">
+                    <label class="qf-field">وصف في سطر
+                        <input id="qf-desc" name="الوصف" type="text" required placeholder="مثال: حصر كميات فيلا 300 م²">
                     </label>
                 </div>
+                <div aria-hidden="true" style="position:absolute;inset-inline-start:0;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><input name="botcheck" tabindex="-1" autocomplete="off"></div>
                 <div class="qf-actions">
-                    <button type="button" class="cta-button" id="qf-send">افتح واتساب بالتفاصيل ←</button>
-                    <a class="qf-fallback" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D9%88%D8%A7%D9%84%D9%86%D8%B7%D8%A7%D9%82%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">أو ابعت على واتساب من غير النموذج</a>
+                    <button type="submit" class="cta-button" id="qf-send">ابعت الطلب</button>
+                    <a class="qf-fallback" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">أو كلّمني على واتساب مباشرة</a>
                 </div>
-                <p class="qf-note">النموذج بيفتح واتساب برسالة جاهزة فيها اللي كتبته. مفيش بيانات بتتبعت لسيرفر ولا بتتخزن على الموقع.</p>
+                <p class="qf-note" id="qf-status" role="status" aria-live="polite"></p>
+                <p class="qf-note">الطلب بيوصل لتيليجرام م. محمود صابر عن طريق خدمة Formgong، وبيتحفظ عندهم حتى 30 يومًا، ومش بيتستخدم لأي غرض تاني. <a href="privacy/">سياسة الخصوصية</a>.</p>
             </form>
         </section>
 
@@ -328,26 +326,25 @@ gtag('config', 'G-HV4ZL11CNP');
 
     <script>
     (function () {
+        var form = document.getElementById('quote-form');
+        if (!form) return;
         var btn = document.getElementById('qf-send');
-        if (!btn) return;
-        function val(id) {
-            var el = document.getElementById(id);
-            return el && el.value ? el.value.trim() : '';
-        }
-        window.buildQuoteUrl = function () {
-            var area = val('qf-area');
-            var lines = [
-                'أهلاً م. محمود، عايز أعرف التكلفة والنطاق لمشروع.',
-                'نوع الخدمة: ' + (val('qf-service') || 'غير محدد'),
-                'المساحة: ' + (area ? area + ' م²' : 'غير محدد'),
-                'الموقع: ' + (val('qf-place') || 'غير محدد'),
-                'اللوحات: ' + (val('qf-drawings') || 'غير محدد'),
-                'المدة المطلوبة: ' + (val('qf-duration') || 'غير محدد')
-            ];
-            return 'https://wa.me/201069609878?text=' + encodeURIComponent(lines.join('\n'));
-        };
-        btn.addEventListener('click', function () {
-            window.location.href = window.buildQuoteUrl();
+        var status = document.getElementById('qf-status');
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (form.botcheck && form.botcheck.value) { return; }
+            if (!form.checkValidity()) { form.reportValidity(); return; }
+            btn.disabled = true; status.textContent = 'جارٍ الإرسال...';
+            fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+                .then(function (r) {
+                    if (!r.ok) { throw new Error('bad status'); }
+                    form.reset();
+                    status.textContent = 'وصل طلبك، وهرد عليك في أقرب وقت. شكرًا لك.';
+                })
+                .catch(function () {
+                    status.innerHTML = 'حصلت مشكلة في الإرسال. جرّب تاني أو كلّمني على <a href="https://wa.me/201069609878" target="_blank" rel="noopener">واتساب</a>.';
+                })
+                .finally(function () { btn.disabled = false; });
         });
     })();
     </script>
