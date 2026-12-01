@@ -50,7 +50,7 @@ function download(name, blob) { const a = document.createElement('a'); a.href = 
 async function run() {
   if (!pdfDoc) return;
   cancelFlag = false; $('convert').disabled = true; $('cancel').hidden = false; $('report').innerHTML = ''; $('downloads').innerHTML = '';
-  const opts = { unit: $('unit').value, scale: parseFloat($('scale').value) || 1, layerMode: $('layers').value, curves: $('curves').value, includeFills: $('fills').checked, includeText: true };
+  const opts = { unit: $('unit').value, scale: parseFloat($('scale').value) || 1, layerMode: $('layers').value, curves: $('curves').value, includeFills: $('fills').checked, includeText: true, minTextPt: Math.max(0, parseFloat($('mintext').value) || 0) };
   const sel = $('pagesel').value;
   const pages = sel === 'all' ? Array.from({ length: pdfDoc.numPages }, (_, i) => i + 1) : [parseInt(sel, 10)];
   const zipFiles = [];
@@ -73,6 +73,7 @@ async function run() {
           `<tr><th>أنماط الخطوط المتقطعة</th><td>${s.dashPatterns}</td></tr>` +
           (s.imagesPainted ? `<tr><th>صور لم تُحوَّل</th><td>${s.imagesPainted}</td></tr>` : '') +
           (s.outsideCrop ? `<tr><th>خارج حدود الصفحة (حُذف)</th><td>${s.outsideCrop}</td></tr>` : '') +
+          (s.textDroppedTiny ? `<tr><th>نصوص أصغر من ${s.minTextPt} نقطة (حُذفت)</th><td>${s.textDroppedTiny}</td></tr>` : '') +
           (s.textSkippedInvisible ? `<tr><th>نص مخفي (OCR) تم تجاهله</th><td>${s.textSkippedInvisible}</td></tr>` : '') + '</table>';
         const a = download(name, blob);
       }

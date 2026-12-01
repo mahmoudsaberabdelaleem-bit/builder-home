@@ -25,6 +25,7 @@ export const DEFAULTS = {
   includeFills: true,
   includeText: true,
   includeInvisibleText: false,
+  minTextPt: 0.5,        // text shorter than this on the PAPER (PDF points, independent of unit and scale) is dropped and counted; 0 keeps everything
   cropMargin: 1e-6,      // entities fully outside the crop box are dropped
   yieldEvery: 20000,     // units of work (operators / path segments / subpaths) between yields to the UI
 };
@@ -213,7 +214,7 @@ export async function convertPage(page, ctx, userOpts = {}, onProgress = null, c
   const stats = {
     page: page.pageNumber, rotate: page.rotate, width_pt: W, height_pt: H, view: page.view,
     ops: 0, strokes: 0, fills: 0, imagesPainted: 0, imageCoverage: 0, textItems: 0, textSkippedInvisible: 0,
-    outsideCrop: 0, zeroLength: 0, backgroundFillsSkipped: 0, dashPatterns: 0, arcFit: 0, arcFitRel: 0,
+    outsideCrop: 0, textDroppedTiny: 0, minTextPt: opts.minTextPt, zeroLength: 0, backgroundFillsSkipped: 0, dashPatterns: 0, arcFit: 0, arcFitRel: 0,
     curvesToSpline: 0, hiddenOC: 0,
   };
   const ents = [];
@@ -440,6 +441,7 @@ export async function convertPage(page, ctx, userOpts = {}, onProgress = null, c
       const ux = Mout[0] * t[2] + Mout[2] * t[3], uy = Mout[1] * t[2] + Mout[3] * t[3];
       const height = hypot(ux, uy) || hypot(vx, vy);
       if (!(height > 0)) return;
+      if (height / k < opts.minTextPt) { stats.textDroppedTiny++; return; }
       if (!inCrop([ox, oy, ox, oy])) { stats.outsideCrop++; return; }
       textCount++;
       emit({ t: 'TEXT', x: ox, y: oy, h: height, rot: deg(Math.atan2(vy, vx)), str, right: !!rightEdge }, layer, null, 0, null);

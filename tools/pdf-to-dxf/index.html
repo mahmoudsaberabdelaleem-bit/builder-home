@@ -91,6 +91,7 @@
           <div><label for="scale">مقياس الرسم المطبوع 1 : N</label><input id="scale" type="number" min="0.0001" step="any" value="1" dir="ltr"></div>
           <div><label for="layers">الطبقات</label><select id="layers" class="calc-select"><option value="auto" selected>طبقات الـPDF، وإلا حسب اللون</option><option value="single">طبقة واحدة (0)</option></select></div>
           <div><label for="curves">المنحنيات</label><select id="curves" class="calc-select"><option value="arcs" selected>أقواس ودوائر حقيقية عند الإمكان، وإلا SPLINE دقيق</option><option value="splines">كل المنحنيات SPLINE دقيق</option></select></div>
+          <div><label for="mintext">أصغر ارتفاع نص يُصدَّر (نقطة على الورق)</label><input id="mintext" type="number" min="0" step="0.1" value="0.5" dir="ltr"></div>
           <div><label class="chk"><input id="fills" type="checkbox" checked> تصدير التظليل الممتلئ (HATCH)</label></div>
         </div>
         <button class="calc-btn" type="button" id="convert" disabled>حوّل إلى DXF</button><button class="calc-btn" type="button" id="cancel" hidden>إلغاء</button>
@@ -120,6 +121,7 @@
         <ul>
           <li>الملفات الممسوحة (صور) مبتتحوّلش: مفيش فيها خطوط ولا إحداثيات، والأداة بترفضها ومبتعملش ملف DXF.</li>
           <li>الدقة هي دقة الـPDF نفسه. الـPDF بيحفظ الإحداثيات بعدد محدود من الخانات العشرية، ومع مقياس الطباعة (مثلًا 1:100) ممكن تحصل خطوات في حدود 0.1 مم في الواقع. الأداة نفسها مبتضيفش فرق ملحوظ.</li>
+          <li>النص الأصغر من 0.5 نقطة على الورق بيتحذف بشكل افتراضي (بيظهر عددهم في تقرير الصفحة). غيّر الرقم في خانة «أصغر ارتفاع نص» أو اكتب 0 عشان تحتفظ بكل النصوص.</li>
           <li>النص اللي مرسوم كخطوط مفرغة (Outline) بيجي HATCH ومش بيرجع نص. مفيش OCR.</li>
           <li>النص بيتكتب بخط Standard (arial.ttf) وعرض الحرف 1، فعرض الجملة في برنامج الرسم ممكن يختلف عن الـPDF لو الخط مختلف. الموضع والارتفاع والدوران هي الدقيقة. مفيش MTEXT، كل سطر TEXT لوحده.</li>
           <li>الـClipping مبيتطبقش، والـPatterns والشفافية وأشكال نهايات الخطوط مبتتنقلش. سمك الخط بيتقرب لأقرب سمك قياسي في DXF، والـDash phase بيتشال.</li>
