@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="366" viewBox="0 0 680 366" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3.2" orient="auto">
+      <path d="M0,0 L8,3.2 L0,6.4 z" fill="#8a7a4a"/>
+    </marker>
+  </defs>
+  <rect width="680" height="366" fill="#fafaf8"/>
+  <rect x="6" y="6" width="668" height="354" fill="none" stroke="#d4af37" stroke-width="1.5" rx="10"/>
+  <text x="656" y="42" text-anchor="start" font-size="21" font-weight="700" fill="#1a1a1a">من الصاعدة للكمية النهائية: حصر أعمال الصحي</text>
+  <text x="656" y="68" text-anchor="start" font-size="14" fill="#777">مبنى 4 أدوار و8 شقق — الأرقام بالمتر الطولي واسترشادية</text>
+
+  <rect x="524" y="92" width="144" height="176" rx="8" fill="#eaf1f8" stroke="#7aa3d0" stroke-width="1.5"/>
+  <text x="656" y="124" text-anchor="start" font-size="16" font-weight="700" fill="#1a1a1a">1. الصواعد</text>
+  <text x="656" y="158" text-anchor="start" font-size="14" fill="#333">صرف 110 مم: 32 م</text>
+  <text x="656" y="188" text-anchor="start" font-size="14" fill="#333">تهوية 50 مم: 32 م</text>
+  <text x="656" y="218" text-anchor="start" font-size="14" fill="#333">تغذية باردة: 20 م</text>
+  <text x="656" y="248" text-anchor="start" font-size="14" fill="#333">تغذية ساخنة: 20 م</text>
+
+  <line x1="520" y1="180" x2="502" y2="180" stroke="#8a7a4a" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="354" y="92" width="144" height="176" rx="8" fill="#f6f2e6" stroke="#d4af37" stroke-width="1.5"/>
+  <text x="486" y="124" text-anchor="start" font-size="16" font-weight="700" fill="#1a1a1a">2. 8 شقق</text>
+  <text x="486" y="158" text-anchor="start" font-size="14" fill="#333">صرف 110 مم: 24 م</text>
+  <text x="486" y="188" text-anchor="start" font-size="14" fill="#333">صرف 50 مم: 68 م</text>
+  <text x="486" y="218" text-anchor="start" font-size="14" fill="#333">تغذية باردة: 96 م</text>
+  <text x="486" y="248" text-anchor="start" font-size="14" fill="#333">تغذية ساخنة: 48 م</text>
+
+  <line x1="350" y1="180" x2="332" y2="180" stroke="#8a7a4a" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="184" y="92" width="144" height="176" rx="8" fill="#eef4ee" stroke="#6f9b6f" stroke-width="1.5"/>
+  <text x="316" y="124" text-anchor="start" font-size="16" font-weight="700" fill="#1a1a1a">3. الإجمالي</text>
+  <text x="316" y="158" text-anchor="start" font-size="14" fill="#333">صرف 110 مم: 56 م</text>
+  <text x="316" y="188" text-anchor="start" font-size="14" fill="#333">صرف 50 مم: 100 م</text>
+  <text x="316" y="218" text-anchor="start" font-size="14" fill="#333">تغذية باردة: 116 م</text>
+  <text x="316" y="248" text-anchor="start" font-size="14" fill="#333">تغذية ساخنة: 68 م</text>
+
+  <line x1="180" y1="180" x2="162" y2="180" stroke="#8a7a4a" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="14" y="92" width="144" height="176" rx="8" fill="#f8ece7" stroke="#c0704f" stroke-width="1.5"/>
+  <text x="146" y="124" text-anchor="start" font-size="16" font-weight="700" fill="#1a1a1a">4. بعد الهالك</text>
+  <text x="146" y="158" text-anchor="start" font-size="14" fill="#333">صرف 110 مم: 59 م</text>
+  <text x="146" y="188" text-anchor="start" font-size="14" fill="#333">صرف 50 مم: 105 م</text>
+  <text x="146" y="218" text-anchor="start" font-size="14" fill="#333">تغذية باردة: 122 م</text>
+  <text x="146" y="248" text-anchor="start" font-size="14" fill="#333">تغذية ساخنة: 72 م</text>
+
+  <text x="656" y="300" text-anchor="start" font-size="15" fill="#333">الأدوات الصحية: 56 قطعة بالعدد · الوصلات: 31 وصلة صرف و36 وصلة تغذية</text>
+  <text x="656" y="328" text-anchor="start" font-size="13" fill="#777">المواسير بتتحصر بالمتر الطولي، والأدوات والقطع بالعدد — والأرقام استرشادية.</text>
+</svg>
