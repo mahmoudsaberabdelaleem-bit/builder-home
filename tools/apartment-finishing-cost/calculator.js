@@ -51,8 +51,8 @@ function render(){
  });calculate();
 }
 function calculate(){
- let v;try{v=readInputs();$('validation').textContent='';}catch(e){$('validation').textContent=e.message;['grand','perMeter','subtotal','reserveAmount'].forEach(id=>$(id).textContent='—');$('coverage').textContent='النتيجة متوقفة: صحح المدخلات.';$('breakdown').replaceChildren();return;}
- if(dimensionsDirty){['grand','perMeter','subtotal','reserveAmount'].forEach(id=>$(id).textContent='—');$('coverage').textContent='الأبعاد اتغيرت. اضغط تحديث الكميات لتحديث النتيجة.';$('breakdown').replaceChildren();return;}
+ let v;try{v=readInputs();$('validation').textContent='';}catch(e){$('validation').textContent=e.message;['grand','perMeter','subtotal','reserveAmount'].forEach(id=>$(id).textContent='—');$('coverage').textContent='النتيجة متوقفة: صحح المدخلات.';$('breakdown').replaceChildren();$('emptyState').hidden=true;return;}
+ if(dimensionsDirty){['grand','perMeter','subtotal','reserveAmount'].forEach(id=>$(id).textContent='—');$('coverage').textContent='الأبعاد اتغيرت. اضغط تحديث الكميات لتحديث النتيجة.';$('breakdown').replaceChildren();$('emptyState').hidden=true;return;}
  let total=0,active=0,priced=0,invalid=false;const byGroup={};
  rows.forEach((r,i)=>{
   const q=Number(r.qty), rate=Number(r.rate);const valid=r.qty!==''&&Number.isFinite(q)&&q>=0&&q<=1e9&&(r.rate===''||(Number.isFinite(rate)&&rate>=0&&rate<=1e9));
@@ -62,9 +62,9 @@ function calculate(){
  });
  $('demoBanner').hidden=!demoMode;
  $('totalLabel').textContent=demoMode?'مثال تعليمي فقط + الاحتياطي':'إجمالي البنود المسعّرة + الاحتياطي';
- if(invalid){['grand','perMeter','subtotal','reserveAmount'].forEach(id=>$(id).textContent='—');$('coverage').textContent='فيه كمية أو سعر غير صالح في بند مشمول. صححه الأول.';$('breakdown').replaceChildren();return;}
+ if(invalid){['grand','perMeter','subtotal','reserveAmount'].forEach(id=>$(id).textContent='—');$('coverage').textContent='فيه كمية أو سعر غير صالح في بند مشمول. صححه الأول.';$('breakdown').replaceChildren();$('emptyState').hidden=true;return;}
  const reserve=total*v.reserve/100,grand=total+reserve;
- $('grand').textContent=number(grand);$('subtotal').textContent=number(total);$('reserveAmount').textContent=number(reserve);$('perMeter').textContent=number(grand/v.area);$('moneyLabel').textContent=$('currency').value;
+ $('grand').textContent=number(grand);$('subtotal').textContent=number(total);$('reserveAmount').textContent=number(reserve);$('perMeter').textContent=number(grand/v.area);$('moneyLabel').textContent=$('currency').value;$('emptyState').hidden=grand>0;
  $('coverage').textContent=`تم تسعير ${priced} من ${active} بند مشمول بكمية أكبر من صفر. ${active-priced?'النتيجة جزئية؛ فيه بنود لسه من غير سعر.':'راجع النطاق والكميات قبل الاعتماد.'}`;
  $('breakdown').replaceChildren();
  for(const g of groups){const item=document.createElement('div');const label=document.createElement('span');label.textContent=g;const amount=document.createElement('b');amount.textContent=number(byGroup[g]||0);item.append(label,amount);$('breakdown').append(item);}
