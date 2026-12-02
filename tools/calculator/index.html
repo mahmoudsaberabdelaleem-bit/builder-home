@@ -45,6 +45,20 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-HV4ZL11CNP');
 </script>
+<!-- GA4: حدث ضغط رابط واتساب -->
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+    if (!a || typeof gtag !== 'function') return;
+    gtag('event', 'whatsapp_click', {
+      page_slug: 'calculator',
+      link_text: (a.textContent || '').trim().slice(0, 80),
+      link_url: a.href
+    });
+  }, true);
+})();
+</script>
     <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
@@ -72,6 +86,8 @@ gtag('config', 'G-HV4ZL11CNP');
         <h1>حاسبة كميات الخرسانة والحديد والبلوك</h1>
       </header>
       <p class="art-intro">ثلاث حاسبات سريعة للحصر التقريبي: كمية الخرسانة بالمتر المكعب، وزن الحديد من الأطوال والأقطار، وعدد البلوك أو الطوب للحوائط. كل حاسبة تعرض المعادلة والافتراضات اللي اتحسبت بيها. الحساب بيتم في متصفحك ولا يتم إرسال أي بيانات.</p>
+
+      <p class="price-hint" style="margin-top:14px">مش فاضي تحسب بنفسك؟ ابعت اللوحات على واتساب <a href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D9%88%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">0106 960 9878</a> وأعمل لك الحصر وأحدد النطاق والمدة كتابيًا.</p>
 
       <section class="calc-box" id="concrete">
         <h2>1) كمية الخرسانة (م³)</h2>
