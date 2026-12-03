@@ -41,16 +41,58 @@ def srcp():
     link=f'<a href="{L["url"]}" rel="nofollow noopener">مصراوي عن بوابة الأسعار بمجلس الوزراء (IDSC)</a>' if L.get("url") else "مصراوي عن بوابة الأسعار بمجلس الوزراء (IDSC)"
     return ('<p class="src">المصدر: '+link+'. الأرقام الأصلية من بوابة الأسعار المحلية والعالمية بمركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء (IDSC)، وبننقلها من تقارير مصراوي. في الفحص اللي عملته ماوصلتش لواجهة بيانات عامة للبوابة، فبنعتمد على الصحافة. نقطة التسليم (أرض المصنع أو غيره) مش محددة بوضوح في المصادر، فاعتبر الأرقام استرشادية. أسعار بشاي والمصريين والمراكبي والعتال ثابتة من 26 نوفمبر، وده بيرجح إنها أسعار قوائم مش أسعار تعامل يومية، وكل مصنع ليه سعره. التحديث بقى يومي من الأحد 29 نوفمبر 2026، وأرقام النهارده اتسجلت من تقرير '
      +dar(L["date"])+'. التغير في الجدول محسوب من الأرقام المسجلة عندنا، وممكن يختلف شوية عن الرقم اللي بيذكره التقرير لأن البوابة بتعدّل أرقامها خلال اليوم.'+note+'</p>')
+SER=[("ezz","حديد عز","#d4af37"),("investment","حديد استثماري","#6ea8fe"),("cement","أسمنت رمادي (متوسط)","#7fd48b")]
+def xlab(s):
+    y,m,dd=dparts(s); return f"{dd}/{m}"
+def _panel(keys):
+    W,Hh=640,190; pl,pr,pt,pb=72,66,18,26
+    n=len(H)
+    vals=[H[i][k] for k in keys for i in range(n)]
+    lo,hi=min(vals),max(vals); span=(hi-lo) or 1
+    ylo,yhi=lo-span*0.18,hi+span*0.18
+    def X(i): return pl+(W-pl-pr)*(i/(n-1) if n>1 else 0.5)
+    def Y(v): return pt+(Hh-pt-pb)*(1-(v-ylo)/(yhi-ylo))
+    o=[f'<svg viewBox="0 0 {W} {Hh}" direction="ltr" preserveAspectRatio="xMidYMid meet" style="width:100%;min-width:520px;height:auto;display:block" role="img" aria-label="اتجاه السعر على {n} نقاط مسجلة">']
+    for v,lab in ((hi,num(hi)),(lo,num(lo))):
+        y=Y(v)
+        o.append(f'<line x1="{pl}" y1="{y:.1f}" x2="{W-pr}" y2="{y:.1f}" stroke="#2c2c30" stroke-width="1"/>')
+        o.append(f'<text x="6" y="{y+4:.1f}" fill="#8f8f96" font-size="12" text-anchor="start">{lab}</text>')
+    for i,h in enumerate(H):
+        o.append(f'<text x="{X(i):.1f}" y="{Hh-8}" fill="#8f8f96" font-size="12" text-anchor="middle">{xlab(h["date"])}</text>')
+    for k,nm,col in SER:
+        if k not in keys: continue
+        pts=" ".join(f"{X(i):.1f},{Y(h[k]):.1f}" for i,h in enumerate(H))
+        o.append(f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>')
+        for i,h in enumerate(H):
+            o.append(f'<circle cx="{X(i):.1f}" cy="{Y(h[k]):.1f}" r="{3.6 if i==n-1 else 2.6}" fill="{col}"/>')
+        last=H[-1][k]
+        o.append(f'<text x="{X(n-1)-10:.1f}" y="{Y(last)-11:.1f}" fill="{col}" font-size="13" font-weight="700" text-anchor="end">{num(last)}</text>')
+    o.append('</svg>')
+    return "\n".join(o)
+def chart():
+    if len(H)<3: return ""
+    lg="".join(f'<span style="display:inline-flex;align-items:center;gap:6px"><i style="display:inline-block;width:14px;height:3px;border-radius:2px;background:{c}"></i>{nm}</span>' for k,nm,c in SER)
+    return ('<figure style="margin:18px 0 22px;padding:14px 14px 6px;background:var(--surface,#171717);border:1px solid #2a2a2a;border-radius:12px">\n'
+     f'<div style="display:flex;flex-wrap:wrap;gap:14px;font-size:.9rem;color:#cfcfcf;margin-bottom:6px">{lg}</div>\n'
+     '<div style="font-weight:700;color:#e8e8e8;font-size:.95rem;margin:10px 0 2px">الحديد المسلح (جنيه/طن)</div>\n'
+     '<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">' + _panel(["ezz","investment"]) + '</div>' +
+     '\n<div style="font-weight:700;color:#e8e8e8;font-size:.95rem;margin:14px 0 2px">الأسمنت الرمادي (جنيه/طن)</div>\n'
+     '<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">' + _panel(["cement"]) + '</div>' +
+     f'\n<figcaption style="font-size:.82rem;color:#8f8f96;margin:6px 0 8px">الرسم مبني على {len(H)} نقاط سعر مسجلة، ومحوره الأفقي يوم/شهر. المحور الرأسي لكل بند على مقياسه لوحده عشان فرق السعر بين الحديد والأسمنت.</figcaption>\n</figure>\n')
 def cmp_():
     cards=[]
     for k,n in NAMES:
         c=round(L[k]-Pv[k],2); pc=c/Pv[k]*100
         cards.append(f'  <div class="cmp-card">\n    <div class="cmp-title">{n}</div>\n    <div class="cmp-diff {cls(c)}">{sgn(c)} ج.م/طن ({"+" if pc>0 else "-" if pc<0 else ""}{abs(pc):.2f}%)</div>\n    <div class="cmp-range">{dshort(Pv["date"])}: {num(Pv[k])} ← {dshort(L["date"])}: {num(L[k])} ج.م</div>\n  </div>')
     n=len(H)
-    return (f'<h2>حركة الأسعار بين آخر تحديثين ({dshort(Pv["date"])} ← {dar(L["date"])})</h2>\n'
-     f'<p>الرسم البياني هيظهر بعد تسجيل 7 نقاط تحديث على الأقل، عشان نقطتين مايدوش صورة حقيقية لاتجاه السوق (النقاط المسجلة دلوقتي: {n} من 7). لحد ما يكتمل الرسم، ده ملخص الفرق الفعلي بين آخر تحديثين مسجلين للحديد والأسمنت:</p>\n<div class="cmp-grid">\n'
+    head=(f'<h2>حركة الأسعار من {dshort(H[0]["date"])} لـ {dar(L["date"])}</h2>\n'
+     + chart() +
+     f'\n<p>الرسم فوق مبني على نفس الأرقام اللي في الجدول، من {n} نقطة تحديث مسجلة ({pts_text()}؛ 28 نوفمبر كان ثابت على نفس أرقام 27). النقطة الجديدة بتظهر في الرسم أول ما تتسجل في بيانات الأسعار، ومن غير أي تعديل يدوي.</p>\n')
+    return (head +
+     f'<h2>الفرق بين آخر تحديثين ({dshort(Pv["date"])} ← {dar(L["date"])})</h2>\n<div class="cmp-grid">\n'
      +"\n".join(cards)+'\n</div>\n<div class="cta-row">\n  <a class="cta-button" href="../tools/calculator/">احسب كميات الخرسانة والحديد لمشروعك</a>\n  <a class="cta-outline" href="../services/quantity-surveying/">اطلب حصر كميات وتسعير من اللوحات</a>\n</div>\n'
-     f'<p class="src" style="margin-top:12px">عدد نقاط التحديث المسجلة: {n} من 7 ({pts_text()}؛ 28 نوفمبر كان ثابت على نفس أرقام 27). الرسم البياني بيظهر تلقائيًا مع اكتمال 7 نقاط.</p>')
+     f'<p class="src" style="margin-top:12px">عدد نقاط التحديث المسجلة: {n} ({pts_text()}؛ 28 نوفمبر كان ثابت على نفس أرقام 27). الرسم بيتولد من نفس البيانات دي وقت البناء.</p>')
+
 def widget():
     r=['<tr><th>البند (مصر، استرشادي)</th><th>جنيه / طن</th><th>التغير</th></tr>']
     for k,n in NAMES:

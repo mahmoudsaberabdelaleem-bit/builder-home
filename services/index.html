@@ -91,7 +91,7 @@ gtag('config', 'G-HV4ZL11CNP');
         <p>املأ البيانات الأساسية لتجهيز طلب منظم تقدر تبعته على واتساب، أو تنسخه فورًا لبريد الشركة / المشتريات، أو تبعته من نموذج الموقع بدون واتساب.</p>
       <p><a href="../quote/">أو ابعت الطلب من صفحة اطلب مقايسة</a> — أربع خانات بس، وأرد عليك بعرض مكتوب.</p>
         <div class="qb-grid">
-          <div class="qb-field field-col"><label for="qb-service">الخدمة المطلوبة</label><select id="qb-service"><option value="حصر كميات وتفصيل الأسعار">حصر كميات وتفصيل الأسعار</option><option value="الرسومات التنفيذية (Shop Drawings)">الرسومات التنفيذية (Shop Drawings)</option><option value="استشارة فنية">استشارة فنية</option><option value="التصميم الإنشائي">التصميم الإنشائي</option></select></div>
+          <div class="qb-field field-col"><label for="qb-service">الخدمة المطلوبة</label><select id="qb-service"><option value="حصر كميات وتفصيل الأسعار">حصر كميات وتفصيل الأسعار</option><option value="الرسومات التنفيذية (Shop Drawings)">الرسومات التنفيذية (Shop Drawings)</option><option value="استشارة فنية">استشارة فنية</option><option value="التصميم الإنشائي">التصميم الإنشائي</option><option value="مراجعة تصميم">مراجعة تصميم</option></select></div>
           <div class="qb-field field-col"><label for="qb-project">نوع المشروع</label><select id="qb-project"><option value="فيلا سكنية">فيلا سكنية</option><option value="عمارة / مبنى سكني">عمارة / مبنى سكني</option><option value="مبنى إداري / تجاري">مبنى إداري / تجاري</option><option value="مشروع مقاولات / بنية تحتية">مشروع مقاولات / بنية تحتية</option><option value="أخرى">أخرى</option></select></div>
           <div class="qb-field"><label for="qb-area">المساحة التقريبية / الأدوار</label><input id="qb-area" type="text" placeholder="مثال: 350 م² - دورين"></div>
           <div class="qb-field"><label for="qb-location">الموقع / المدينة</label><input id="qb-location" type="text" placeholder="مثال: القاهرة الجديدة / الرياض"></div>
@@ -122,7 +122,7 @@ gtag('config', 'G-HV4ZL11CNP');
       var txt='السلام عليكم م. محمود صابر،\nأرغب في طلب عرض سعر للخدمة التالية:\n- الخدمة المطلوبة: '+s.value+'\n- نوع المشروع: '+p.value+'\n- المساحة / الحجم: '+(a.value.trim()||'غير محددة بعد')+'\n- الموقع: '+(l.value.trim()||'غير محدد بعد')+'\n- الملفات المتاحة: '+d.value+'\n- المخرجات والمدة المطلوبة: '+(dl.value.trim()||'حسب الاتفاق');
       prev.textContent=txt;
       wa.href='https://wa.me/201069609878?text='+encodeURIComponent(txt);
-      var map={'حصر كميات وتفصيل الأسعار':'حصر كميات وتفصيل الأسعار','الرسومات التنفيذية (Shop Drawings)':'رسومات تنفيذية (شوب دروينج)','استشارة فنية':'استشارة فنية','التصميم الإنشائي':'التصميم الإنشائي'};
+      var map={'حصر كميات وتفصيل الأسعار':'حصر كميات وتفصيل الأسعار','الرسومات التنفيذية (Shop Drawings)':'رسومات تنفيذية (شوب دروينج)','استشارة فنية':'استشارة فنية','التصميم الإنشائي':'التصميم الإنشائي','مراجعة تصميم':'مراجعة تصميم'};
       cf.href='../contact/?service='+encodeURIComponent(map[s.value]||s.value)+'&msg='+encodeURIComponent(txt)+'#contact-form';
       return txt;
     }
