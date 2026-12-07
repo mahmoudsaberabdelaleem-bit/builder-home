@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" role="img" aria-label="مقطع في حمام أثناء اختبار الغمر يوضح منسوب الماء فوق طبقة العزل المائي وفحص السقف من أسفل">
+  <rect width="680" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/>
+    </marker>
+  </defs>
+
+  <text x="660" y="30" text-anchor="start" direction="rtl" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="bold" fill="#111827">اختبار الغمر: ماء فوق العزل وفحص من تحت</text>
+
+  <!-- walls -->
+  <rect x="70" y="70" width="40" height="230" fill="#cfd8dc" stroke="#607d8b" stroke-width="2"/>
+  <rect x="430" y="70" width="40" height="230" fill="#cfd8dc" stroke="#607d8b" stroke-width="2"/>
+
+  <!-- structural slab -->
+  <rect x="110" y="268" width="320" height="32" fill="#b0bec5" stroke="#546e7a" stroke-width="2.5"/>
+
+  <!-- waterproofing membrane with upstands -->
+  <rect x="110" y="262" width="320" height="7" fill="#d4af37"/>
+  <rect x="110" y="222" width="7" height="47" fill="#d4af37"/>
+  <rect x="423" y="222" width="7" height="47" fill="#d4af37"/>
+
+  <!-- water -->
+  <path d="M117,240 q38,-7 76,0 q38,7 76,0 q38,-7 76,0 q38,7 76,0 L423,262 L117,262 Z" fill="#7ec8e3" fill-opacity="0.6"/>
+
+  <!-- reference level -->
+  <line x1="70" y1="238" x2="556" y2="238" stroke="#c62828" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <line x1="556" y1="238" x2="572" y2="235" stroke="#c62828" stroke-width="1.2"/>
+  <text x="632" y="232" text-anchor="start" direction="rtl" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="15" fill="#c62828">منسوب مرجعي</text>
+
+  <line x1="470" y1="265" x2="572" y2="270" stroke="#b8860b" stroke-width="1.2"/>
+  <text x="632" y="274" text-anchor="start" direction="rtl" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="15" fill="#8a6d00">طبقة العزل</text>
+
+  <text x="270" y="256" text-anchor="middle" direction="rtl" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="15" fill="#0b4a6f">ماء بعمق 6 سم</text>
+  <text x="270" y="291" text-anchor="middle" direction="rtl" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="15" fill="#263238">بلاطة خرسانية</text>
+
+  <line x1="270" y1="344" x2="270" y2="306" stroke="#1f2933" stroke-width="2" marker-end="url(#a2)"/>
+  <text x="270" y="368" text-anchor="middle" direction="rtl" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="15" fill="#1f2933">افحص من تحت: رطوبة أو بقع</text>
+</svg>
