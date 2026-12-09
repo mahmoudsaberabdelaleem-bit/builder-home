@@ -93,6 +93,40 @@ def cmp_():
      +"\n".join(cards)+'\n</div>\n<div class="cta-row">\n  <a class="cta-button" href="../tools/calculator/">احسب كميات الخرسانة والحديد لمشروعك</a>\n  <a class="cta-outline" href="../services/quantity-surveying/">اطلب حصر كميات وتسعير من اللوحات</a>\n</div>\n'
      f'<p class="src" style="margin-top:12px">عدد نقاط التحديث المسجلة: {n} ({pts_text()}؛ 28 نوفمبر كان ثابت على نفس أرقام 27). الرسم بيتولد من نفس البيانات دي وقت البناء.</p>')
 
+STEEL=["ezz","investment","bishay","masryeen","marakby","attal"]
+def rng():
+    vals=[L[k] for k in STEEL if k in L]
+    return min(vals),max(vals)
+def dtext(k):
+    v=round(L[k]-Pv[k],2)
+    return "مفيش تغير عن التحديث اللي قبله" if v==0 else f"{sgn(v)} جنيه عن التحديث اللي قبله"
+def answer():
+    lo,hi=rng(); d={n:round(L[k]-Pv[k],2) for k,n in NAMES}
+    if all(v==0 for v in d.values()): chg="مفيش تغير عن التحديث اللي قبله"
+    else: chg="التغير عن التحديث اللي قبله: "+"، ".join(f"{n} {sgn(v)} جنيه" for n,v in d.items() if v!=0)
+    return ('<p class="answer"><strong>آخر تحديث '+dar(L["date"])+'.</strong> سعر طن حديد عز <strong>'
+     +num(L["ezz"])+' جنيه</strong>، والحديد الاستثماري <strong>'+num(L["investment"])+' جنيه</strong>، والأسمنت الرمادي (متوسط) <strong>'
+     +num(L["cement"])+' جنيه</strong>. النطاق المسجل للحديد عندنا من '+num(lo)+' لـ '+num(hi)+' جنيه للطن. '+chg
+     +'. الأرقام استرشادية، واسأل الموزع على سعر النهاردة قبل ما تشتري.</p>')
+def faqs():
+    lo,hi=rng()
+    return [
+     ("أسعار الحديد والأسمنت النهاردة كام في مصر؟",
+      f"آخر تحديث مسجل عندنا {dar(L['date'])}: طن حديد عز {num(L['ezz'])} جنيه، والحديد الاستثماري {num(L['investment'])} جنيه، والأسمنت الرمادي (متوسط) {num(L['cement'])} جنيه. الأرقام من تقارير مصراوي عن بوابة الأسعار بمجلس الوزراء، والتاريخ مكتوب معاها عشان تعرف إذا كانت لسه نهاردة ولا لأ."),
+     ("سعر طن الحديد الاستثماري كام؟",
+      f"الحديد الاستثماري مسجل عندنا بـ{num(L['investment'])} جنيه للطن في {dar(L['date'])}، {dtext('investment')}."),
+     ("أسعار الحديد في مصر بتبدأ من كام؟",
+      f"أقل سعر حديد مسجل في الجدول {num(lo)} جنيه للطن وأعلى سعر {num(hi)} جنيه، والفرق بيرجع لنوع الحديد والمصنع. دي أرقام استرشادية مش عرض سعر من المورد."),
+     ("الأسعار دي نهائية ولا بتختلف؟",
+      "استرشادية. السعر النهائي بيتحدد حسب المصنع والموزع والكمية والنقل والضريبة، وبيختلف من محافظة لمحافظة ومن مورد لمورد. راجع المورد قبل الشراء."),
+     ("بتحدّثوا الأسعار كل يوم؟",
+      f"بنحدّث يوميًا من الأحد للخميس أول ما ينزل تقرير الأسعار، وآخر تحديث مسجل {dar(L['date'])}. لو الرقم ما اتغيرش بنسجله زي ما هو، والتغير بيبان في عمود التغير."),
+     ("ليه حديد بشاي والمصريين والمراكبي والعتال سعرهم ثابت؟",
+      "لأن أرقامهم في المصادر بتفضل ثابتة فترة، وده بيرجح إنها أسعار قوائم مش أسعار تعامل يومية. كل مصنع ليه سعره، والثبات مش معناه إن السوق واقف."),
+    ]
+def faq():
+    body="\n".join(f'<details{" open" if i==0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i,(q,a) in enumerate(faqs()))
+    return '<h2>أسئلة شائعة عن أسعار الحديد والأسمنت</h2>\n'+body
 def widget():
     r=['<tr><th>البند (مصر، استرشادي)</th><th>جنيه / طن</th><th>التغير</th></tr>']
     for k,n in NAMES:
@@ -106,10 +140,13 @@ def render():
     out={}
     s=open(P,encoding="utf-8").read()
     s=between(s,"PR-TABLE",table().rstrip("\n")); s=between(s,"PR-SRC",srcp()); s=between(s,"PR-CMP",cmp_())
+    s=between(s,"PR-ANSWER",answer()); s=between(s,"PR-FAQ",faq())
     m=re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)',s,re.S); ld=json.loads(m.group(2))
     for g in ld["@graph"]:
         if g.get("@type")=="WebPage": g["dateModified"]=L["date"]
         if g.get("@type")=="ItemList": g["itemListElement"]=[{"@type":"ListItem","position":i+1,"name":f"{n}: {num(L[k])} جنيه مصري للطن (استرشادي، {L['date']})"} for i,(k,n) in enumerate(NAMES)]
+    ld["@graph"]=[g for g in ld["@graph"] if g.get("@type")!="FAQPage"]
+    ld["@graph"].append({"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs()]})
     s=s[:m.start(2)]+json.dumps(ld,ensure_ascii=False)+s[m.end(2):]
     out[P]=s
     h=open(HOME,encoding="utf-8").read(); out[HOME]=between(h,"PRICE-WIDGET",widget())
