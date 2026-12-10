@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="680" height="360" fill="#fafaf8"/>
+  <rect x="6" y="6" width="668" height="348" fill="none" stroke="#d4af37" stroke-width="1.5" rx="10"/>
+  <text x="656" y="42" text-anchor="start" font-size="21" font-weight="700" fill="#1a1a1a">فحص الاستواء بالقدة 2 متر</text>
+  <text x="656" y="68" text-anchor="start" font-size="14" fill="#777">شكل توضيحي بدون مقياس رسم</text>
+  <path d="M40 150 L330 150 L330 320 L40 320 Z" fill="#e5dcc8"/>
+  <path d="M40 150 Q185 190 330 150 L330 150 L40 150 Z" fill="#fff3b0"/>
+  <path d="M40 150 Q185 190 330 150 L330 320 L40 320 Z" fill="#e5dcc8"/>
+  <path d="M40 150 Q185 190 330 150" fill="none" stroke="#8a7a58" stroke-width="2"/>
+  <rect x="30" y="140" width="310" height="10" rx="2" fill="#7aa3d0"/>
+  <path d="M185 152 L185 168" stroke="#c0704f" stroke-width="3"/>
+  <path d="M179 162 L185 170 L191 162" fill="none" stroke="#c0704f" stroke-width="3"/>
+  <text x="640" y="125" text-anchor="start" font-size="15" fill="#333">الأزرق: القدة. الأصفر: فجوة الضوء</text>
+  <text x="640" y="190" text-anchor="start" font-size="15" font-weight="700" fill="#c0704f">فجوة ضوء = نقطة واطية</text>
+  <text x="640" y="240" text-anchor="start" font-size="15" fill="#333">المقبول: 2-3 مم تحت القدة</text>
+  <text x="640" y="280" text-anchor="start" font-size="14" fill="#777">بعد الفحص: علّم النقطة وسجّلها</text>
+</svg>

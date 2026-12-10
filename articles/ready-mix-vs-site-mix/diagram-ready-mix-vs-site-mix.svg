@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="680" height="430" fill="#fafaf8"/>
+  <rect x="6" y="6" width="668" height="418" fill="none" stroke="#d4af37" stroke-width="1.5" rx="10"/>
+  <text x="656" y="42" text-anchor="start" font-size="21" font-weight="700" fill="#1a1a1a">نفس الـ100 متر: الفلوس والوقت</text>
+  <text x="656" y="68" text-anchor="start" font-size="14" fill="#777">خرسانة 100 متر مكعب — أرقام استرشادية</text>
+
+  <text x="656" y="102" text-anchor="start" font-size="16" font-weight="700" fill="#1a1a1a">التكلفة الإجمالية</text>
+
+  <text x="656" y="132" text-anchor="start" font-size="15" fill="#333">جاهزة: 205,800 جنيه</text>
+  <rect x="250" y="140" width="400" height="34" rx="5" fill="#d4af37"/>
+  <text x="640" y="163" text-anchor="start" font-size="15" font-weight="700" fill="#1a1a1a">2,058 جنيه للمتر</text>
+
+  <text x="656" y="206" text-anchor="start" font-size="15" fill="#333">خلط موقع: 175,040 جنيه</text>
+  <rect x="310" y="214" width="340" height="34" rx="5" fill="#7aa3d0"/>
+  <text x="640" y="237" text-anchor="start" font-size="15" font-weight="700" fill="#1a1a1a">1,750 جنيه للمتر</text>
+
+  <text x="656" y="284" text-anchor="start" font-size="16" font-weight="700" fill="#1a1a1a">الوقت</text>
+
+  <text x="656" y="314" text-anchor="start" font-size="15" fill="#333">جاهزة: حوالي 4 ساعات صب</text>
+  <rect x="590" y="322" width="60" height="26" rx="5" fill="#6f9b6f"/>
+  <text x="580" y="341" text-anchor="start" font-size="14" fill="#333">4 ساعات</text>
+
+  <text x="656" y="374" text-anchor="start" font-size="15" fill="#333">خلط موقع: يومين على الأقل</text>
+  <rect x="380" y="382" width="270" height="26" rx="5" fill="#c0704f"/>
+  <text x="370" y="401" text-anchor="start" font-size="14" fill="#333">حوالي 18 ساعة خلط</text>
+</svg>
