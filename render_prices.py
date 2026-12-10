@@ -90,7 +90,7 @@ def cmp_():
      f'\n<p>الرسم فوق مبني على نفس الأرقام اللي في الجدول، من {n} نقطة تحديث مسجلة ({pts_text()}؛ 28 نوفمبر كان ثابت على نفس أرقام 27). النقطة الجديدة بتظهر في الرسم أول ما تتسجل في بيانات الأسعار، ومن غير أي تعديل يدوي.</p>\n')
     return (head +
      f'<h2>الفرق بين آخر تحديثين ({dshort(Pv["date"])} ← {dar(L["date"])})</h2>\n<div class="cmp-grid">\n'
-     +"\n".join(cards)+'\n</div>\n<div class="cta-row">\n  <a class="cta-button" href="../tools/calculator/">احسب كميات الخرسانة والحديد لمشروعك</a>\n  <a class="cta-outline" href="../services/quantity-surveying/">اطلب حصر كميات وتسعير من اللوحات</a>\n</div>\n'
+     +"\n".join(cards)+'\n</div>\n<div class="cta-row">\n  <a class="cta-button" href="../articles/calculator/">احسب كميات الخرسانة والحديد لمشروعك</a>\n  <a class="cta-outline" href="../services/quantity-surveying/">اطلب حصر كميات وتسعير من اللوحات</a>\n</div>\n'
      f'<p class="src" style="margin-top:12px">عدد نقاط التحديث المسجلة: {n} ({pts_text()}؛ 28 نوفمبر كان ثابت على نفس أرقام 27). الرسم بيتولد من نفس البيانات دي وقت البناء.</p>')
 
 STEEL=["ezz","investment","bishay","masryeen","marakby","attal"]
@@ -136,11 +136,30 @@ def between(s,name,new,nl=True):
     a=f"<!--{name}-->";b=f"<!--/{name}-->"
     i=s.index(a)+len(a);j=s.index(b); assert s.count(a)==1
     return s[:i]+"\n"+new+"\n"+s[j:]
+
+def products():
+    lo=min(L[k] for k in STEEL if k in L)
+    def block(title,k,extra=""):
+        c=round(L[k]-Pv[k],2)
+        mv=("مفيش تغير عن التحديث اللي قبله ("+dshort(Pv["date"])+").") if c==0 else ("التغير عن التحديث اللي قبله ("+dshort(Pv["date"])+"): "+sgn(c)+" جنيه.")
+        st=since(k)
+        stab="" if st==L["date"] else (" السعر ثابت عند المستوى ده من "+dar(st)+".")
+        return ('<h2>سعر طن '+title+' النهاردة</h2>\n<p>سعر طن '+title+' المسجل عندنا <strong>'+num(L[k])
+                +' جنيه</strong> بتاريخ '+dar(L["date"])+"، و"+mv+stab+extra+'</p>')
+    out=[]
+    out.append(block("حديد عز","ezz"," الرقم استرشادي زي باقي الجدول، ونقطة التسليم (أرض المصنع أو غيرها) مش محددة بوضوح في المصدر."))
+    inv_extra=" الرقم استرشادي زي باقي الجدول، ونقطة التسليم مش محددة بوضوح في المصدر."
+    if round(L["investment"],2)==round(lo,2): inv_extra=" وهو أقل سعر حديد مسجل عندنا دلوقتي."+inv_extra
+    out.append(block("الحديد الاستثماري","investment",inv_extra))
+    out.append(block("حديد العتال","attal"," بشاي والمصريين والمراكبي والعتال أرقامهم في المصادر ثابتة من 26 نوفمبر، والثبات ده بيرجح إنها أسعار قوائم مش أسعار تعامل يومية."))
+    out.append(block("الأسمنت الرمادي","cement"," الرقم متوسط من نفس التقرير، وبيتحرك على مقياسه لوحده بعيد عن الحديد."))
+    return "\n".join(out)
+
 def render():
     out={}
     s=open(P,encoding="utf-8").read()
     s=between(s,"PR-TABLE",table().rstrip("\n")); s=between(s,"PR-SRC",srcp()); s=between(s,"PR-CMP",cmp_())
-    s=between(s,"PR-ANSWER",answer()); s=between(s,"PR-FAQ",faq())
+    s=between(s,"PR-ANSWER",answer()); s=between(s,"PR-PRODUCTS",products()); s=between(s,"PR-FAQ",faq())
     m=re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)',s,re.S); ld=json.loads(m.group(2))
     for g in ld["@graph"]:
         if g.get("@type")=="WebPage": g["dateModified"]=L["date"]
