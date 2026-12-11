@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>حاسبة نسبة التجاوز في بنود المقايسة</title>
+  <meta name="description" content="احسب نسبة التجاوز أو النقص في كل بند مقايسة: الكمية المنفذة مقابل كمية العقد، مع حد تجاوز تحدده أنت وإجمالي المشروع.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/boq-overrun-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="حاسبة نسبة التجاوز في بنود المقايسة">
+  <meta property="og:description" content="نسبة التجاوز أو النقص لكل بند: الكمية المنفذة مقابل كمية المقايسة، مع حد تجاوز تحدده أنت.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/boq-overrun-calculator/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة نسبة التجاوز في بنود المقايسة">
+  <meta name="twitter:description" content="نسبة التجاوز أو النقص لكل بند: الكمية المنفذة مقابل كمية المقايسة، مع حد تجاوز تحدده أنت.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة نسبة التجاوز في بنود المقايسة","url":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/boq-overrun-calculator/","inLanguage":"ar","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"احسب نسبة التجاوز أو النقص في كل بند مقايسة: الكمية المنفذة مقابل كمية العقد، مع حد تجاوز تحدده أنت وإجمالي المشروع.","publisher":{"@type":"Organization","name":"المكتب الفني بالعربي","url":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"},{"@type":"ListItem","position":2,"name":"الحاسبات","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/"},{"@type":"ListItem","position":3,"name":"حاسبة نسبة التجاوز في بنود المقايسة","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/boq-overrun-calculator/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "نسبة التجاوز بتتحسب على إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "على كمية المقايسة (كمية العقد) وهي الأساس في المقام. مش على الكمية المنفذة ولا على الكمية النهائية بعد التسوية، لأن ده بيغيّر الرقم ويخليك تقارن حاجة بحاجة تانية."}}, {"@type": "Question", "name": "لو الكمية المنفذة أقل من المقايسة تتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "بتظهر نسبة سالبة وبنسميها نقص مش تجاوز. الحاسبة مش بتصفّرها، لأن النقص في بند بيفرق في التسوية وفي توزيع الكميات على البنود."}}, {"@type": "Question", "name": "حد التجاوز 10% جاي منين؟", "acceptedAnswer": {"@type": "Answer", "text": "ده حد افتراضي تقدر تغيّره. النسبة الملزمة هي اللي في بند العقد نفسه، ولو العقد صاغها بشكل مختلف، فكلام العقد هو اللي يمشي مش رقم الحاسبة."}}, {"@type": "Question", "name": "إجمالي المشروع بيتجمع إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "بيجمع كميات البنود زي ما هي. لو البنود بوحدات مختلفة (م3 و م2 و عدد) فالإجمالي ده ملخص حسابي مش رقم هندسي، والأصح تقرا البند بند."}}]}</script>
+<script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HV4ZL11CNP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HV4ZL11CNP');
+</script>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+<style>
+  .ov-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}
+  .ov-table th,.ov-table td{border:1px solid rgba(255,255,255,.12);padding:6px;text-align:center}
+  .ov-table th{background:rgba(255,255,255,.06);font-weight:700}
+  .ov-table input{width:100%;min-width:64px;box-sizing:border-box;background:transparent;border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px;color:inherit;font-family:inherit;text-align:center}
+  .ov-table input[type=text]{text-align:right}
+  .ov-row-over td{background:rgba(220,80,80,.12)}
+  .ov-row-under td{background:rgba(80,150,220,.10)}
+  .ov-badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.82rem;font-weight:700;white-space:nowrap}
+  .ov-badge-over{background:rgba(220,80,80,.22)}
+  .ov-badge-under{background:rgba(80,150,220,.22)}
+  .ov-badge-ok{background:rgba(90,180,110,.20)}
+  .ov-tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+  .ov-total td{font-weight:700;background:rgba(255,255,255,.06)}
+  @media (max-width:640px){.ov-table{font-size:.82rem}.ov-table th,.ov-table td{padding:4px}}
+</style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../../tools/">الحاسبات</a> <span>/</span> <span>حاسبة نسبة التجاوز</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">أدوات مقايسات</span>
+        <h1>حاسبة نسبة التجاوز في بنود المقايسة</h1>
+      </header>
+      <p class="art-intro">حط بنود المقايسة والكميات المنفذة، واعرف كل بند تعدّى حد التجاوز ولا لسه، ونسبة التجاوز أو النقص بالظبط. الحساب بيتم في متصفحك ولا يتم إرسال أي بيانات.</p>
+
+      <section class="calc-box" id="overrun">
+        <h2>البنود والكميات</h2>
+        <div class="calc-grid">
+          <label><span class="lbl-text">حد التجاوز (%)</span><input id="thr" type="number" min="0" step="any" value="10"><small class="field-hint">حد تحدده أنت للمقارنة. النسبة الملزمة هي اللي في بند العقد.</small></label>
+        </div>
+        <table class="ov-table" id="ov-table">
+          <thead>
+            <tr><th style="width:26%">البند</th><th style="width:11%">الوحدة</th><th style="width:15%">كمية المقايسة</th><th style="width:15%">الكمية المنفذة</th><th style="width:14%">الفرق</th><th style="width:12%">نسبة التجاوز</th><th style="width:12%">الحالة</th></tr>
+          </thead>
+          <tbody id="ov-body"></tbody>
+        </table>
+        <div class="ov-tools">
+          <button class="calc-btn" type="button" id="add-row">أضف بند</button>
+          <button class="btn-copy" type="button" id="clear-rows">فضّي الجدول</button>
+        </div>
+        <button class="calc-btn" type="button" id="go">احسب</button>
+        <div class="calc-result" id="out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="copy-res">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
+      </section>
+
+      <section class="art-section">
+        <h2>المعادلة وأساس القسمة</h2>
+        <p>نسبة التجاوز = (الكمية المنفذة − كمية المقايسة) ÷ كمية المقايسة × 100. الأساس في المقام هو <strong>كمية المقايسة</strong> — كمية العقد — مش الكمية المنفذة ولا الكمية النهائية بعد أي تسوية. لو غيّرت المقام، الرقم بيتغير ويبقى مش قابل للمقارنة مع باقي البنود ولا مع نص العقد.</p>
+        <p>ولو الكمية المنفذة أقل من المقايسة، الناتج بيطلع بالسالب، وده <strong>نقص</strong> مش تجاوز. الحاسبة مش بتصفّره لأن النقص في بند بيفرق في التسوية وفي إعادة توزيع الكميات.</p>
+        <div class="key-note">حد التجاوز هنا رقم للمقارنة بس. البند اللي بيحكم هو بند التجاوز في عقدك: لو صاغ النسبة أو طريقة حسابها بشكل مختلف، فكلام العقد هو اللي يمشي. الحاسبة مش بتفتي في تفسير العقد ولا في استحقاق أي مبلغ.</div>
+      </section>
+
+      <section class="art-section">
+        <h2>إزاي تقرا النتيجة</h2>
+        <ul>
+          <li><strong>فوق الحد:</strong> البند تعدّى النسبة اللي حددتها. ده اللي محتاج مستند قبل التنفيذ: أمر تغييري أو موافقة كتابية.</li>
+          <li><strong>داخل الحد:</strong> الفرق أقل من الحد، بس لسه محتاج يتوثق في المستخلص.</li>
+          <li><strong>نقص:</strong> نسبة سالبة. راجع البند: هل الكمية اتوزعت على بند تاني، ولا فيه جزء اتنفذ برّه المقايسة؟</li>
+          <li><strong>الإجمالي:</strong> بيجمع كميات البنود زي ما هي. لو البنود بوحدات مختلفة (م³ و م² وعدد) فالإجمالي ملخص حسابي مش رقم هندسي، والأصح تقرا البند بند.</li>
+        </ul>
+        <p>لو محتاج تربط ده بالمستخلص الشهري، شوف <a href="../../articles/subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel بالمعادلات</a> أو <a href="../payment-certificate-calculator/">حاسبة مستخلص مقاول</a>.</p>
+      </section>
+
+      <section class="art-section" id="faq">
+        <h2>أسئلة شائعة</h2>
+        <h3>نسبة التجاوز بتتحسب على إيه؟</h3>
+        <p>على كمية المقايسة (كمية العقد) وهي الأساس في المقام. مش على الكمية المنفذة ولا على الكمية النهائية بعد التسوية.</p>
+        <h3>لو الكمية المنفذة أقل من المقايسة تتحسب إزاي؟</h3>
+        <p>بتظهر نسبة سالبة وبنسميها نقص مش تجاوز. الحاسبة مش بتصفّرها.</p>
+        <h3>حد التجاوز 10% جاي منين؟</h3>
+        <p>ده حد افتراضي تقدر تغيّره. النسبة الملزمة هي اللي في بند العقد نفسه.</p>
+        <h3>إجمالي المشروع بيتجمع إزاي؟</h3>
+        <p>بيجمع كميات البنود زي ما هي، فلو الوحدات مختلفة اعتبره ملخص حسابي واقرا البند بند.</p>
+      </section>
+
+      <div class="art-cta" data-funnel="1"><p>محتاج مراجعة مقايسة أو حصر كميات لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20%D9%88%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA.%0A" target="_blank" rel="noopener">كلّمنا على واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">خدمة حصر الكميات</a></div>
+      <div class="ad-slot" aria-hidden="true"></div>
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>أداة مرتبطة: <a href="../payment-certificate-calculator/">حاسبة مستخلص مقاول</a></li><li>مقال: <a href="../../articles/subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel بالمعادلات</a></li><li>مقال: <a href="../../articles/boq-types/">الفرق بين مقايسة تقديرية وتنفيذية وتعاقدية</a></li><li>مقال: <a href="../../articles/variation-claims/">الأوامر التغييرية ومطالبات التأخير</a></li><li>مقال: <a href="../../articles/contractor-contract-clauses/">بنود عقد المقاولة اللي لازم تراجعها</a></li></ul></aside>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+<script>
+(function(){
+  function $(id){return document.getElementById(id);}
+  function nf(x,d){return (isFinite(x)?x:0).toLocaleString('en-US',{maximumFractionDigits:(d===undefined?2:d),minimumFractionDigits:0});}
+  function num(v){var x=parseFloat(v);return isFinite(x)?x:NaN;}
+  var body=$('ov-body'), lastText='', rowSeq=0;
+
+  function addRow(name,unit,boq,exe){
+    rowSeq++;
+    var tr=document.createElement('tr');
+    tr.className='ov-row';
+    tr.innerHTML='<td><input type="text" class="r-name" placeholder="مثال: خرسانة القواعد"></td>'+
+      '<td><input type="text" class="r-unit" placeholder="م³"></td>'+
+      '<td><input type="number" min="0" step="any" class="r-boq"></td>'+
+      '<td><input type="number" min="0" step="any" class="r-exe"></td>'+
+      '<td class="r-diff">—</td><td class="r-pct">—</td><td class="r-state">—</td>';
+    body.appendChild(tr);
+    if(name!==undefined) tr.querySelector('.r-name').value=name;
+    if(unit!==undefined) tr.querySelector('.r-unit').value=unit;
+    if(boq!==undefined) tr.querySelector('.r-boq').value=boq;
+    if(exe!==undefined) tr.querySelector('.r-exe').value=exe;
+    tr.querySelectorAll('input').forEach(function(inp){inp.addEventListener('input',calc);});
+    return tr;
+  }
+
+  function readRows(){
+    return Array.prototype.map.call(body.querySelectorAll('tr.ov-row'), function(tr){
+      return {
+        tr:tr,
+        name:(tr.querySelector('.r-name').value||'').trim(),
+        unit:(tr.querySelector('.r-unit').value||'').trim(),
+        boq:num(tr.querySelector('.r-boq').value),
+        exe:num(tr.querySelector('.r-exe').value)
+      };
+    }).filter(function(r){return r.name||r.unit||isFinite(r.boq)||isFinite(r.exe);});
+  }
+
+  function calc(){
+    var thr=num($('thr').value); if(!isFinite(thr)||thr<0)thr=0;
+    var rows=readRows(), tBoq=0, tExe=0, over=0, under=0, ok=0, lines=[], out=$('out');
+    rows.forEach(function(r,i){
+      var boq=isFinite(r.boq)?r.boq:0, exe=isFinite(r.exe)?r.exe:0;
+      var hasBoq=isFinite(r.boq)&&r.boq>0;
+      var diff=exe-boq;
+      var pct=hasBoq?(diff/boq*100):NaN;
+      tBoq+=boq; tExe+=exe;
+      var dEl=r.tr.querySelector('.r-diff'), pEl=r.tr.querySelector('.r-pct'), sEl=r.tr.querySelector('.r-state');
+      r.tr.classList.remove('ov-row-over','ov-row-under');
+      if(!hasBoq){
+        dEl.textContent=isFinite(r.boq)||isFinite(r.exe)?nf(diff):'—';
+        pEl.textContent='—';
+        sEl.innerHTML='<span class="ov-badge ov-badge-ok">كمية مقايسة صفر</span>';
+        return;
+      }
+      dEl.textContent=(diff>0?'+':'')+nf(diff);
+      pEl.textContent=(pct>0?'+':'')+nf(pct,1)+'%';
+      var label, cls;
+      if(pct>thr){ label='تجاوز فوق الحد'; cls='ov-badge-over'; r.tr.classList.add('ov-row-over'); over++; }
+      else if(pct<0){ label='نقص'; cls='ov-badge-under'; r.tr.classList.add('ov-row-under'); under++; }
+      else { label='داخل الحد'; cls='ov-badge-ok'; ok++; }
+      sEl.innerHTML='<span class="ov-badge '+cls+'">'+label+'</span>';
+      lines.push((i+1)+') '+(r.name||'بند')+(r.unit?' ('+r.unit+')':'')+': مقايسة '+nf(boq)+' | منفذ '+nf(exe)+' | فرق '+(diff>0?'+':'')+nf(diff)+' | نسبة '+(pct>0?'+':'')+nf(pct,1)+'% | '+label);
+    });
+
+    if(!rows.length){
+      out.innerHTML='<div>ضيف بند واحد على الأقل: الاسم وكمية المقايسة والكمية المنفذة.</div>';
+      lastText=''; return;
+    }
+    var tPct=tBoq>0?((tExe-tBoq)/tBoq*100):NaN;
+    var tr=document.createElement('tr');
+    tr.className='ov-total';
+    out.innerHTML='<div>عدد البنود: <b>'+rows.length+'</b> · فوق الحد: <b>'+over+'</b> · نقص: <b>'+under+'</b> · داخل الحد: <b>'+ok+'</b></div>'+
+      '<div>إجمالي كمية المقايسة: <b>'+nf(tBoq)+'</b> · إجمالي المنفذ: <b>'+nf(tExe)+'</b></div>'+
+      '<div class="big">نسبة التجاوز الإجمالية: '+(isFinite(tPct)?((tPct>0?'+':'')+nf(tPct,1)+'%'):'—')+'</div>'+
+      '<div class="calc-formula">النسبة = (المنفذ − المقايسة) ÷ المقايسة × 100 · الأساس في المقام كمية المقايسة · الإجمالي بيجمع كميات البنود زي ما هي، فلو الوحدات مختلفة اعتبره ملخص حسابي</div>';
+    lastText='تقرير تجاوز بنود المقايسة (حد التجاوز '+nf(thr,1)+'%)\n'+lines.join('\n')+
+      '\n— الإجمالي: مقايسة '+nf(tBoq)+' | منفذ '+nf(tExe)+' | نسبة '+(isFinite(tPct)?((tPct>0?'+':'')+nf(tPct,1)+'%'):'—')+
+      '\nالأساس في القسمة كمية المقايسة. النسبة الملزمة هي اللي في بند العقد.';
+  }
+
+  $('thr').addEventListener('input',calc);
+  $('go').onclick=calc;
+  $('add-row').onclick=function(){addRow();calc();};
+  $('clear-rows').onclick=function(){body.innerHTML='';rowSeq=0;addRow();addRow();addRow();calc();};
+  $('copy-res').onclick=function(){
+    if(!lastText)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';setTimeout(function(){btn.textContent='نسخ النتيجة';},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastText).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
+  };
+
+  addRow('خرسانة مسلحة للقواعد','م³',120,138);
+  addRow('مباني طوب 25 سم','م²',640,600);
+  addRow('محارة داخلية','م²',1250,1380);
+  addRow('بلاط سيراميك أرضيات','م²',900,905);
+  calc();
+})();
+</script>
+<script src="../../assets/nav.js" defer></script>
+</body>
+</html>
