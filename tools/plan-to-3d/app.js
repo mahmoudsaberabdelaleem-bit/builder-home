@@ -235,6 +235,14 @@
     draw(); updateMetrics(); build3D();
   }
   function snapPoint(p) {
+    var tol = 12 / (S.view.s || 1), best = null, bd = tol;
+    S.walls.forEach(function (w) {
+      [[w.x1, w.y1], [w.x2, w.y2]].forEach(function (q) {
+        var d = Math.hypot(p.x - q[0], p.y - q[1]);
+        if (d < bd) { bd = d; best = { x: q[0], y: q[1] }; }
+      });
+    });
+    if (best) return best;
     if (!$('ortho').checked || !S.pending) return p;
     var dx = Math.abs(p.x - S.pending.x), dy = Math.abs(p.y - S.pending.y);
     return dx >= dy ? { x: p.x, y: S.pending.y } : { x: S.pending.x, y: p.y };
@@ -402,47 +410,83 @@
 
 
   function wallLen(w) { return Math.hypot(w.x2 - w.x1, w.y2 - w.y1); }
-  function mergeWalls(list, maxGap) {
-    var used = list.map(function () { return false; });
-    var out = [], i, j;
-    for (i = 0; i < list.length; i++) {
-      if (used[i]) continue;
-      var a = list[i], best = -1, bestGap = 1e9;
-      var aH = Math.abs(a.y1 - a.y2) < 0.01, aV = Math.abs(a.x1 - a.x2) < 0.01;
-      for (j = i + 1; j < list.length; j++) {
-        if (used[j]) continue;
-        var b = list[j];
-        var bH = Math.abs(b.y1 - b.y2) < 0.01, bV = Math.abs(b.x1 - b.x2) < 0.01;
-        var gap, ov;
-        if (aH && bH) {
-          gap = Math.abs(a.y1 - b.y1);
-          ov = Math.min(Math.max(a.x1, a.x2), Math.max(b.x1, b.x2)) - Math.max(Math.min(a.x1, a.x2), Math.min(b.x1, b.x2));
-        } else if (aV && bV) {
-          gap = Math.abs(a.x1 - b.x1);
-          ov = Math.min(Math.max(a.y1, a.y2), Math.max(b.y1, b.y2)) - Math.max(Math.min(a.y1, a.y2), Math.min(b.y1, b.y2));
-        } else continue;
-        if (gap < 1 || gap > maxGap) continue;
-        if (ov < 0.5 * Math.min(wallLen(a), wallLen(b))) continue;
-        if (gap < bestGap) { bestGap = gap; best = j; }
-      }
-      if (best < 0) { out.push(a); continue; }
-      used[best] = true;
-      var c = list[best], t = (a.t + c.t) / 2 + bestGap;
-      if (aH) {
-        out.push({
-          x1: Math.max(Math.min(a.x1, a.x2), Math.min(c.x1, c.x2)),
-          x2: Math.min(Math.max(a.x1, a.x2), Math.max(c.x1, c.x2)),
-          y1: (a.y1 + c.y1) / 2, y2: (a.y1 + c.y1) / 2, t: t
-        });
-      } else {
-        out.push({
-          y1: Math.max(Math.min(a.y1, a.y2), Math.min(c.y1, c.y2)),
-          y2: Math.min(Math.max(a.y1, a.y2), Math.max(c.y1, c.y2)),
-          x1: (a.x1 + c.x1) / 2, x2: (a.x1 + c.x1) / 2, t: t
-        });
-      }
+  /* ---- تحويل القطع الصغيرة لحوائط كاملة: دمج المتوازي، سماكة من المسافة بين الوشّين، ووصل الأركان ---- */
+  function normSeg(w) {
+    var h = Math.abs(w.y2 - w.y1) <= Math.abs(w.x2 - w.x1);
+    return h
+      ? { ax: 'h', a: Math.min(w.x1, w.x2), b: Math.max(w.x1, w.x2), c: (w.y1 + w.y2) / 2, t: w.t }
+      : { ax: 'v', a: Math.min(w.y1, w.y2), b: Math.max(w.y1, w.y2), c: (w.x1 + w.x2) / 2, t: w.t };
+  }
+  function toWall(s) {
+    return s.ax === 'h'
+      ? { x1: s.a, y1: s.c, x2: s.b, y2: s.c, t: s.t }
+      : { x1: s.c, y1: s.a, x2: s.c, y2: s.b, t: s.t };
+  }
+  function mergeAxis(segs, alignTol, maxGap, maxThick, minThick) {
+    if (!segs.length) return [];
+    segs.sort(function (p, q) { return p.c - q.c || p.a - q.a; });
+    var groups = [], i, g = null;
+    for (i = 0; i < segs.length; i++) {
+      var s = segs[i];
+      if (g && s.c - g.cmax <= alignTol) { g.items.push(s); g.cmax = s.c; g.n++; }
+      else { g = { cmin: s.c, cmax: s.c, n: 1, items: [s] }; groups.push(g); }
     }
+    var out = [];
+    groups.forEach(function (gr) {
+      var spread = gr.cmax - gr.cmin;
+      var t = Math.max(gr.items.reduce(function (m, it) { return Math.max(m, it.t); }, 0), spread);
+      t = Math.max(minThick, Math.min(maxThick, t));
+      var c = (gr.cmin + gr.cmax) / 2;
+      gr.items.sort(function (p, q) { return p.a - q.a; });
+      var cur = null;
+      gr.items.forEach(function (it) {
+        if (cur && it.a - cur.b <= maxGap) {
+          cur.b = Math.max(cur.b, it.b);
+          cur.t = Math.max(cur.t, it.t);
+        } else { if (cur) out.push(cur); cur = { ax: it.ax, a: it.a, b: it.b, c: c, t: t }; }
+      });
+      if (cur) out.push(cur);
+    });
     return out;
+  }
+  function snapEnds(segs, tol) {
+    var perp = { h: [], v: [] };
+    segs.forEach(function (o) { perp[o.ax].push(o); });
+    segs.forEach(function (s) {
+      ['a', 'b'].forEach(function (k) {
+        var e = s[k], best = null, bd = tol;
+        perp[s.ax].forEach(function (o) {
+          if (s.c < o.a - tol || s.c > o.b + tol) return;
+          var d = Math.abs(o.c - e);
+          if (d < bd) { bd = d; best = o; }
+        });
+        if (best) s[k] = best.c;
+      });
+      if (s.b < s.a) { var tmp = s.a; s.a = s.b; s.b = tmp; }
+    });
+    return segs;
+  }
+  function refineDet(raw, ppm, minLenPx) {
+    var maxGap = Math.max(6, 1.5 * ppm);
+    var alignTol = Math.max(6, 0.45 * ppm);
+    var maxThick = Math.max(8, 0.6 * ppm);
+    var minThick = Math.max(2, 0.05 * ppm);
+    var snapTol = Math.max(6, 0.35 * ppm);
+    var segs = raw.map(normSeg);
+    var hs = mergeAxis(segs.filter(function (s) { return s.ax === 'h'; }), alignTol, maxGap, maxThick, minThick);
+    var vs = mergeAxis(segs.filter(function (s) { return s.ax === 'v'; }), alignTol, maxGap, maxThick, minThick);
+    var all = snapEnds(hs.concat(vs), snapTol);
+    all = all.filter(function (s) { return s.b - s.a >= minLenPx; });
+    // شيل القطع المعزولة اللي مش بتوصل لأي حائط تاني (بتبان كحطام في المجسّم)
+    all = all.filter(function (s) {
+      if (s.b - s.a >= 3 * ppm) return true;
+      return all.some(function (o) {
+        if (o === s || o.ax === s.ax) return false;
+        if (s.c < o.a - 0.4 * ppm || s.c > o.b + 0.4 * ppm) return false;
+        return Math.abs(o.c - s.a) <= 0.5 * ppm || Math.abs(o.c - s.b) <= 0.5 * ppm;
+      });
+    });
+    return all.map(toWall);
   }
 
   function runDetect() {
@@ -472,9 +516,9 @@
     S.det = found.map(function (q) {
       return { x1: q.x1 / k, y1: q.y1 / k, x2: q.x2 / k, y2: q.y2 / k, t: q.t / k };
     });
-    S.det = mergeWalls(S.det, Math.max(2, 0.55 * S.ppm));
-    $('detInfo').textContent = 'الاقتراح: ' + S.det.length + ' حائط (حساسية ' + thresh +
-      '، أقل سماكة ' + minThickCm + ' سم، أقل طول ' + minLenM + ' م). راجعها قبل ما تضيفها.';
+    S.det = refineDet(S.det, S.ppm, minLen / k);
+    $('detInfo').textContent = 'الاقتراح: ' + S.det.length + ' حائط بعد الدمج (حساسية ' + thresh +
+      '، أقل سماكة ' + minThickCm + ' سم، أقل طول ' + minLenM + ' م). بيدمج القطع المتقطعة في حائط واحد، وبيقدّر السماكة من المسافة بين وشّي الحائط، وبيوصل الأركان. راجعه قبل ما تضيفه.';
     draw();
     status(S.det.length ? 'لقيت ' + S.det.length + ' حائط مقترح. ضيفهم أو امسحهم.' : 'مفيش حوائط واضحة بالضبط ده. جرّب حساسية أعلى أو ارسم يدوي.');
   }
