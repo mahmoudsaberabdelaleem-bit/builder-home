@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>حاسبة بياض السلم: بطن القلبات والبسطات والقوائم</title>
+  <meta name="description" content="احسب مساحة بياض السلم: الطول المائل وبطن القلبات والبسطات والقوائم والحوائط الجانبية والإجمالي، من ارتفاع الدور وأبعاد القلبة.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/stair-plaster-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="حاسبة بياض السلم: بطن القلبات والبسطات والقوائم">
+  <meta property="og:description" content="مساحة بياض السلم بالتفصيل: الطول المائل، بطن القلبات، البسطات، القوائم، الحوائط الجانبية، والإجمالي.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/stair-plaster-calculator/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة بياض السلم: بطن القلبات والبسطات والقوائم">
+  <meta name="twitter:description" content="مساحة بياض السلم بالتفصيل: الطول المائل، بطن القلبات، البسطات، القوائم، الحوائط الجانبية، والإجمالي.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة بياض السلم","url":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/stair-plaster-calculator/","inLanguage":"ar","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"احسب مساحة بياض السلم: الطول المائل وبطن القلبات والبسطات والقوائم والحوائط الجانبية والإجمالي، من ارتفاع الدور وأبعاد القلبة.","publisher":{"@type":"Organization","name":"المكتب الفني بالعربي","url":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"},{"@type":"ListItem","position":2,"name":"الحاسبات","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/"},{"@type":"ListItem","position":3,"name":"حاسبة بياض السلم","item":"https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/stair-plaster-calculator/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ليه بطن القلبة بيتحسب بالطول المائل مش بالمسقط؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن البياض بيمشي على السطح المائل نفسه، وطوله أطول من المسقط الأفقي. الطول المائل = الجذر التربيعي لـ(الطول الأفقي تربيع + ارتفاع القلبة تربيع)."}}, {"@type": "Question", "name": "القوائم بتتحسب في بياض السلم؟", "acceptedAnswer": {"@type": "Answer", "text": "في أغلب التشطيبات النوائم بتتكسي رخام أو بورسلين فبتتحسب في بند تاني، والحاسبة بتعرض مساحتها لوحدها عشان تقرر تدخلها في البياض ولا لأ."}}, {"@type": "Question", "name": "مساحة الحوائط الجانبية بتتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "الطول الأفقي للسلم × ارتفاع الدور × ٢ للوشين. وبعدها لازم تخصم أي جزء مش موجود، زي الفتحات أو الأجزاء اللي فيها دروة أو جدار مش مشترك."}}, {"@type": "Question", "name": "عمق النائمة المقترح جاي منين؟", "acceptedAnswer": {"@type": "Answer", "text": "من القاعدة الاسترشادية: ٢ × ارتفاع القائمة + عمق النائمة = ٦٣ سم. دي قاعدة استرشادية للراحة، والمواصفات والعقد هما اللي يحكموا على المقاسات النهائية."}}]}</script>
+<script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HV4ZL11CNP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HV4ZL11CNP');
+</script>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+<style>
+  .st-list{margin:12px 0;padding:0;list-style:none}
+  .st-list li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(255,255,255,.14);padding:8px 0}
+  .st-list li span:first-child{opacity:.9}
+  .st-list li b{white-space:nowrap}
+  .st-total{border-bottom:none!important;margin-top:6px;font-size:1.06rem}
+  .st-note{font-size:.9rem;opacity:.85;margin-top:10px}
+</style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="site-nav-brand" href="../../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
+    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="site-nav-links">
+      <a href="../../">الرئيسية</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../about/">عن المهندس</a>
+      <a href="../../contact/" class="site-nav-cta">تواصل</a>
+    </div>
+  </nav>
+  <main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../../tools/">الحاسبات</a> <span>/</span> <span>حاسبة بياض السلم</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">أدوات تشطيبات</span>
+        <h1>حاسبة بياض السلم</h1>
+      </header>
+      <p class="art-intro">بياض السلم مش مساحة أرضية: بطن القلبة بيتحسب على الطول المائل، والقوائم والحوائط الجانبية بنود لوحدها. حط أبعاد السلم واعرف مساحة كل جزء والإجمالي. الحساب بيتم في متصفحك ولا يتم إرسال أي بيانات.</p>
+
+      <section class="calc-box" id="stair">
+        <h2>أبعاد السلم</h2>
+        <div class="calc-grid">
+          <label><span class="lbl-text">ارتفاع الدور (م)</span><input id="h" type="number" min="0" step="any" value="3.2"></label>
+          <label><span class="lbl-text">عرض القلبة (م)</span><input id="w" type="number" min="0" step="any" value="1.2"></label>
+          <label><span class="lbl-text">عدد القلبات في الدور</span><input id="n" type="number" min="1" step="1" value="2"><small class="field-hint">غالبًا ٢ (قلبة طالعة وقلبة نازلة).</small></label>
+          <label><span class="lbl-text">الطول الأفقي للقلبة الواحدة (م)</span><input id="l" type="number" min="0" step="any" value="2.6"><small class="field-hint">لو معاك عدد النوائم: الطول = عدد النوائم × عمق النائمة.</small></label>
+          <label><span class="lbl-text">ارتفاع القائمة (م)</span><input id="r" type="number" min="0" step="any" value="0.17"><small class="field-hint">لو معاك عدد القوائم: الارتفاع = ارتفاع الدور ÷ عدد القوائم.</small></label>
+          <label><span class="lbl-text">عمق النائمة (م)</span><input id="t" type="number" min="0" step="any" value="0.30"><small class="field-hint">لعرض عدد النوائم وللتحقق من القاعدة الاسترشادية.</small></label>
+          <label><span class="lbl-text">طول البسطة (م)</span><input id="ll" type="number" min="0" step="any" value="2.4"><small class="field-hint">سيبه صفر لو مفيش بسطة.</small></label>
+          <label><span class="lbl-text">عرض البسطة (م)</span><input id="lw" type="number" min="0" step="any" value="1.2"></label>
+        </div>
+        <button class="calc-btn" type="button" id="go">احسب</button>
+        <div class="calc-result" id="out" aria-live="polite"></div>
+        <div class="calc-actions">
+          <button class="btn-copy" type="button" id="copy-res">نسخ النتيجة</button>
+          <button class="btn-print" type="button" onclick="window.print()">طباعة / حفظ PDF</button>
+        </div>
+      </section>
+
+      <section class="art-section">
+        <h2>المعادلات اللي الحاسبة بتستخدمها</h2>
+        <ul>
+          <li><strong>الطول المائل للقلبة</strong> = √(الطول الأفقي² + ارتفاع القلبة²)، وارتفاع القلبة = ارتفاع الدور ÷ عدد القلبات.</li>
+          <li><strong>بطن القلبات</strong> = الطول المائل الكلي × عرض القلبة.</li>
+          <li><strong>بطن البسطات</strong> = عدد البسطات × طول البسطة × عرضها. عدد البسطات = عدد القلبات − ١ في الدور.</li>
+          <li><strong>مساحة القوائم</strong> = عدد القوائم × ارتفاع القائمة × عرض القلبة، وعدد القوائم = ارتفاع الدور ÷ ارتفاع القائمة.</li>
+          <li><strong>الحوائط الجانبية</strong> = الطول الأفقي الكلي × ارتفاع الدور × ٢.</li>
+        </ul>
+        <div class="key-note">القوائم عادة بتتكسي رخام أو بورسلين، فبتتحسب في بند تاني مش في بند البياض. الحاسبة بتعرض مساحتها لوحدها عشان تقرر تدخلها ولا لأ، ومش بتحسبها في الإجمالي تلقائيًا إلا لو ضغطت الزرار اللي بيضيفها. والحاسبة بتفترض قلبات مستقيمة بس، ومش بتحسب بياض الكمرات والصدادات ولا الدراوي.</div>
+        <p>وقاعدة المقاسات الاسترشادية: ٢ × ارتفاع القائمة + عمق النائمة = ٦٣ سم. دي قاعدة للراحة، والمواصفات والعقد هما اللي يحكموا على المقاسات النهائية. والحوائط الجانبية لازم تخصم منها أي جزء مش موجود فعلًا.</p>
+      </section>
+
+      <section class="art-section" id="faq">
+        <h2>أسئلة شائعة</h2>
+        <h3>ليه بطن القلبة بيتحسب بالطول المائل مش بالمسقط؟</h3>
+        <p>لأن البياض بيمشي على السطح المائل نفسه، وطوله أطول من المسقط الأفقي.</p>
+        <h3>القوائم بتتحسب في بياض السلم؟</h3>
+        <p>في أغلب التشطيبات النوائم بتتكسي رخام أو بورسلين فبتتحسب في بند تاني، والحاسبة بتعرض مساحتها لوحدها.</p>
+        <h3>مساحة الحوائط الجانبية بتتحسب إزاي؟</h3>
+        <p>الطول الأفقي للسلم × ارتفاع الدور × ٢ للوشين، وبعدها تخصم أي جزء مش موجود.</p>
+        <h3>عمق النائمة المقترح جاي منين؟</h3>
+        <p>من القاعدة الاسترشادية: ٢ × ارتفاع القائمة + عمق النائمة = ٦٣ سم.</p>
+      </section>
+
+      <div class="art-cta" data-funnel="1"><p>محتاج حصر كميات للتشطيبات أو مراجعة مقايسة؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA.%0A" target="_blank" rel="noopener">كلّمنا على واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">خدمة حصر الكميات</a></div>
+      <div class="ad-slot" aria-hidden="true"></div>
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>أداة مرتبطة: <a href="../../articles/finishing-quantities-calculator/">حاسبة كميات التشطيبات</a></li><li>أداة مرتبطة: <a href="../../articles/plaster-quantities/">حساب كمية المحارة</a></li><li>مقال: <a href="../../articles/stair-steps-calculation/">حساب درج السلم: عدد القوائم والنائمة وراحة السلم</a></li><li>مقال: <a href="../../articles/plaster-acceptance-checklist/">استلام المحارة: قائمة فحص قبل الدهان</a></li></ul></aside>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
+    <p class="footer-links"><a href="../../tools/">الحاسبات</a> · <a href="../../prices/">الأسعار</a> · <a href="../../services/">الخدمات</a> · <a href="../../about/">عن المهندس</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../contact/">تواصل</a></p>
+  </footer>
+<script>
+(function(){
+  function $(id){return document.getElementById(id);}
+  function num(v){var x=parseFloat(v);return isFinite(x)?x:NaN;}
+  function nf(x,d){return (isFinite(x)?x:0).toLocaleString('en-US',{maximumFractionDigits:(d===undefined?2:d),minimumFractionDigits:0});}
+  var lastText='', includeRisers=false;
+
+  function calc(){
+    var h=num($('h').value), w=num($('w').value), n=num($('n').value), l=num($('l').value),
+        r=num($('r').value), t=num($('t').value), ll=num($('ll').value), lw=num($('lw').value);
+    var out=$('out');
+    var bad=[];
+    if(!(h>0))bad.push('ارتفاع الدور');
+    if(!(w>0))bad.push('عرض القلبة');
+    if(!(n>=1))bad.push('عدد القلبات');
+    if(!(l>0))bad.push('الطول الأفقي للقلبة');
+    if(!(r>0))bad.push('ارتفاع القائمة');
+    if(bad.length){out.innerHTML='<div>راجع: '+bad.join(' · ')+'</div>';lastText='';return;}
+
+    var riseFlight=h/n;                        // ارتفاع القلبة
+    var risers=h/r;                            // عدد القوائم في الدور
+    var risersFlight=risers/n;                 // عدد القوائم في القلبة
+    var treads=l/(t>0?t:0.30);                 // عدد النوائم في القلبة
+    var inclFlight=Math.sqrt(l*l+riseFlight*riseFlight);
+    var inclTotal=inclFlight*n;
+    var soffitFlights=inclTotal*w;
+    var landings=Math.max(n-1,0);
+    var hasLanding=(ll>0&&lw>0);
+    var soffitLandings=hasLanding?landings*ll*lw:0;
+    var risersArea=risers*r*w;
+    var horizTotal=n*l+(hasLanding?landings*ll:0);
+    var sideWalls=horizTotal*h*2;
+    var total=soffitFlights+soffitLandings+sideWalls+(includeRisers?risersArea:0);
+    var treadSuggest=(0.63-2*r)*100;           // سم
+    var riseSuggest=(h/Math.round(h/r))*100;   // سم
+
+    function row(label,val,unit,cls){
+      return '<li'+(cls?' class="'+cls+'"':'')+'><span>'+label+'</span><b>'+val+(unit?' '+unit:'')+'</b></li>';
+    }
+    out.innerHTML='<ul class="st-list">'+
+      row('الطول المائل لكل قلبة', nf(inclFlight,2), 'م')+
+      row('الطول المائل للإجمالي', nf(inclTotal,2), 'م')+
+      row('مساحة بطن القلبات', nf(soffitFlights,2), 'م²')+
+      row('مساحة بطن البسطات', hasLanding?nf(soffitLandings,2):'—', hasLanding?'م²':'(مفيش بسطة أو أبعادها صفر)')+
+      row('مساحة القوائم'+(includeRisers?' (مضافة)':' (مش مضافة في الإجمالي)'), nf(risersArea,2), 'م²')+
+      row('مساحة الحوائط الجانبية', nf(sideWalls,2), 'م²')+
+      row('الإجمالي', nf(total,2), 'م²','st-total')+
+      '</ul>'+
+      '<div class="calc-formula">الطول المائل للقلبة = √(الطول الأفقي² + ارتفاع القلبة²) · بطن القلبات = الطول المائل الكلي × العرض · البسطات = عدد البسطات × الطول × العرض · القوائم = عدد القوائم × ارتفاع القائمة × العرض · الحوائط = الطول الأفقي الكلي × ارتفاع الدور × ٢ · الإجمالي = بطن القلبات + البسطات + الحوائط'+(includeRisers?' + القوائم':'')+'</div>'+
+      '<div class="st-note">عدد القوائم في الدور: <b>'+nf(risers,1)+'</b> · ارتفاع القائمة الناتج: <b>'+nf(riseSuggest,1)+' سم</b> · عدد النوائم في القلبة: <b>'+nf(treads,1)+'</b> · عمق النائمة المقترح من القاعدة الاسترشادية (٢×القائمة + النائمة = ٦٣ سم): <b>'+nf(treadSuggest,1)+' سم</b>'+
+      (treadSuggest>0&&t>0&&Math.abs(t*100-treadSuggest)>2?' — النائمة اللي كتبتها بعيدة عن المقترح، راجع الراحة والمواصفات.':'')+'</div>'+
+      '<div class="st-note">الحوائط الجانبية محسوبة على الطول الأفقي الكلي ('+nf(horizTotal,2)+' م) × ارتفاع الدور × ٢. لازم تخصم منها أي جزء مش موجود فعلًا (فتحات أو أجزاء مش مشتركة).</div>'+
+      '<div class="calc-actions" style="margin-top:10px"><button class="btn-copy" type="button" id="toggle-risers">'+(includeRisers?'شيل القوائم من الإجمالي':'ضيف القوائم على الإجمالي')+'</button></div>';
+
+    $('toggle-risers').onclick=function(){includeRisers=!includeRisers;calc();};
+
+    lastText='بياض السلم\n'+
+      'الطول المائل لكل قلبة: '+nf(inclFlight,2)+' م | للإجمالي: '+nf(inclTotal,2)+' م\n'+
+      'بطن القلبات: '+nf(soffitFlights,2)+' م²\n'+
+      'بطن البسطات: '+(hasLanding?nf(soffitLandings,2)+' م²':'—')+'\n'+
+      'القوائم: '+nf(risersArea,2)+' م²'+(includeRisers?' (مضافة)':' (مش مضافة)')+'\n'+
+      'الحوائط الجانبية: '+nf(sideWalls,2)+' م²\n'+
+      'الإجمالي: '+nf(total,2)+' م²\n'+
+      'عدد القوائم: '+nf(risers,1)+' | ارتفاع القائمة: '+nf(riseSuggest,1)+' سم | عمق النائمة المقترح: '+nf(treadSuggest,1)+' سم\n'+
+      'ملاحظة: القوائم عادة بتتكسي رخام/بورسلين فبتتحسب في بند تاني. الحاسبة للقلبات المستقيمة فقط ومش بتحسب الكمرات والصدادات.';
+  }
+
+  ['h','w','n','l','r','t','ll','lw'].forEach(function(id){$(id).addEventListener('input',calc);});
+  $('go').onclick=calc;
+  $('copy-res').onclick=function(){
+    if(!lastText)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';setTimeout(function(){btn.textContent='نسخ النتيجة';},1800);}
+    function fallback(){var ta=document.createElement('textarea');ta.value=lastText;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastText).then(done).catch(fallback);}else{fallback();}
+  };
+  calc();
+})();
+</script>
+<script src="../../assets/nav.js" defer></script>
+</body>
+</html>
