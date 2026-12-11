@@ -131,7 +131,7 @@ gtag('config', 'G-HV4ZL11CNP');
             <line id="legL" x1="255" y1="78" x2="255" y2="212"/>
             <line id="legR" x1="545" y1="78" x2="545" y2="212"/>
           </g>
-          <text x="400" y="70" text-anchor="middle" fill="#e05a5a" font-size="12">سيخ الوتر</text>
+          <text id="lblWire" x="400" y="110" text-anchor="middle" fill="#e05a5a" font-size="12" font-weight="700">سيخ الوتر</text>
 
           <!-- dimension: total thickness -->
           <line x1="200" y1="40" x2="200" y2="240" stroke="#c9a227" stroke-width="1.5" marker-start="url(#ar2)" marker-end="url(#ar)"/>
@@ -256,6 +256,8 @@ gtag('config', 'G-HV4ZL11CNP');
     $('dChair').textContent=(h>0?nf(h,2):'—')+' سم';
     $('dCt').textContent=nf(ct,1); $('dCb').textContent=nf(cb,1);
     $('lblTop').setAttribute('y',(yTopBar+22).toFixed(1));
+    var yLW=Math.min(yBotBar-16, yWire+26);
+    $('lblWire').setAttribute('y', yLW.toFixed(1));
     $('lblBot').setAttribute('y',(yBotBar-14).toFixed(1));
     $('dnote').textContent='الرسم تخطيطي مش بمقاس حقيقي، بس الطبقات بترتيبها والمسافات بتتغير مع مدخلاتك. الوتر باللون الأحمر فوق الشبكة العلوية.';
 
