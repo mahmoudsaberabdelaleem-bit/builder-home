@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css">
-  <link rel="stylesheet" href="../../assets/theme.css?v=2348">
+  <link rel="stylesheet" href="../../assets/theme.css?v=2349">
   <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
@@ -87,16 +87,18 @@
     <div><label for="rb-s">المسافة بين الأسياخ (مم)</label><input id="rb-s" type="text" inputmode="decimal" value="200"></div>
     <div><label for="rb-agg">أكبر مقاس ركام (مم)</label>
       <select id="rb-agg"><option value="10">10</option><option value="20" selected>20</option><option value="25">25</option></select></div>
-    <div><label for="rb-max">أقصى مسافة مسموحة (مم)</label><input id="rb-max" type="text" inputmode="decimal" value="250"></div>
+    <div><label for="rb-max">أقصى مسافة مسموحة في العنصر (مم) — مطلوب</label><input id="rb-max" type="text" inputmode="decimal" placeholder="اكتب رقمك من الكود/التصميم" value="" aria-describedby="rb-maxhint"></div>
     <div><label for="rb-bundle">نوع التسليح</label>
-      <select id="rb-bundle"><option value="0" selected>أسياخ مفردة</option><option value="1">أسياخ مجمعة</option></select></div>
+      <select id="rb-bundle"><option value="0" selected>أسياخ مفردة</option><option value="1">أسياخ مجمعة (مش محسوب)</option></select></div>
   </div>
+  <p class="rb-hint" id="rb-maxhint">أقصى مسافة مسموحة بتتحدد حسب نوع العنصر وحدود الكود والتصميم، فمفيش رقم افتراضي جاهز ، اكتب الرقم اللي انت متأكد منه.</p>
+  <p class="rb-warn" id="rb-warn" hidden></p>
   <p class="rb-sum" id="rb-sum">—</p>
   <div class="cm-tablewrap"><table class="rb-tbl" id="rb-tbl">
     <thead><tr><th>القطر البديل</th><th>المكافئة (مم)</th><th>العملية (مم)</th><th>بالسنتيمتر</th><th>الحديد (مم²/م)</th><th>الفرق</th><th>الصافي (مم)</th><th>الحالة</th></tr></thead>
     <tbody></tbody>
   </table></div>
-  <p class="rb-note">الحد الأدنى للمسافة الصافية حسب ECP 203/2025 بند 7-3-3-1: للأسياخ المفردة الأكبر من (قطر السيخ الأكبر، و١.٥ × المقاس الاعتباري الأكبر للركام)، وللأسياخ المجمعة الأكبر من (١.٥ × المقاس، والمقاس + ١٥ مم). يعني بركام ٢٠ مم: ٣٠ مم للمفرد و٣٥ مم للمجمع. أي قطر بيطلع بمسافة أصغر من كده بيتلوّن أحمر لأن الخرسانة مش هتتغلغل بين الأسياخ. الحد الأقصى (بند 7-3-3-2) بيرجع لبنود العنصر، والحاسبة بتاخده منك لأن كل عنصر ليه حده.</p>
+  <p class="rb-note">الحد الأدنى للمسافة الصافية للأسياخ المفردة حسب ECP 203/2025 بند 7-3-3-1: الأكبر من (قطر السيخ الأكبر، و١.٥ × المقاس الاعتباري الأكبر للركام) ، يعني بركام ٢٠ مم: ٣٠ مم. أي قطر بيطلع بمسافة صافية أصغر من كده بيتلوّن تحذير لأن الخرسانة مش هتتغلغل بين الأسياخ. ووضع الأسياخ المجمعة (القطر المكافئ للمجموعة وهندسة المجموعة) مش منفّذ في الأداة لسه: لما تختاره بتطلع أرقام المساحة والمكافئة بس، والحالة بتتعلّم «مش متحسب»، والصافي وقتها لازم يتراجع يدويًا حسب الكود. وأقصى مسافة مسموحة في العنصر (بند 7-3-3-2 بيرجع لبنود العنصر) مطلوبة منك انت: مفيش قيمة افتراضية، ولحد ما تكتبها الحالة بتفضل «مش متحسب».</p>
   <p><button type="button" class="rb-copy" id="rb-copy">نسخ النتيجة</button></p>
 </section>
 <section class="art-section">
@@ -204,7 +206,7 @@
   </div>
 </footer>
 <script src="../../assets/rebar-sub.js" defer></script>
-<script src="../../assets/theme.js?v=2348" defer></script>
+<script src="../../assets/theme.js?v=2349" defer></script>
 <script defer>
 document.addEventListener('DOMContentLoaded', function () {
   var box = document.querySelector('.rb-box');
@@ -212,21 +214,38 @@ document.addEventListener('DOMContentLoaded', function () {
   var dEl = document.getElementById('rb-d'), sEl = document.getElementById('rb-s');
   var aggEl = document.getElementById('rb-agg'), maxEl = document.getElementById('rb-max');
   var bEl = document.getElementById('rb-bundle');
-  var sum = document.getElementById('rb-sum'), tbody = document.querySelector('#rb-tbl tbody');
+  var sum = document.getElementById('rb-sum'), warn = document.getElementById('rb-warn');
+  var tbody = document.querySelector('#rb-tbl tbody');
   var ISSUE = { tight: 'تزاحم: الصافي أقل من الحد الأدنى', wide: 'المسافة أكبر من الحد الأقصى',
                 overlap: 'المسافة أصغر من قطر السيخ', area: 'فرق مساحة' };
+  var NA_BUNDLE = 'وضع الأسياخ المجمعة مش محسوب في الأداة: القطر المكافئ للمجموعة وهندسة المجموعة لسه مش منفذين، فمفيش نتيجة pass ولا fail للوضع ده. الأرقام تحت مساحة ومسافات مكافئة بس، والصافي لازم يتراجع يدويًا حسب ECP 203/2025 شكل 7-2 والبند 7-3-3-1.';
+  var NA_MAX = 'اكتب أقصى مسافة مسموحة في العنصر فوق. الحاسبة مش بتفترض رقم من عندها، فلحد ما تكتبه مفيش حكم على أي بديل.';
   function run() {
     var res = RS.analyse({ d: dEl.value, spacing: sEl.value, agg: aggEl.value,
                            maxSpacing: maxEl.value, bundled: bEl.value === '1' });
-    if (!isFinite(res.as) || res.as <= 0) { tbody.innerHTML = ''; return; }
-    sum.innerHTML = 'مساحة الحديد المطلوبة <b>' + RS.fmt(res.as, 1) + '</b> مم²/م · ' +
-      'الصافي الحالي <b>' + RS.fmt(res.clearOrig, 1) + '</b> مم (الحد الأدنى ' +
-      RS.fmt(res.minClearOrig, 1) + ' مم) · القطر الأصلي ' + res.d + ' مم كل ' +
-      RS.fmt(res.spacing, 0) + ' مم';
+    var notes = [];
+    if (res.bundled) notes.push(NA_BUNDLE);
+    if (!res.hasMax) notes.push(NA_MAX);
+    if (notes.length) { warn.textContent = notes.join(' '); warn.hidden = false; }
+    else { warn.hidden = true; warn.textContent = ''; }
+    if (!isFinite(res.as) || res.as <= 0) { tbody.innerHTML = ''; sum.textContent = '—';
+      box.removeAttribute('data-as'); box.setAttribute('data-judged', '0');
+      box.setAttribute('data-note', notes.join(' ')); return; }
+    var sumTxt = 'مساحة الحديد المطلوبة <b>' + RS.fmt(res.as, 1) + '</b> مم²/م · ';
+    if (res.bundled) {
+      sumTxt += 'القطر الأصلي ' + res.d + ' مم كل ' + RS.fmt(res.spacing, 0) +
+                ' مم · الصافي الأصلي مش محسوب في وضع المجموعة';
+    } else {
+      sumTxt += 'الصافي الحالي <b>' + RS.fmt(res.clearOrig, 1) + '</b> مم (الحد الأدنى ' +
+        RS.fmt(res.minClearOrig, 1) + ' مم) · القطر الأصلي ' + res.d + ' مم كل ' +
+        RS.fmt(res.spacing, 0) + ' مم';
+    }
+    sum.innerHTML = sumTxt;
     var rows = res.rows.map(function (r) {
       var state = 'ok', tag = 'مكافئ';
-      if (!r.ok) { state = (r.issues.indexOf('tight') > -1 || r.issues.indexOf('overlap') > -1) ? 'bad' : 'warn';
-                   tag = ISSUE[r.issues[0]] || 'تحذير'; }
+      if (!r.judged) { state = 'na'; tag = res.bundled ? 'مش متحسب' : 'محتاج أقصى مسافة'; }
+      else if (!r.ok) { state = (r.issues.indexOf('tight') > -1 || r.issues.indexOf('overlap') > -1) ? 'bad' : 'warn';
+                        tag = ISSUE[r.issues[0]] || 'تحذير'; }
       else if (Math.abs(r.diffPract) <= 1) { state = 'good'; tag = 'فرق أقل من ١٪'; }
       return '<tr data-state="' + state + '"><td>Ø' + r.d + '</td>' +
         '<td class="num">' + RS.fmt(r.spacing, 1) + '</td>' +
@@ -234,19 +253,26 @@ document.addEventListener('DOMContentLoaded', function () {
         '<td class="num">' + RS.fmt(r.practCm, 2) + ' سم</td>' +
         '<td class="num">' + RS.fmt(r.areaPract, 0) + '</td>' +
         '<td class="num">' + (r.diffPract >= 0 ? '+' : '') + RS.fmt(r.diffPract, 1) + '%</td>' +
-        '<td class="num">' + RS.fmt(r.clear, 0) + '</td>' +
+        '<td class="num">' + (r.clear === null ? '—' : RS.fmt(r.clear, 0)) + '</td>' +
         '<td><span class="tag ' + state + '">' + tag + '</span></td></tr>';
     }).join('');
     tbody.innerHTML = rows;
     box.setAttribute('data-as', res.as);
+    box.setAttribute('data-judged', res.judged ? '1' : '0');
+    box.setAttribute('data-note', notes.join(' '));
   }
   [dEl, sEl, aggEl, maxEl, bEl].forEach(function (el) {
     el.addEventListener('input', run); el.addEventListener('change', run);
   });
   var cp = document.getElementById('rb-copy');
   if (cp) cp.addEventListener('click', function () {
-    var lines = ['استبدال حديد: ' + dEl.value + ' مم كل ' + sEl.value + ' مم',
-                 'مساحة الحديد = ' + RS.fmt(box.getAttribute('data-as'), 1) + ' مم²/م'];
+    var lines = [];
+    if (box.getAttribute('data-judged') !== '1') {
+      var n = box.getAttribute('data-note');
+      if (n) lines.push('تنبيه: ' + n);
+    }
+    lines.push('استبدال حديد: ' + dEl.value + ' مم كل ' + sEl.value + ' مم');
+    lines.push('مساحة الحديد = ' + RS.fmt(box.getAttribute('data-as'), 1) + ' مم²/م');
     [].slice.call(tbody.querySelectorAll('tr')).forEach(function (tr) {
       var c = tr.querySelectorAll('td');
       lines.push(c[0].textContent + ' كل ' + c[3].textContent + ' (' + c[5].textContent + ') — ' + c[7].textContent);

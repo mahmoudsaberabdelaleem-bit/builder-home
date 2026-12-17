@@ -1,5 +1,9 @@
 /* محرّك استبدال حديد التسليح — بدون مكتبات.
-   As = (π/4 × d²) / s  (لكل متر طول) — والمسافة المكافئة لقطر جديد = (π/4 × d²) / As المطلوبة. */
+   As = (π/4 × d²) / s  (لكل متر طول) — والمسافة المكافئة لقطر جديد = (π/4 × d²) / As المطلوبة.
+   الأسياخ المفردة فقط هي اللي المحرّك بيحكم عليها. وضع الأسياخ المجمعة (bundled) مش محسوب:
+   القطر المكافئ للمجموعة وهندسة المجموعة لسه مش منفذين، فالأداة بترجع judged=false
+   عشان الواجهة تعلّم النتيجة «مش متحسب» بدل ما تطلع pass.
+   وأقصى مسافة مسموحة في العنصر لازم تيجي من المستخدم (maxSpacing) — مفيش قيمة افتراضية صامتة. */
 var RS = (function () {
   var DIAMS = [8, 10, 12, 14, 16, 18, 20, 22, 25, 28, 32];
 
@@ -9,17 +13,18 @@ var RS = (function () {
   function asPerMeter(d, s) { return area(d) * 1000 / s; }
   /* المسافة اللي بتدي نفس مساحة الحديد لقطر جديد */
   function spacingFor(dNew, as) { return area(dNew) * 1000 / as; }
-  /* ECP 203/2025 بند 7-3-3-1:
-     أسياخ مفردة: الأكبر من قطر السيخ الأكبر، و1.5 × المقاس الاعتباري الأكبر للركام.
-     أسياخ مجمعة: الأكبر من 1.5 × المقاس، و(المقاس + 15 مم) — مع مراعاة القطر الكاف للجزمة. */
-  function minClear(d, agg, bundled) {
+  /* الحد الأدنى للصافي — أسياخ مفردة، ECP 203/2025 بند 7-3-3-1:
+     الأكبر من قطر السيخ الأكبر، و1.5 × المقاس الاعتباري الأكبر للركام. */
+  function minClear(d, agg) {
     var a = agg || 20;
-    if (bundled) return Math.max(1.5 * a, a + 15);
     return Math.max(d, 1.5 * a);
   }
 
   function analyse(o) {
-    var d = +o.d, s = +o.spacing, agg = +o.agg || 20, maxS = +o.maxSpacing || 250;
+    var d = +o.d, s = +o.spacing, agg = +o.agg || 20;
+    var maxS = +o.maxSpacing;
+    var hasMax = isFinite(maxS) && maxS > 0;
+    var bundled = !!o.bundled;
     var as = asPerMeter(d, s);
     var rows = [];
     for (var i = 0; i < DIAMS.length; i++) {
@@ -30,22 +35,26 @@ var RS = (function () {
       var sp = Math.max(5, Math.floor(sn / 5) * 5);   /* بنقرّب لتحت عشان الحديد ميقلش */
       var ap = asPerMeter(dn, sp);
       var dp = (ap - as) / as * 100;
-      var clear = sp - dn;
-      var minC = minClear(dn, agg, o.bundled);
-      var status = [];
-      if (Math.abs(diff) > 0.5) status.push('area');
-      if (clear < minC - 1e-9) status.push('tight');
-      if (sp > maxS + 1e-9) status.push('wide');
-      if (sp < dn) status.push('overlap');
+      var clear = sp - dn;                            /* مفردة فقط */
+      var minC = minClear(dn, agg);
+      var issues = [];
+      if (Math.abs(diff) > 0.5) issues.push('area');
+      if (clear < minC - 1e-9) issues.push('tight');
+      if (hasMax && sp > maxS + 1e-9) issues.push('wide');
+      if (sp < dn) issues.push('overlap');
+      /* الحكم بيتعلق بالوضع المفرد + وجود أقصى مسافة من المستخدم */
+      var judged = !bundled && hasMax;
       rows.push({
         d: dn, spacing: sn, spacingCm: sn / 10, area: asPerMeter(dn, sn), diff: diff,
         pract: sp, practCm: sp / 10, areaPract: ap, diffPract: dp,
-        clear: clear, minClear: minC, ok: status.length === 0, issues: status
+        clear: bundled ? null : clear, minClear: minC,
+        judged: judged, ok: judged && issues.length === 0, issues: issues
       });
     }
-    return { d: d, spacing: s, as: as, agg: agg, maxSpacing: maxS,
-             bundled: !!o.bundled, minClearOrig: minClear(d, agg, o.bundled),
-             clearOrig: s - d, rows: rows };
+    return { d: d, spacing: s, as: as, agg: agg,
+             maxSpacing: hasMax ? maxS : null, hasMax: hasMax,
+             bundled: bundled, judged: !bundled && hasMax,
+             minClearOrig: minClear(d, agg), clearOrig: s - d, rows: rows };
   }
   function fmt(x, dec) {
     if (typeof x !== 'number' || !isFinite(x)) return '—';
