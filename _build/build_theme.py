@@ -224,7 +224,7 @@ def chrome(prefix, active, meta):
 <header class="cm-brand">
   <a class="cm-logo" href="{prefix}">
     <img src="{prefix}assets/icon-192.png" alt="المكتب الفني بالعربي" width="58" height="58">
-    <span class="cm-logo-txt"><strong>المكتب الفني بالعربي</strong><em>م. محمود صابر · مدير مكتب فني</em></span>
+    <span class="cm-logo-txt"><strong>المكتب الفني بالعربي</strong><em>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</em></span>
   </a>
 </header>
 <div class="cm-menubar site-nav">
@@ -297,7 +297,7 @@ def sidebar(prefix, meta):
   </div>
   <div class="cm-widget cm-about">
     <img src="{prefix}assets/icon-192.png" alt="المكتب الفني بالعربي" width="52" height="52" loading="lazy">
-    <p>موقع عملي للمكتب الفني والمقاول: حاسبات كميات وتشطيبات، أسعار مواد بمصدر وتاريخ، ومقالات من الشغل اليومي. م. محمود صابر، مهندس مدني ومدير مكتب فني.</p>
+    <p>موقع عملي للمكتب الفني والمقاول: حاسبات كميات وتشطيبات، أسعار مواد بمصدر وتاريخ، ومقالات من الشغل اليومي. م. محمود صابر، مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي.</p>
     <div class="cm-social">
       <a href="{WA}" target="_blank" rel="noopener" aria-label="واتساب">{ICONS['wa']}</a>
       <a href="{TG}" target="_blank" rel="noopener" aria-label="تيليجرام">{ICONS['tg']}</a>
@@ -313,7 +313,7 @@ def footer(prefix):
     <div>
       <div class="cm-footer-brand">
         <img src="{prefix}assets/icon-192.png" alt="" width="40" height="40" loading="lazy">
-        <div><strong>المكتب الفني بالعربي</strong><span>م. محمود صابر · مدير مكتب فني</span></div>
+        <div><strong>المكتب الفني بالعربي</strong><span>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</span></div>
       </div>
       <p>حاسبات كميات وتشطيبات ومستخلصات مجانية، وأسعار حديد وأسمنت بمصدر وتاريخ كل رقم، ومقالات عملية في أعمال المكتب الفني من م. محمود صابر.</p>
     </div>
