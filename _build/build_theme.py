@@ -25,6 +25,44 @@ SECTIONS = [
     ('about/', 'عن المهندس'),
 ]
 
+# article categories -> /sections/<slug>/ pages (slug + copy live in sections.json)
+CAT_SLUG = {
+    'حصر الكميات والمقايسات': 'quantity-surveying',
+    'الشوب دروينج والتفصيل الإنشائي': 'shop-drawings',
+    'أعمال الموقع والتنفيذ': 'site-works',
+    'الجودة واستلام الموقع': 'quality-handover',
+    'العقود والإدارة': 'contracts-management',
+    'المستخلصات ومتابعة التكاليف': 'statements-cost-tracking',
+    'المباني والتشطيبات': 'buildings-finishing',
+    'أدوات': 'tools-and-calculators',
+    'المكتب الفني': 'technical-office',
+}
+
+# articles whose section in the old listing was clearly wrong; moved, and reported
+RECAT = {
+    'apartment-finishing-cost-100m-2026': 'المباني والتشطيبات',
+    'finishing-boq-template': 'المباني والتشطيبات',
+    'cement-sand-aggregate-rates': 'حصر الكميات والمقايسات',
+    'foundation-rebar-quantities': 'حصر الكميات والمقايسات',
+    'slab-rebar-rates': 'حصر الكميات والمقايسات',
+}
+
+SECTION_META = json.load(open(os.path.join(BUILD, 'sections.json'), encoding='utf-8'))
+POPULAR = json.load(open(os.path.join(BUILD, 'popular.json'), encoding='utf-8')) \
+    if os.path.exists(os.path.join(BUILD, 'popular.json')) else None
+
+
+def cat_slug(cat):
+    return CAT_SLUG.get(cat, 'articles')
+
+
+def cat_order(arts):
+    out = []
+    for a in arts:
+        if a['cat'] not in out:
+            out.append(a['cat'])
+    return out
+
 ICONS = {
     'wa': '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg>',
     'tg': '<svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg>',
@@ -103,6 +141,9 @@ def collect_meta():
             'cat': cats.get(slug, kw or 'مقالات'), 'kw': kw, 'read': rt,
             'cover': f'assets/cover/articles-{slug}.webp' if os.path.exists(og) else 'assets/cover/site.webp',
         })
+    for a in arts:
+        if a['slug'] in RECAT:
+            a['cat'] = RECAT[a['slug']]
     arts.sort(key=lambda a: a['date'], reverse=True)
 
     tools = []
@@ -135,10 +176,8 @@ def make_covers(meta):
     os.makedirs('assets/cover', exist_ok=True)
     made = 0
     srcs = [('assets/og-image.png', 'assets/cover/site.webp')]
-    for a in meta['articles']:
-        og = f"assets/og/articles-{a['slug']}.png"
-        if os.path.exists(og):
-            srcs.append((og, a['cover']))
+    # article covers come from _build/covers.py (generated Arabic cards); never overwrite them
+
     for slug in os.listdir('tools'):
         og = f'assets/og/tools-{slug}.png'
         if os.path.exists(og):
@@ -173,13 +212,7 @@ def dropdown_links(prefix, items):
 def chrome(prefix, active, meta):
     arts = meta['articles']
     latest = arts[0]
-    cats = []
-    seen = []
-    for a in arts:
-        if a['cat'] not in seen:
-            seen.append(a['cat'])
-    for i, c in enumerate(seen, 1):
-        cats.append((f'articles/#cat-{i}', c))
+    cats = [(f'sections/{cat_slug(c)}/', c) for c in cat_order(arts)]
     by_slug = {t['slug']: t['title'] for t in meta.get('tools', [])}
     tools_drop = [(f'tools/{s}/', by_slug.get(s, s)) for s in
                   ['slab-reinforcement-calculator', 'apartment-finishing-cost',
@@ -232,7 +265,7 @@ def chrome(prefix, active, meta):
     <a class="cm-home-btn" href="{prefix}">الرئيسية</a>
     <nav class="cm-menu" id="cmMenu" aria-label="التنقل الرئيسي">{''.join(menu)}</nav>
     <div class="cm-tools">
-      <form class="cm-search" action="{prefix}site-index/" method="get" role="search">
+      <form class="cm-search" data-index="{prefix}search-index.json" action="{prefix}site-index/" method="get" role="search">
         <input type="search" name="q" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع">
         <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 1-5 14.3l-3 3-1.4-1.4 3-3A8 8 0 0 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></button>
       </form>
@@ -262,13 +295,11 @@ def sidebar(prefix, meta):
             f'<li><a href="{prefix}articles/{a["slug"]}/">{html.escape(a["title"])}</a></li>' for a in items
         ) + '</ol>'
 
-    cats = []
-    seen = []
-    for a in arts:
-        if a['cat'] not in seen:
-            seen.append(a['cat'])
+    order = cat_order(arts)
+    counts = {c: sum(1 for a in arts if a['cat'] == c) for c in order}
     cat_links = ''.join(
-        f'<li><a href="{prefix}articles/#cat-{i}">{html.escape(c)}</a></li>' for i, c in enumerate(seen, 1))
+        f'<li><a href="{prefix}sections/{cat_slug(c)}/"><span>{html.escape(c)}</span><b>{counts[c]}</b></a></li>'
+        for c in order)
 
     return f'''<aside class="cm-sidebar">
   <div class="cm-widget cm-follow">
@@ -279,10 +310,7 @@ def sidebar(prefix, meta):
     <img src="{prefix}{latest['cover']}" alt="{html.escape(latest['title'])}" width="720" height="405" loading="lazy">
     <div class="cm-feat-b"><span>{html.escape(latest['cat'])}</span><h3>{html.escape(latest['title'])}</h3></div>
   </a>
-  <div class="cm-widget">
-    <h3 class="cm-w-title">مقالات مختارة</h3>
-    {poplist(picks)}
-  </div>
+  {popular_widget(prefix)}
   <div class="cm-widget cm-tabs">
     <div class="cm-tabbtns" role="tablist">
       <button type="button" data-tab="latest" aria-selected="true" role="tab">آخر المقالات</button>
@@ -458,8 +486,8 @@ def home_extras(txt, prefix, meta):
     slider = f'''<div class="cm-slider-wrap">
   <div class="cm-slider" id="cmSlider">{slide}</div>
   <div class="cm-slider-nav">
-    <button type="button" data-slider="#cmSlider" data-dir="prev" aria-label="السابق">›</button>
-    <button type="button" data-slider="#cmSlider" data-dir="next" aria-label="التالي">‹</button>
+    <button type="button" data-slider="#cmSlider" data-dir="prev" aria-label="السابق"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8 1.6-1.6L10.2 12l6.4-6.4Z"/></svg></button>
+    <button type="button" data-slider="#cmSlider" data-dir="next" aria-label="التالي"><svg viewBox="0 0 24 24"><path d="M9 4 7.4 5.6 13.8 12l-6.4 6.4L9 20l8-8Z"/></svg></button>
   </div>
 </div>'''
     txt = txt.replace('<main>', '<main>' + slider, 1)
@@ -486,28 +514,149 @@ def home_extras(txt, prefix, meta):
 
 
 # ------------------------------------------------------------- new listings
+# ------------------------------------------------------- sidebar: most viewed
+def popular_widget(prefix):
+    """Real page views from counter.dev (snapshot in _build/popular.json).
+    Falls back to hand-picked articles until a snapshot exists."""
+    if not POPULAR or len(POPULAR.get('items', [])) < 3:
+        return ''
+    rows = []
+    for it in POPULAR['items'][:5]:
+        path = it['path']
+        page = path + 'index.html' if path else 'index.html'
+        if not os.path.exists(page):
+            continue
+        title = None
+        if path.startswith('articles/'):
+            for a in META_CACHE['articles']:
+                if a['slug'] == path.strip('/').split('/')[-1]:
+                    title = a['title']
+        if not title:
+            t = read(page)
+            m = re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S)
+            title = html.unescape(re.sub('<[^>]+>', '', m.group(1))).strip() if m else path
+        rows.append((path, title, it['views']))
+    if len(rows) < 3:
+        return ''
+    items = ''.join(
+        f'<li><a href="{prefix}{p}">{html.escape(t)}</a><b>{v}</b></li>' for p, t, v in rows)
+    return (f'<div class="cm-widget"><h3 class="cm-w-title">الأكثر زيارة</h3>'
+            f'<ol class="cm-pop cm-pop-views">{items}</ol>'
+            f'<p class="cm-note">زيارات آخر ٧ أيام من counter.dev حتى {POPULAR.get("_read_at", "")}</p></div>')
+
+
+# ------------------------------------------------------------ section pages
+def sections_page(slug, meta):
+    prefix = '../../'
+    key = None
+    for c, sl in CAT_SLUG.items():
+        if sl == slug:
+            key = c
+    if not key:
+        return
+    info = SECTION_META[slug]
+    arts = [a for a in meta['articles'] if a['cat'] == key]
+    cards = ''.join(f'''<a class="cm-card" href="{prefix}articles/{a['slug']}/">
+  <span class="cm-card-media"><img src="{prefix}{a['cover']}" alt="{html.escape(a['title'])}" width="720" height="405" loading="lazy"><span class="cm-chip">{html.escape(a['cat'])}</span></span>
+  <span class="cm-card-b"><h2>{html.escape(a['title'])}</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>{a['date']}{(' · ' + a['read']) if a['read'] else ''}</span>
+  <p>{html.escape(a['desc'])}</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a>''' for a in arts)
+    head = read('articles/index.html')
+    head = head[:head.index('</head>') + 7]
+    # this page sits two levels deep; the head was copied from a one-level page
+    head = head.replace('"../assets/', '"../../assets/').replace("'../assets/", "'../../assets/")
+    page = f'''{head}<body>
+{chrome(prefix, 'articles', meta)}
+<div class="cm-layout"><div class="cm-main"><main class="article-wrap">
+<nav class="breadcrumb" aria-label="مسار التصفح"><a href="{prefix}">الرئيسية</a> <span>/</span> <a href="{prefix}articles/">المقالات</a> <span>/</span> <span>{html.escape(info['title'])}</span></nav>
+<header class="art-header">
+  <span class="art-keyword">قسم</span>
+  <h1>{html.escape(info['title'])}</h1>
+  <p class="art-intro">{html.escape(info['desc'])}</p>
+  <p class="cm-sectionmeta">{len(arts)} مقالًا · مرتبة بالأحدث</p>
+</header>
+<div class="cm-cards">{cards}</div>
+</main></div>{sidebar(prefix, meta)}</div>
+{footer(prefix)}
+<script src="{prefix}assets/theme.js" defer></script>
+</body></html>'''
+    write(f'sections/{slug}/index.html', page)
+
+
+def search_index(meta):
+    items = []
+    for a in meta['articles']:
+        items.append({'t': a['title'], 'u': f"articles/{a['slug']}/", 'c': a['cat'], 'k': 'مقال'})
+    for t in meta.get('tools', []):
+        items.append({'t': t['title'], 'u': f"tools/{t['slug']}/", 'c': 'أدوات وحاسبات', 'k': 'أداة'})
+    for slug in sorted(os.listdir('services')):
+        if not os.path.exists(f'services/{slug}/index.html'):
+            continue
+        t = read(f'services/{slug}/index.html')
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S)
+        if m:
+            items.append({'t': html.unescape(re.sub('<[^>]+>', '', m.group(1))).strip(),
+                          'u': f'services/{slug}/', 'c': 'خدمات', 'k': 'خدمة'})
+    for slug, info in SECTION_META.items():
+        items.append({'t': info['title'], 'u': f'sections/{slug}/', 'c': 'أقسام الموقع', 'k': 'قسم'})
+    for u, t in [('prices/', 'أسعار الحديد والأسمنت'), ('articles/', 'كل المقالات'),
+                 ('tools/', 'كل الحاسبات'), ('services/', 'الخدمات'),
+                 ('about/', 'عن المهندس'), ('contact/', 'تواصل معنا'),
+                 ('quote/', 'اطلب مقايسة'), ('site-index/', 'فهرس الموقع')]:
+        items.append({'t': t, 'u': u, 'c': 'صفحات الموقع', 'k': 'صفحة'})
+    write('search-index.json', json.dumps({'items': items}, ensure_ascii=False, separators=(',', ':')))
+    return len(items)
+
+
+# ------------------------------------------------------------- job title pass
+TITLE_NEW = 'مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي'
+
+
+def unify_titles():
+    rules = [
+        ('مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي', TITLE_NEW),
+        ('مهندس مدني ومدير مكتب فني', TITLE_NEW),
+        ('م. محمود صابر · مدير مكتب فني', 'م. محمود صابر · ' + TITLE_NEW),
+        ('"jobTitle": "مدير مكتب فني"', '"jobTitle": "%s"' % TITLE_NEW),
+    ]
+    n = 0
+    for dp, dn, fn in os.walk('.'):
+        if '.git' in dp or '_build' in dp:
+            continue
+        for f in fn:
+            if not f.endswith('.html'):
+                continue
+            p = os.path.join(dp, f)
+            s = read(p)
+            s2 = s
+            for a, b in rules:
+                s2 = s2.replace(a, b)
+            if s2 != s:
+                write(p, s2)
+                n += 1
+    return n
+
+
 def articles_index(meta):
     prefix = '../'
     arts = meta['articles']
     cards = []
     for i, a in enumerate(arts):
         hidden = ' data-hidden="1"' if i >= 6 else ''
-        cards.append(f'''<a class="cm-card" href="{a['slug']}/"{hidden}>
+        cards.append(f'''<a class="cm-card" data-cat="{cat_slug(a['cat'])}" data-t="{html.escape(a['title'])}" href="{a['slug']}/"{hidden}>
   <span class="cm-card-media"><img src="{prefix}{a['cover']}" alt="{html.escape(a['title'])}" width="720" height="405" {'loading="lazy"' if i >= 2 else ''}><span class="cm-chip">{html.escape(a['cat'])}</span></span>
   <span class="cm-card-b"><h2>{html.escape(a['title'])}</h2>
   <span class="cm-meta"><span class="cm-ava">م</span>{a['date']}{(' · ' + a['read']) if a['read'] else ''}</span>
   <p>{html.escape(a['desc'])}</p>
   <span class="cm-btn">قراءة المزيد</span></span>
 </a>''')
-    seen = []
-    for a in arts:
-        if a['cat'] not in seen:
-            seen.append(a['cat'])
-    catblocks = []
-    for i, c in enumerate(seen, 1):
-        links = ''.join(f'<li><a href="{a["slug"]}/">{html.escape(a["title"])}</a></li>'
-                        for a in arts if a['cat'] == c)
-        catblocks.append(f'<h2 class="cat-title" id="cat-{i}">{html.escape(c)}</h2><ul class="cm-catlist">{links}</ul>')
+    order = cat_order(arts)
+    counts = {c: sum(1 for a in arts if a['cat'] == c) for c in order}
+    secgrid = ''.join(
+        f'<a class="cm-seccard" href="{prefix}sections/{cat_slug(c)}/">'
+        f'<strong>{html.escape(c)}</strong><span>{counts[c]} مقالًا</span></a>' for c in order)
 
     head = read('articles/index.html')
     head = head[:head.index('</head>') + 7]
@@ -522,11 +671,15 @@ def articles_index(meta):
   <h1>مقالات هندسية</h1>
   <p class="art-intro">مقالات عملية في المقايسات وجداول الكميات والمستخلصات وعمل المكتب الفني، مكتوبة من الشغل اليومي الفعلي في شركات المقاولات. الأحدث أولًا.</p>
 </header>
+<div class="cm-filter">
+  <input type="search" id="cmListFilter" placeholder="فلتر مقالات القسم بالكتابة…" aria-label="فلترة المقالات">
+  <span id="cmListCount"></span>
+</div>
 <div class="cm-cards" id="cmCards">{''.join(cards)}</div>
 <p class="cm-more-wrap"><button type="button" class="cm-more" data-target=".cm-card" data-step="6" data-scope="#cmCards">المزيد من المشاركات</button></p>
 <section class="cm-catindex">
-<h2 class="cat-title" style="margin-top:30px">فهرس المقالات بالأقسام</h2>
-{''.join(catblocks)}
+<h2 class="cat-title" style="margin-top:30px">الأقسام</h2>
+<div class="cm-secgrid">{secgrid}</div>
 </section>
 </main></div>{sidebar(prefix, meta)}</div>
 {footer(prefix)}
@@ -599,8 +752,12 @@ def site_index(meta):
     write('site-index/index.html', page)
 
 
+META_CACHE = {}
+
+
 def main():
     meta = collect_meta()
+    META_CACHE.update(meta)
     print('articles:', len(meta['articles']), 'categories:', len(set(a['cat'] for a in meta['articles'])))
     print('covers written:', make_covers(meta))
     write('assets/theme.css', read(os.path.join(BUILD, 'theme.css')))
@@ -619,7 +776,11 @@ def main():
             transform(p, meta, stats)
     print('transformed:', stats)
     articles_index(meta)
+    for slug in SECTION_META:
+        sections_page(slug, meta)
     site_index(meta)
+    print('search index entries:', search_index(meta))
+    print('titles unified in pages:', unify_titles())
     print('done')
 
 

@@ -1,10 +1,10 @@
 /* المكتب الفني بالعربي — theme behaviour: dark mode, mobile menu, slider,
-   "load more" reveals, sidebar tabs, site-index search. ~3KB, no dependencies. */
+   instant search, list filters, "load more" reveals, sidebar tabs. No deps. */
 (function () {
   'use strict';
   var root = document.documentElement;
 
-  /* ---- dark mode (persisted, respects first visit = light) ---- */
+  /* ---------------------------------------------------------- dark mode */
   try {
     if (localStorage.getItem('cm-theme') === 'dark') root.setAttribute('data-theme', 'dark');
   } catch (e) {}
@@ -27,7 +27,7 @@
     syncDark();
   });
 
-  /* ---- today's date in the top bar ---- */
+  /* ------------------------------------------------------- today's date */
   var d = document.getElementById('cmDate');
   if (d) {
     try {
@@ -37,7 +37,26 @@
     } catch (e) { d.textContent = new Date().toISOString().slice(0, 10); }
   }
 
-  /* ---- mobile menu ---- */
+  /* ------------------------------------- Arabic-aware text normalisation */
+  function norm(s) {
+    return (s || '').toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, '')   /* tashkeel + tatweel */
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ئ/g, 'ي')
+      .replace(/ؤ/g, 'و')
+      .replace(/ة/g, 'ه')
+      .replace(/[^\w\u0600-\u06FF ]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  }
+
+  /* ------------------------------------------------------- mobile menu */
   var burger = document.getElementById('cmBurger');
   var menu = document.getElementById('cmMenu');
   if (burger && menu) {
@@ -45,7 +64,6 @@
       var open = menu.classList.toggle('open');
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    /* on small screens a tap on a parent item opens its dropdown instead of navigating */
     menu.addEventListener('click', function (e) {
       var a = e.target.closest ? e.target.closest('.cm-item>a') : null;
       if (!a || !menu.classList.contains('open')) return;
@@ -57,7 +75,80 @@
     });
   }
 
-  /* ---- "load more" reveals (articles listing + home sections) ---- */
+  /* ----------------------------------- header search: instant results */
+  var form = document.querySelector('.cm-search');
+  if (form) {
+    var input = form.querySelector('input[name="q"]');
+    var indexUrl = form.getAttribute('data-index');
+    var panel = document.createElement('div');
+    panel.className = 'cm-results';
+    panel.setAttribute('data-hidden', '1');
+    form.appendChild(panel);
+    var items = null, loading = false, base = null;
+
+    function load() {
+      if (items || loading || !indexUrl) return;
+      loading = true;
+      base = new URL(indexUrl, location.href);
+      fetch(base.href)
+        .then(function (r) { return r.json(); })
+        .then(function (j) { items = j.items || []; loading = false; render(); })
+        .catch(function () { loading = false; });
+    }
+    function render() {
+      var q = norm(input.value);
+      if (!q || !items) { panel.setAttribute('data-hidden', '1'); return; }
+      var words = q.split(' ').filter(Boolean);
+      var hits = items.filter(function (it) {
+        var hay = norm(it.t + ' ' + (it.c || ''));
+        return words.every(function (w) { return hay.indexOf(w) !== -1; });
+      }).slice(0, 7);
+      panel.innerHTML = hits.length
+        ? hits.map(function (h) {
+            return '<a href="' + new URL(h.u, base).href + '"><span>' + esc(h.t) + '</span><b>' + esc(h.k || '') + '</b></a>';
+          }).join('')
+        : '<p class="cm-empty">مفيش نتائج. جرّب كلمة أقصر.</p>';
+      panel.removeAttribute('data-hidden');
+    }
+    input.addEventListener('focus', load);
+    input.addEventListener('input', function () { load(); render(); });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { panel.setAttribute('data-hidden', '1'); input.blur(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (!form.contains(e.target)) panel.setAttribute('data-hidden', '1');
+    });
+  }
+
+  /* ---------------------------------- list filters (articles / index) */
+  function bindFilter(inputId, selector, countId, scopeSel) {
+    var el = document.getElementById(inputId);
+    if (!el) return;
+    var scope = scopeSel ? document.querySelector(scopeSel) : document;
+    var rows = scope ? scope.querySelectorAll(selector) : [];
+    var out = countId ? document.getElementById(countId) : null;
+    var apply = function () {
+      var words = norm(el.value).split(' ').filter(Boolean);
+      var shown = 0;
+      rows.forEach(function (r) {
+        var hay = norm(r.getAttribute('data-t') || r.textContent);
+        var hit = words.every(function (w) { return hay.indexOf(w) !== -1; });
+        if (hit) { r.removeAttribute('data-hidden'); shown++; } else { r.setAttribute('data-hidden', '1'); }
+      });
+      if (out) out.textContent = shown + ' نتيجة';
+      if (words.length) {
+        var more = document.querySelector('.cm-more');
+        if (more) more.setAttribute('data-hidden', '1');
+      }
+    };
+    el.addEventListener('input', apply);
+    var params = new URLSearchParams(location.search);
+    if (params.get('q')) { el.value = params.get('q'); apply(); }
+  }
+  bindFilter('cmListFilter', '#cmCards .cm-card', 'cmListCount', '#cmCards');
+  bindFilter('cmIndexQ', '#cmIndexList li', 'cmIndexCount', '#cmIndexList');
+
+  /* ------------------------------------------------ "load more" reveals */
   function revealMore(btn, selector, step, scope) {
     var box = scope || document;
     var items = box.querySelectorAll(selector);
@@ -70,9 +161,7 @@
         next++;
       }
     }
-    if (box.querySelectorAll(selector + '[data-hidden]').length === 0) {
-      btn.setAttribute('data-hidden', '1');
-    }
+    if (box.querySelectorAll(selector + '[data-hidden]').length === 0) btn.setAttribute('data-hidden', '1');
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('.cm-more') : null;
@@ -83,8 +172,7 @@
     revealMore(b, sel, step, scope);
   });
 
-
-  /* ---- home sections: show 2 cards, reveal 4 more per click ---- */
+  /* home sections: 2 cards, then 4 more per click */
   document.querySelectorAll('.home-grid').forEach(function (g) {
     var kids = Array.prototype.slice.call(g.children);
     if (kids.length <= 2) return;
@@ -104,7 +192,7 @@
     g.parentNode.insertBefore(wrap, g.nextSibling);
   });
 
-  /* ---- sidebar tabs ---- */
+  /* ------------------------------------------------------ sidebar tabs */
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target.closest('.cm-tabbtns button') : null;
     if (!t) return;
@@ -119,7 +207,7 @@
     });
   });
 
-  /* ---- slider arrows ---- */
+  /* --------------------------------------------------- slider arrows */
   document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('[data-slider]') : null;
     if (!b) return;
@@ -128,29 +216,6 @@
     var dir = b.getAttribute('data-dir') === 'next' ? 1 : -1;
     var card = sl.firstElementChild;
     var w = card ? card.getBoundingClientRect().width + 16 : sl.clientWidth * 0.5;
-    /* RTL: next moves toward the left */
     sl.scrollBy({ left: dir * w, behavior: 'smooth' });
   });
-
-  /* ---- site index filter (?q=) ---- */
-  var qi = document.getElementById('cmIndexQ');
-  if (qi) {
-    var params = new URLSearchParams(location.search);
-    var initial = params.get('q') || '';
-    if (initial) qi.value = initial;
-    var rows = document.querySelectorAll('#cmIndexList li');
-    var filter = function () {
-      var v = qi.value.trim().toLowerCase();
-      var shown = 0;
-      rows.forEach(function (li) {
-        var hit = !v || li.textContent.toLowerCase().indexOf(v) !== -1;
-        li.toggleAttribute('data-hidden', !hit);
-        if (hit) shown++;
-      });
-      var out = document.getElementById('cmIndexCount');
-      if (out) out.textContent = shown + ' نتيجة';
-    };
-    qi.addEventListener('input', filter);
-    filter();
-  }
 })();

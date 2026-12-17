@@ -578,3 +578,69 @@ input::placeholder,textarea::placeholder{color:var(--muted) !important;opacity:1
 input:focus,select:focus,textarea:focus{border-color:var(--cm-blue) !important;outline:2px solid rgba(37,95,244,.18) !important}
 .qf-field input,.qf-field select{background:var(--cm-white) !important;color:var(--cm-ink) !important;border:1px solid var(--cm-line) !important}
 .qf-field{color:var(--muted) !important}
+
+/* ---------------------------------------------- instant search results */
+.cm-search{position:relative}
+.cm-results{
+  position:absolute;top:36px;left:0;right:auto;min-width:300px;max-height:340px;overflow:auto;
+  background:#fff;border:1px solid var(--cm-line);border-radius:10px;
+  box-shadow:0 18px 34px -16px rgba(0,0,0,.5);padding:6px;z-index:90;
+}
+.cm-results a{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;
+  border-radius:6px;color:#2c2d35;font-size:.82rem;text-decoration:none;line-height:1.5;
+}
+.cm-results a:hover{background:var(--cm-soft);color:var(--cm-blue);text-decoration:none}
+.cm-results b{color:var(--muted);font-size:.68rem;font-weight:700;white-space:nowrap}
+.cm-empty{margin:0;padding:10px;font-size:.8rem;color:var(--muted)}
+
+/* --------------------------------------------------------- list filter */
+.cm-filter{display:flex;align-items:center;gap:12px;margin:0 0 16px}
+.cm-filter input{
+  flex:1;background:var(--cm-white);border:1px solid var(--cm-line);border-radius:999px;
+  padding:9px 16px;font-family:inherit;font-size:.86rem;color:var(--cm-ink);outline:none;
+}
+.cm-filter input:focus{border-color:var(--cm-blue)}
+.cm-filter span{font-size:.76rem;color:var(--muted);white-space:nowrap}
+
+/* ------------------------------------------------------ section pages */
+.cm-sectionmeta{font-size:.78rem;color:var(--muted);margin:8px 0 0}
+.cm-secgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.cm-seccard{
+  display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid var(--cm-line);
+  border-radius:10px;text-decoration:none;background:var(--cm-white);box-shadow:var(--cm-shadow);
+}
+.cm-seccard strong{color:var(--cm-ink);font-size:.88rem;font-weight:800}
+.cm-seccard span{color:var(--muted);font-size:.74rem}
+.cm-seccard:hover{border-color:var(--cm-blue);text-decoration:none}
+.cm-seccard:hover strong{color:var(--cm-blue)}
+
+/* ------------------------------------------------ sidebar categories */
+.cm-cats a span{flex:1}
+.cm-cats a b{color:var(--muted);font-weight:600;font-size:.74rem}
+.cm-pop-views li{align-items:flex-start}
+.cm-pop-views a{flex:1}
+.cm-pop-views li b{color:var(--cm-blue);font-size:.7rem;font-weight:800;white-space:nowrap;margin-top:3px}
+.cm-note{font-size:.66rem;color:var(--muted);margin:10px 0 0;line-height:1.6}
+
+@media (max-width:860px){
+  .cm-secgrid{grid-template-columns:1fr 1fr}
+  .cm-results{left:0;right:auto;min-width:0;width:min(320px,88vw)}
+}
+@media (max-width:520px){
+  .cm-secgrid{grid-template-columns:1fr}
+}
+
+.cm-slider-nav button svg{width:13px;height:13px;fill:currentColor}
+.cm-slider-nav button[data-dir="prev"] svg{transform:scaleX(-1)}
+
+/* header search panel must escape the search box */
+.cm-search{position:relative;overflow:visible}
+.cm-results{top:38px}
+
+/* keep the header tagline to two lines on phones */
+@media (max-width:520px){
+  .cm-logo-txt strong{font-size:.98rem;line-height:1.35}
+  .cm-logo-txt em{font-size:.63rem;line-height:1.6;display:block;margin-top:2px}
+  .cm-brand{padding:10px 12px 9px}
+}
