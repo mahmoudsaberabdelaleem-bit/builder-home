@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>تحويل الوحدات | المكتب الفني بالعربي</title>
+  <meta name="description" content="محوّل وحدات شامل بالعربي: أكثر من ٢٠ قسم — الطول والمساحة والحجم والوزن والقوة والإجهاد والسرعة والطاقة والقدرة والزمن والزاوية والبيانات والكهرباء واللزوجة واستهلاك الوقود والطبخ — بتحويل فوري بدون أي مكتبة خارجية.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/unit-converter/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="تحويل الوحدات">
+  <meta property="og:description" content="محوّل وحدات شامل بالعربي: أكثر من ٢٠ قسم — الطول والمساحة والحجم والوزن والقوة والإجهاد والسرعة والطاقة والقدرة والزمن والزاوية والبيانات والكهرباء واللزوجة واستهلاك الوقود والطبخ — بتحويل فوري بدون أي مكتبة خارجية.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/unit-converter/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og-image.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="../../assets/theme.css?v=2339">
+  <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "تحويل الوحدات", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/unit-converter/", "inLanguage": "ar", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "description": "محوّل وحدات شامل بالعربي: أكثر من ٢٠ قسم — الطول والمساحة والحجم والوزن والقوة والإجهاد والسرعة والطاقة والقدرة والزمن والزاوية والبيانات والكهرباء واللزوجة واستهلاك الوقود والطبخ — بتحويل فوري بدون أي مكتبة خارجية.", "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "الحاسبات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/"}, {"@type": "ListItem", "position": 3, "name": "تحويل الوحدات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/unit-converter/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "التحويلات دي مضبوطة؟", "acceptedAnswer": {"@type": "Answer", "text": "المعاملات مبنية على التعريفات الدولية: البوصة 25.4 مم بالظبط، القدم 0.3048 م، الرطل 0.45359237 كجم، الكيلوجرام-قوة 9.80665 نيوتن، الpsi 6894.757 باسكال، الضغط الجوي 101325 باسكال، والفدان المصري 4200.833 م²."}}, {"@type": "Question", "name": "إيه الفرق بين الكيلوبايت والميبا بايت؟", "acceptedAnswer": {"@type": "Answer", "text": "الكيلوبايت kB = 1000 بايت (النظام العشري اللي بتقيس بيه الشركات)، والكيب بايت KiB = 1024 بايت. ونفس الفرق بين MB وMiB."}}, {"@type": "Question", "name": "ليه نتيجة الأرقام الصغيرة بتطلع بصيغة أسية؟", "acceptedAnswer": {"@type": "Answer", "text": "عشان الرقم يفضل ظاهر بدل ما يتقرب لصفر: 1.000000e-7 يعني 0.0000001."}}, {"@type": "Question", "name": "التحويل بين الجرام والكوب دقيق؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، ده تقريبي على أساس كثافة الماء. الدقيق والسكر والزيت لكل واحد وزن مختلف لنفس الحجم."}}]}</script>
+  <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+  <!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HV4ZL11CNP"></script>
+</head>
+<div class="cm-topbar">
+  <div class="cm-topbar-in">
+    <time class="cm-date" id="cmDate">المكتب الفني بالعربي</time>
+    <div class="cm-utility">
+      <a href="../../about/">عن المدونة</a>
+      <a href="../../privacy/">سياسة الخصوصية</a>
+      <a href="../../terms/">اتفاقية الاستخدام</a>
+      <a href="../../site-index/">فهرس الموقع</a>
+      <a href="../../contact/">راسلنا</a>
+    </div>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+    </div>
+  </div>
+</div>
+<header class="cm-brand">
+  <a class="cm-logo" href="../../">
+    <img src="../../assets/icon-192.png" alt="المكتب الفني بالعربي" width="58" height="58">
+    <span class="cm-logo-txt"><strong>المكتب الفني بالعربي</strong><em>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</em></span>
+  </a>
+</header>
+<div class="cm-menubar site-nav">
+  <div class="cm-menubar-in">
+    <a class="cm-home-btn" href="../../">الرئيسية</a>
+    <nav class="cm-menu" id="cmMenu" aria-label="التنقل الرئيسي"><div class="cm-item"><a href="../../articles/">المقالات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../sections/tools-and-calculators/">أدوات</a><a href="../../sections/contracts-management/">العقود والإدارة</a><a href="../../sections/shop-drawings/">الشوب دروينج والتفصيل الإنشائي</a><a href="../../sections/buildings-finishing/">المباني والتشطيبات</a><a href="../../sections/quality-handover/">الجودة واستلام الموقع</a><a href="../../sections/site-works/">أعمال الموقع والتنفيذ</a><a href="../../sections/statements-cost-tracking/">المستخلصات ومتابعة التكاليف</a><a href="../../sections/quantity-surveying/">حصر الكميات والمقايسات</a><a href="../../sections/technical-office/">المكتب الفني</a></div></div><div class="cm-item active"><a href="../../tools/">الحاسبات والأدوات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../tools/apartment-finishing-cost/">حاسبة تكلفة تشطيب الشقة</a><a href="../../tools/payment-certificate-calculator/">حاسبة المستخلص الجاري</a><a href="../../tools/concrete-price-calculator/">حاسبة سعر متر الخرسانة جاهزة أو خلط موقع</a><a href="../../tools/excavation-calculator/">حاسبة الحفر والردم والإحلال</a><a href="../../tools/pdf-to-excel/">تحويل PDF إلى Excel وPDF إلى Word</a></div></div><div class="cm-item"><a href="../../prices/">أسعار المواد</a></div><div class="cm-item"><a href="../../services/">الخدمات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../services/quantity-surveying/">حصر الكميات وتفصيل الأسعار</a><a href="../../services/shop-drawings/">الرسومات التنفيذية</a><a href="../../services/consultation/">الاستشارة الفنية</a><a href="../../services/structural-design/">التصميم الإنشائي</a></div></div><div class="cm-item"><a href="../../about/">عن المهندس</a></div></nav>
+    <div class="cm-tools">
+      <form class="cm-search" data-index="../../search-index.json" action="../../site-index/" method="get" role="search">
+        <input type="search" name="q" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع">
+        <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 1-5 14.3l-3 3-1.4-1.4 3-3A8 8 0 0 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></button>
+      </form>
+      <button type="button" class="cm-dark" id="cmDark" aria-label="الوضع الليلي" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+      <button type="button" class="cm-burger" id="cmBurger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</div>
+<div class="cm-ticker">
+  <div class="cm-ticker-in">
+    <span class="cm-ticker-lbl">المواضيـع الجـديـدة</span>
+    <a href="../../articles/subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</a>
+    <time>2026-12-11</time>
+  </div>
+</div>
+<div class="cm-layout"><div class="cm-main"><main class="article-wrap">
+<nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../../tools/">الحاسبات والأدوات</a> <span>/</span> <span>تحويل الوحدات</span></nav>
+<header class="art-header">
+  <span class="art-keyword">أدوات</span>
+  <h1>تحويل الوحدات</h1>
+  <p class="art-intro">٢٦ قسم للوحدات في صفحة واحدة: الطول والمساحة والحجم والوزن والقوة والإجهاد والسرعة والطاقة والقدرة والزمن والزاوية والبيانات والكهرباء واللزوجة واستهلاك الوقود والطبخ. اكتب الرقم، أو دوّر على اسم الوحدة في الخانة اللي فوق، وشوف النتيجة في نفس اللحظة — من غير جداول ولا تحميل أي حاجة.</p>
+</header>
+<section class="uc-box" aria-label="محوّل الوحدات">
+  <div class="uc-q">
+    <input id="ucq" type="search" placeholder="دوّر على وحدة أو قسم… مثال: ميجاباسكال، عقدة، جيجابايت" aria-label="ابحث عن وحدة" autocomplete="off">
+    <div class="uc-res" id="uc-res" hidden></div>
+  </div>
+  <div class="uc-cards" role="group" aria-label="أقسام الوحدات"><button type="button" class="uc-card" data-cat="len" aria-pressed="false"><b>الطول</b><small>8 وحدات</small></button><button type="button" class="uc-card" data-cat="area" aria-pressed="false"><b>المساحة</b><small>10 وحدات</small></button><button type="button" class="uc-card" data-cat="vol" aria-pressed="false"><b>الحجم</b><small>8 وحدات</small></button><button type="button" class="uc-card" data-cat="mass" aria-pressed="false"><b>الوزن والكتلة</b><small>6 وحدات</small></button><button type="button" class="uc-card" data-cat="force" aria-pressed="false"><b>القوة</b><small>6 وحدات</small></button><button type="button" class="uc-card" data-cat="stress" aria-pressed="false"><b>الإجهاد والضغط</b><small>11 وحدات</small></button><button type="button" class="uc-card" data-cat="density" aria-pressed="false"><b>الكثافة</b><small>4 وحدات</small></button><button type="button" class="uc-card" data-cat="moment" aria-pressed="false"><b>عزم الانحناء</b><small>5 وحدات</small></button><button type="button" class="uc-card" data-cat="flow" aria-pressed="false"><b>معدل التصرف</b><small>4 وحدات</small></button><button type="button" class="uc-card" data-cat="temp" aria-pressed="false"><b>درجة الحرارة</b><small>3 وحدات</small></button><button type="button" class="uc-card" data-cat="speed" aria-pressed="false"><b>السرعة</b><small>5 وحدات</small></button><button type="button" class="uc-card" data-cat="energy" aria-pressed="false"><b>الطاقة</b><small>9 وحدات</small></button><button type="button" class="uc-card" data-cat="power" aria-pressed="false"><b>القدرة</b><small>6 وحدات</small></button><button type="button" class="uc-card" data-cat="time" aria-pressed="false"><b>الزمن</b><small>7 وحدات</small></button><button type="button" class="uc-card" data-cat="angle" aria-pressed="false"><b>الزاوية</b><small>5 وحدات</small></button><button type="button" class="uc-card" data-cat="data" aria-pressed="false"><b>البيانات</b><small>8 وحدات</small></button><button type="button" class="uc-card" data-cat="freq" aria-pressed="false"><b>التردد</b><small>4 وحدات</small></button><button type="button" class="uc-card" data-cat="current" aria-pressed="false"><b>التيار الكهربي</b><small>2 وحدات</small></button><button type="button" class="uc-card" data-cat="voltage" aria-pressed="false"><b>الجهد الكهربي</b><small>3 وحدات</small></button><button type="button" class="uc-card" data-cat="resistance" aria-pressed="false"><b>المقاومة الكهربية</b><small>3 وحدات</small></button><button type="button" class="uc-card" data-cat="charge" aria-pressed="false"><b>الشحنة الكهربية</b><small>2 وحدات</small></button><button type="button" class="uc-card" data-cat="lux" aria-pressed="false"><b>الإضاءة</b><small>3 وحدات</small></button><button type="button" class="uc-card" data-cat="viscd" aria-pressed="false"><b>اللزوجة الديناميكية</b><small>3 وحدات</small></button><button type="button" class="uc-card" data-cat="visck" aria-pressed="false"><b>اللزوجة الحركية</b><small>2 وحدات</small></button><button type="button" class="uc-card" data-cat="fuel" aria-pressed="false"><b>استهلاك الوقود</b><small>4 وحدات</small></button><button type="button" class="uc-card" data-cat="cook" aria-pressed="false"><b>مقاييس الطبخ</b><small>8 وحدات</small></button></div>
+  <div class="uc-head"><h2 id="uc-title">اختار قسم من فوق</h2>
+    <button type="button" class="uc-back">كل الأقسام</button></div>
+  <div class="uc-panel" id="uc-len" role="tabpanel" aria-labelledby="ucc-len" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-len-a">من وحدة</label>
+      <select id="uc-len-a" data-cat="len"><option value="mm">مليمتر — mm</option><option value="cm">سنتيمتر — cm</option><option value="m" selected>متر — m</option><option value="km">كيلومتر — km</option><option value="in">بوصة — in</option><option value="ft">قدم — ft</option><option value="yd">ياردة — yd</option><option value="mi">ميل — mi</option></select></div>
+    <button type="button" class="uc-swap" data-cat="len" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-len-b">إلى وحدة</label>
+      <select id="uc-len-b" data-cat="len"><option value="mm">مليمتر — mm</option><option value="cm">سنتيمتر — cm</option><option value="m">متر — m</option><option value="km">كيلومتر — km</option><option value="in">بوصة — in</option><option value="ft" selected>قدم — ft</option><option value="yd">ياردة — yd</option><option value="mi">ميل — mi</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-len-v">القيمة</label>
+    <input id="uc-len-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="len"></div>
+  <div class="uc-out" id="uc-len-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="len">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-len-eq"></p>
+  
+</div><div class="uc-panel" id="uc-area" role="tabpanel" aria-labelledby="ucc-area" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-area-a">من وحدة</label>
+      <select id="uc-area-a" data-cat="area"><option value="mm2">مليمتر مربع — mm²</option><option value="cm2">سنتيمتر مربع — cm²</option><option value="m2" selected>متر مربع — m²</option><option value="km2">كيلومتر مربع — km²</option><option value="in2">بوصة مربعة — in²</option><option value="ft2">قدم مربعة — ft²</option><option value="yd2">ياردة مربعة — yd²</option><option value="ha">هكتار — ha</option><option value="fed">فدان (مصري) — feddan</option><option value="qir">قيراط أرض — qirat</option></select></div>
+    <button type="button" class="uc-swap" data-cat="area" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-area-b">إلى وحدة</label>
+      <select id="uc-area-b" data-cat="area"><option value="mm2">مليمتر مربع — mm²</option><option value="cm2">سنتيمتر مربع — cm²</option><option value="m2">متر مربع — m²</option><option value="km2">كيلومتر مربع — km²</option><option value="in2">بوصة مربعة — in²</option><option value="ft2" selected>قدم مربعة — ft²</option><option value="yd2">ياردة مربعة — yd²</option><option value="ha">هكتار — ha</option><option value="fed">فدان (مصري) — feddan</option><option value="qir">قيراط أرض — qirat</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-area-v">القيمة</label>
+    <input id="uc-area-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="area"></div>
+  <div class="uc-out" id="uc-area-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="area">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-area-eq"></p>
+  
+</div><div class="uc-panel" id="uc-vol" role="tabpanel" aria-labelledby="ucc-vol" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-vol-a">من وحدة</label>
+      <select id="uc-vol-a" data-cat="vol"><option value="mm3">مليمتر مكعب — mm³</option><option value="cm3">سنتيمتر مكعب (مل) — cm³</option><option value="l">لتر — L</option><option value="m3" selected>متر مكعب — m³</option><option value="in3">بوصة مكعبة — in³</option><option value="ft3">قدم مكعبة — ft³</option><option value="yd3">ياردة مكعبة — yd³</option><option value="gal">جالون أمريكي — gal</option></select></div>
+    <button type="button" class="uc-swap" data-cat="vol" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-vol-b">إلى وحدة</label>
+      <select id="uc-vol-b" data-cat="vol"><option value="mm3">مليمتر مكعب — mm³</option><option value="cm3">سنتيمتر مكعب (مل) — cm³</option><option value="l">لتر — L</option><option value="m3">متر مكعب — m³</option><option value="in3">بوصة مكعبة — in³</option><option value="ft3" selected>قدم مكعبة — ft³</option><option value="yd3">ياردة مكعبة — yd³</option><option value="gal">جالون أمريكي — gal</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-vol-v">القيمة</label>
+    <input id="uc-vol-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="vol"></div>
+  <div class="uc-out" id="uc-vol-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="vol">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-vol-eq"></p>
+  
+</div><div class="uc-panel" id="uc-mass" role="tabpanel" aria-labelledby="ucc-mass" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-mass-a">من وحدة</label>
+      <select id="uc-mass-a" data-cat="mass"><option value="g">جرام — g</option><option value="kg" selected>كيلوجرام — kg</option><option value="t">طن متري — t</option><option value="lb">رطل — lb</option><option value="oz">أونصة — oz</option><option value="ukton">طن إنجليزي — long ton</option></select></div>
+    <button type="button" class="uc-swap" data-cat="mass" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-mass-b">إلى وحدة</label>
+      <select id="uc-mass-b" data-cat="mass"><option value="g">جرام — g</option><option value="kg">كيلوجرام — kg</option><option value="t">طن متري — t</option><option value="lb" selected>رطل — lb</option><option value="oz">أونصة — oz</option><option value="ukton">طن إنجليزي — long ton</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-mass-v">القيمة</label>
+    <input id="uc-mass-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="mass"></div>
+  <div class="uc-out" id="uc-mass-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="mass">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-mass-eq"></p>
+  
+</div><div class="uc-panel" id="uc-force" role="tabpanel" aria-labelledby="ucc-force" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-force-a">من وحدة</label>
+      <select id="uc-force-a" data-cat="force"><option value="n">نيوتن — N</option><option value="kn" selected>كيلونيوتن — kN</option><option value="kgf">كيلوجرام-قوة — kgf</option><option value="tf">طن-قوة — tf</option><option value="lbf">رطل-قوة — lbf</option><option value="kip">كيب — kip</option></select></div>
+    <button type="button" class="uc-swap" data-cat="force" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-force-b">إلى وحدة</label>
+      <select id="uc-force-b" data-cat="force"><option value="n">نيوتن — N</option><option value="kn">كيلونيوتن — kN</option><option value="kgf">كيلوجرام-قوة — kgf</option><option value="tf" selected>طن-قوة — tf</option><option value="lbf">رطل-قوة — lbf</option><option value="kip">كيب — kip</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-force-v">القيمة</label>
+    <input id="uc-force-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="force"></div>
+  <div class="uc-out" id="uc-force-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="force">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-force-eq"></p>
+  
+</div><div class="uc-panel" id="uc-stress" role="tabpanel" aria-labelledby="ucc-stress" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-stress-a">من وحدة</label>
+      <select id="uc-stress-a" data-cat="stress"><option value="pa">باسكال — Pa</option><option value="kpa">كيلوباسكال — kPa</option><option value="mpa" selected>ميجاباسكال — MPa</option><option value="nmm2">نيوتن/مم² — N/mm²</option><option value="kgcm2">كيلوجرام/سم² — kg/cm²</option><option value="bar">بار — bar</option><option value="psi">رطل/بوصة مربعة — psi</option><option value="tm2">طن/م² — t/m²</option><option value="atm">ضغط جوي — atm</option><option value="mmhg">ملليمتر زئبق — mmHg</option><option value="torr">تور — Torr</option></select></div>
+    <button type="button" class="uc-swap" data-cat="stress" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-stress-b">إلى وحدة</label>
+      <select id="uc-stress-b" data-cat="stress"><option value="pa">باسكال — Pa</option><option value="kpa">كيلوباسكال — kPa</option><option value="mpa">ميجاباسكال — MPa</option><option value="nmm2">نيوتن/مم² — N/mm²</option><option value="kgcm2" selected>كيلوجرام/سم² — kg/cm²</option><option value="bar">بار — bar</option><option value="psi">رطل/بوصة مربعة — psi</option><option value="tm2">طن/م² — t/m²</option><option value="atm">ضغط جوي — atm</option><option value="mmhg">ملليمتر زئبق — mmHg</option><option value="torr">تور — Torr</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-stress-v">القيمة</label>
+    <input id="uc-stress-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="stress"></div>
+  <div class="uc-out" id="uc-stress-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="stress">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-stress-eq"></p>
+  
+</div><div class="uc-panel" id="uc-density" role="tabpanel" aria-labelledby="ucc-density" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-density-a">من وحدة</label>
+      <select id="uc-density-a" data-cat="density"><option value="kgm3" selected>كيلوجرام/م³ — kg/m³</option><option value="tm3">طن/م³ — t/m³</option><option value="gcm3">جرام/سم³ — g/cm³</option><option value="lbft3">رطل/قدم³ — lb/ft³</option></select></div>
+    <button type="button" class="uc-swap" data-cat="density" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-density-b">إلى وحدة</label>
+      <select id="uc-density-b" data-cat="density"><option value="kgm3">كيلوجرام/م³ — kg/m³</option><option value="tm3">طن/م³ — t/m³</option><option value="gcm3">جرام/سم³ — g/cm³</option><option value="lbft3" selected>رطل/قدم³ — lb/ft³</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-density-v">القيمة</label>
+    <input id="uc-density-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="density"></div>
+  <div class="uc-out" id="uc-density-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="density">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-density-eq"></p>
+  
+</div><div class="uc-panel" id="uc-moment" role="tabpanel" aria-labelledby="ucc-moment" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-moment-a">من وحدة</label>
+      <select id="uc-moment-a" data-cat="moment"><option value="nm">نيوتن.متر — N·m</option><option value="knm" selected>كيلونيوتن.متر — kN·m</option><option value="kgm">كيلوجرام.متر — kgf·m</option><option value="kipft">كيب.قدم — kip·ft</option><option value="lbft">رطل.قدم — lbf·ft</option></select></div>
+    <button type="button" class="uc-swap" data-cat="moment" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-moment-b">إلى وحدة</label>
+      <select id="uc-moment-b" data-cat="moment"><option value="nm">نيوتن.متر — N·m</option><option value="knm">كيلونيوتن.متر — kN·m</option><option value="kgm" selected>كيلوجرام.متر — kgf·m</option><option value="kipft">كيب.قدم — kip·ft</option><option value="lbft">رطل.قدم — lbf·ft</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-moment-v">القيمة</label>
+    <input id="uc-moment-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="moment"></div>
+  <div class="uc-out" id="uc-moment-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="moment">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-moment-eq"></p>
+  
+</div><div class="uc-panel" id="uc-flow" role="tabpanel" aria-labelledby="ucc-flow" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-flow-a">من وحدة</label>
+      <select id="uc-flow-a" data-cat="flow"><option value="ls">لتر/ثانية — L/s</option><option value="m3s">متر مكعب/ثانية — m³/s</option><option value="m3h" selected>متر مكعب/ساعة — m³/h</option><option value="gpm">جالون/دقيقة — gpm</option></select></div>
+    <button type="button" class="uc-swap" data-cat="flow" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-flow-b">إلى وحدة</label>
+      <select id="uc-flow-b" data-cat="flow"><option value="ls" selected>لتر/ثانية — L/s</option><option value="m3s">متر مكعب/ثانية — m³/s</option><option value="m3h">متر مكعب/ساعة — m³/h</option><option value="gpm">جالون/دقيقة — gpm</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-flow-v">القيمة</label>
+    <input id="uc-flow-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="flow"></div>
+  <div class="uc-out" id="uc-flow-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="flow">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-flow-eq"></p>
+  
+</div><div class="uc-panel" id="uc-temp" role="tabpanel" aria-labelledby="ucc-temp" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-temp-a">من وحدة</label>
+      <select id="uc-temp-a" data-cat="temp"><option value="c" selected>مئوية — °C</option><option value="f">فهرنهايت — °F</option><option value="k">كلفن — K</option></select></div>
+    <button type="button" class="uc-swap" data-cat="temp" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-temp-b">إلى وحدة</label>
+      <select id="uc-temp-b" data-cat="temp"><option value="c">مئوية — °C</option><option value="f" selected>فهرنهايت — °F</option><option value="k">كلفن — K</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-temp-v">القيمة</label>
+    <input id="uc-temp-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="temp"></div>
+  <div class="uc-out" id="uc-temp-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="temp">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-temp-eq"></p>
+  
+</div><div class="uc-panel" id="uc-speed" role="tabpanel" aria-labelledby="ucc-speed" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-speed-a">من وحدة</label>
+      <select id="uc-speed-a" data-cat="speed"><option value="ms">متر/ثانية — m/s</option><option value="kmh" selected>كيلومتر/ساعة — km/h</option><option value="mph">ميل/ساعة — mph</option><option value="knot">عقدة — kn</option><option value="fts">قدم/ثانية — ft/s</option></select></div>
+    <button type="button" class="uc-swap" data-cat="speed" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-speed-b">إلى وحدة</label>
+      <select id="uc-speed-b" data-cat="speed"><option value="ms" selected>متر/ثانية — m/s</option><option value="kmh">كيلومتر/ساعة — km/h</option><option value="mph">ميل/ساعة — mph</option><option value="knot">عقدة — kn</option><option value="fts">قدم/ثانية — ft/s</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-speed-v">القيمة</label>
+    <input id="uc-speed-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="speed"></div>
+  <div class="uc-out" id="uc-speed-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="speed">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-speed-eq"></p>
+  
+</div><div class="uc-panel" id="uc-energy" role="tabpanel" aria-labelledby="ucc-energy" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-energy-a">من وحدة</label>
+      <select id="uc-energy-a" data-cat="energy"><option value="j">جول — J</option><option value="kj">كيلوجول — kJ</option><option value="mj">ميجاجول — MJ</option><option value="cal">كالوري — cal</option><option value="kcal">كيلوكالوري — kcal</option><option value="wh">واط.ساعة — Wh</option><option value="kwh" selected>كيلوواط.ساعة — kWh</option><option value="btu">وحدة حرارية بريطانية — BTU</option><option value="ev">إلكترون فولت — eV</option></select></div>
+    <button type="button" class="uc-swap" data-cat="energy" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-energy-b">إلى وحدة</label>
+      <select id="uc-energy-b" data-cat="energy"><option value="j">جول — J</option><option value="kj">كيلوجول — kJ</option><option value="mj" selected>ميجاجول — MJ</option><option value="cal">كالوري — cal</option><option value="kcal">كيلوكالوري — kcal</option><option value="wh">واط.ساعة — Wh</option><option value="kwh">كيلوواط.ساعة — kWh</option><option value="btu">وحدة حرارية بريطانية — BTU</option><option value="ev">إلكترون فولت — eV</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-energy-v">القيمة</label>
+    <input id="uc-energy-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="energy"></div>
+  <div class="uc-out" id="uc-energy-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="energy">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-energy-eq"></p>
+  
+</div><div class="uc-panel" id="uc-power" role="tabpanel" aria-labelledby="ucc-power" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-power-a">من وحدة</label>
+      <select id="uc-power-a" data-cat="power"><option value="w">واط — W</option><option value="kw" selected>كيلوواط — kW</option><option value="mw">ميجاواط — MW</option><option value="hp">حصان متري — PS</option><option value="hpm">حصان ميكانيكي — hp</option><option value="btuh">وحدة حرارية/ساعة — BTU/h</option></select></div>
+    <button type="button" class="uc-swap" data-cat="power" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-power-b">إلى وحدة</label>
+      <select id="uc-power-b" data-cat="power"><option value="w">واط — W</option><option value="kw">كيلوواط — kW</option><option value="mw">ميجاواط — MW</option><option value="hp" selected>حصان متري — PS</option><option value="hpm">حصان ميكانيكي — hp</option><option value="btuh">وحدة حرارية/ساعة — BTU/h</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-power-v">القيمة</label>
+    <input id="uc-power-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="power"></div>
+  <div class="uc-out" id="uc-power-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="power">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-power-eq"></p>
+  
+</div><div class="uc-panel" id="uc-time" role="tabpanel" aria-labelledby="ucc-time" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-time-a">من وحدة</label>
+      <select id="uc-time-a" data-cat="time"><option value="s">ثانية — s</option><option value="min">دقيقة — min</option><option value="h" selected>ساعة — h</option><option value="d">يوم — d</option><option value="wk">أسبوع — wk</option><option value="mo">شهر (٣٠٫٤٤ يوم) — mo</option><option value="yr">سنة (٣٦٥٫٢٥ يوم) — yr</option></select></div>
+    <button type="button" class="uc-swap" data-cat="time" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-time-b">إلى وحدة</label>
+      <select id="uc-time-b" data-cat="time"><option value="s">ثانية — s</option><option value="min" selected>دقيقة — min</option><option value="h">ساعة — h</option><option value="d">يوم — d</option><option value="wk">أسبوع — wk</option><option value="mo">شهر (٣٠٫٤٤ يوم) — mo</option><option value="yr">سنة (٣٦٥٫٢٥ يوم) — yr</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-time-v">القيمة</label>
+    <input id="uc-time-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="time"></div>
+  <div class="uc-out" id="uc-time-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="time">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-time-eq"></p>
+  
+</div><div class="uc-panel" id="uc-angle" role="tabpanel" aria-labelledby="ucc-angle" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-angle-a">من وحدة</label>
+      <select id="uc-angle-a" data-cat="angle"><option value="deg" selected>درجة — °</option><option value="rad">راديان — rad</option><option value="grad">جراد — gon</option><option value="arcmin">دقيقة قوسية — &#x27;</option><option value="arcsec">ثانية قوسية — &quot;</option></select></div>
+    <button type="button" class="uc-swap" data-cat="angle" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-angle-b">إلى وحدة</label>
+      <select id="uc-angle-b" data-cat="angle"><option value="deg">درجة — °</option><option value="rad" selected>راديان — rad</option><option value="grad">جراد — gon</option><option value="arcmin">دقيقة قوسية — &#x27;</option><option value="arcsec">ثانية قوسية — &quot;</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-angle-v">القيمة</label>
+    <input id="uc-angle-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="angle"></div>
+  <div class="uc-out" id="uc-angle-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="angle">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-angle-eq"></p>
+  
+</div><div class="uc-panel" id="uc-data" role="tabpanel" aria-labelledby="ucc-data" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-data-a">من وحدة</label>
+      <select id="uc-data-a" data-cat="data"><option value="bit">بت — bit</option><option value="byte">بايت — B</option><option value="kb">كيلوبايت (1000 بايت) — kB</option><option value="mb">ميجابايت — MB</option><option value="gb" selected>جيجابايت — GB</option><option value="tb">تيرابايت — TB</option><option value="kib">كيب بايت (1024 بايت) — KiB</option><option value="mib">ميب بايت — MiB</option></select></div>
+    <button type="button" class="uc-swap" data-cat="data" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-data-b">إلى وحدة</label>
+      <select id="uc-data-b" data-cat="data"><option value="bit">بت — bit</option><option value="byte">بايت — B</option><option value="kb">كيلوبايت (1000 بايت) — kB</option><option value="mb" selected>ميجابايت — MB</option><option value="gb">جيجابايت — GB</option><option value="tb">تيرابايت — TB</option><option value="kib">كيب بايت (1024 بايت) — KiB</option><option value="mib">ميب بايت — MiB</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-data-v">القيمة</label>
+    <input id="uc-data-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="data"></div>
+  <div class="uc-out" id="uc-data-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="data">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-data-eq"></p>
+  <p class="uc-note">الكيلوبايت هنا = ١٠٠٠ بايت (النظام العشري اللي بتقيس بيه الشركات وأجهزة التخزين). الكيب بايت KiB = ١٠٢٤ بايت، وهو اللي ويندوز بيعرضه أحيانًا باسم KB.</p>
+</div><div class="uc-panel" id="uc-freq" role="tabpanel" aria-labelledby="ucc-freq" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-freq-a">من وحدة</label>
+      <select id="uc-freq-a" data-cat="freq"><option value="hz">هرتز — Hz</option><option value="khz">كيلوهرتز — kHz</option><option value="mhz" selected>ميجاهرتز — MHz</option><option value="ghz">جيجاهرتز — GHz</option></select></div>
+    <button type="button" class="uc-swap" data-cat="freq" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-freq-b">إلى وحدة</label>
+      <select id="uc-freq-b" data-cat="freq"><option value="hz" selected>هرتز — Hz</option><option value="khz">كيلوهرتز — kHz</option><option value="mhz">ميجاهرتز — MHz</option><option value="ghz">جيجاهرتز — GHz</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-freq-v">القيمة</label>
+    <input id="uc-freq-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="freq"></div>
+  <div class="uc-out" id="uc-freq-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="freq">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-freq-eq"></p>
+  
+</div><div class="uc-panel" id="uc-current" role="tabpanel" aria-labelledby="ucc-current" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-current-a">من وحدة</label>
+      <select id="uc-current-a" data-cat="current"><option value="a" selected>أمبير — A</option><option value="ma">مللي أمبير — mA</option></select></div>
+    <button type="button" class="uc-swap" data-cat="current" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-current-b">إلى وحدة</label>
+      <select id="uc-current-b" data-cat="current"><option value="a">أمبير — A</option><option value="ma" selected>مللي أمبير — mA</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-current-v">القيمة</label>
+    <input id="uc-current-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="current"></div>
+  <div class="uc-out" id="uc-current-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="current">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-current-eq"></p>
+  
+</div><div class="uc-panel" id="uc-voltage" role="tabpanel" aria-labelledby="ucc-voltage" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-voltage-a">من وحدة</label>
+      <select id="uc-voltage-a" data-cat="voltage"><option value="v" selected>فولت — V</option><option value="mv">مللي فولت — mV</option><option value="kv">كيلوفولت — kV</option></select></div>
+    <button type="button" class="uc-swap" data-cat="voltage" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-voltage-b">إلى وحدة</label>
+      <select id="uc-voltage-b" data-cat="voltage"><option value="v">فولت — V</option><option value="mv" selected>مللي فولت — mV</option><option value="kv">كيلوفولت — kV</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-voltage-v">القيمة</label>
+    <input id="uc-voltage-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="voltage"></div>
+  <div class="uc-out" id="uc-voltage-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="voltage">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-voltage-eq"></p>
+  
+</div><div class="uc-panel" id="uc-resistance" role="tabpanel" aria-labelledby="ucc-resistance" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-resistance-a">من وحدة</label>
+      <select id="uc-resistance-a" data-cat="resistance"><option value="ohm" selected>أوم — Ω</option><option value="kohm">كيلو أوم — kΩ</option><option value="mohm">ميجا أوم — MΩ</option></select></div>
+    <button type="button" class="uc-swap" data-cat="resistance" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-resistance-b">إلى وحدة</label>
+      <select id="uc-resistance-b" data-cat="resistance"><option value="ohm">أوم — Ω</option><option value="kohm" selected>كيلو أوم — kΩ</option><option value="mohm">ميجا أوم — MΩ</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-resistance-v">القيمة</label>
+    <input id="uc-resistance-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="resistance"></div>
+  <div class="uc-out" id="uc-resistance-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="resistance">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-resistance-eq"></p>
+  
+</div><div class="uc-panel" id="uc-charge" role="tabpanel" aria-labelledby="ucc-charge" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-charge-a">من وحدة</label>
+      <select id="uc-charge-a" data-cat="charge"><option value="c">كولوم — C</option><option value="ah" selected>أمبير.ساعة — Ah</option></select></div>
+    <button type="button" class="uc-swap" data-cat="charge" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-charge-b">إلى وحدة</label>
+      <select id="uc-charge-b" data-cat="charge"><option value="c" selected>كولوم — C</option><option value="ah">أمبير.ساعة — Ah</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-charge-v">القيمة</label>
+    <input id="uc-charge-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="charge"></div>
+  <div class="uc-out" id="uc-charge-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="charge">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-charge-eq"></p>
+  
+</div><div class="uc-panel" id="uc-lux" role="tabpanel" aria-labelledby="ucc-lux" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-lux-a">من وحدة</label>
+      <select id="uc-lux-a" data-cat="lux"><option value="lux" selected>لوكس — lx</option><option value="fc">فوت-كاندل — fc</option><option value="lm2">لومن/م² — lm/m²</option></select></div>
+    <button type="button" class="uc-swap" data-cat="lux" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-lux-b">إلى وحدة</label>
+      <select id="uc-lux-b" data-cat="lux"><option value="lux">لوكس — lx</option><option value="fc" selected>فوت-كاندل — fc</option><option value="lm2">لومن/م² — lm/m²</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-lux-v">القيمة</label>
+    <input id="uc-lux-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="lux"></div>
+  <div class="uc-out" id="uc-lux-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="lux">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-lux-eq"></p>
+  
+</div><div class="uc-panel" id="uc-viscd" role="tabpanel" aria-labelledby="ucc-viscd" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-viscd-a">من وحدة</label>
+      <select id="uc-viscd-a" data-cat="viscd"><option value="pas" selected>باسكال.ثانية — Pa·s</option><option value="poise">بواز — P</option><option value="cp">سنتيبواز — cP</option></select></div>
+    <button type="button" class="uc-swap" data-cat="viscd" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-viscd-b">إلى وحدة</label>
+      <select id="uc-viscd-b" data-cat="viscd"><option value="pas">باسكال.ثانية — Pa·s</option><option value="poise">بواز — P</option><option value="cp" selected>سنتيبواز — cP</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-viscd-v">القيمة</label>
+    <input id="uc-viscd-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="viscd"></div>
+  <div class="uc-out" id="uc-viscd-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="viscd">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-viscd-eq"></p>
+  
+</div><div class="uc-panel" id="uc-visck" role="tabpanel" aria-labelledby="ucc-visck" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-visck-a">من وحدة</label>
+      <select id="uc-visck-a" data-cat="visck"><option value="st">ستوكس — St</option><option value="cst" selected>سنتيستوكس — cSt</option></select></div>
+    <button type="button" class="uc-swap" data-cat="visck" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-visck-b">إلى وحدة</label>
+      <select id="uc-visck-b" data-cat="visck"><option value="st" selected>ستوكس — St</option><option value="cst">سنتيستوكس — cSt</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-visck-v">القيمة</label>
+    <input id="uc-visck-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="visck"></div>
+  <div class="uc-out" id="uc-visck-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="visck">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-visck-eq"></p>
+  
+</div><div class="uc-panel" id="uc-fuel" role="tabpanel" aria-labelledby="ucc-fuel" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-fuel-a">من وحدة</label>
+      <select id="uc-fuel-a" data-cat="fuel"><option value="l100" selected>لتر/١٠٠ كم — L/100km</option><option value="kml">كم/لتر — km/L</option><option value="mpgus">ميل/جالون أمريكي — mpg (US)</option><option value="mpguk">ميل/جالون إنجليزي — mpg (UK)</option></select></div>
+    <button type="button" class="uc-swap" data-cat="fuel" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-fuel-b">إلى وحدة</label>
+      <select id="uc-fuel-b" data-cat="fuel"><option value="l100">لتر/١٠٠ كم — L/100km</option><option value="kml">كم/لتر — km/L</option><option value="mpgus" selected>ميل/جالون أمريكي — mpg (US)</option><option value="mpguk">ميل/جالون إنجليزي — mpg (UK)</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-fuel-v">القيمة</label>
+    <input id="uc-fuel-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="fuel"></div>
+  <div class="uc-out" id="uc-fuel-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="fuel">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-fuel-eq"></p>
+  <p class="uc-note">استهلاك الوقود بالعلاقة العكسية: كل ما الرقم في لتر/١٠٠ كم يقل، العربية بتوفر أكتر.</p>
+</div><div class="uc-panel" id="uc-cook" role="tabpanel" aria-labelledby="ucc-cook" hidden>
+  <div class="uc-row">
+    <div class="uc-field"><label for="uc-cook-a">من وحدة</label>
+      <select id="uc-cook-a" data-cat="cook"><option value="cup" selected>كوب — cup</option><option value="tbsp">ملعقة كبيرة — tbsp</option><option value="tsp">ملعقة صغيرة — tsp</option><option value="ml">ملليلتر — mL</option><option value="l">لتر — L</option><option value="g">جرام (ماء) — g</option><option value="oz">أونصة (ماء) — oz</option><option value="lb">رطل (ماء) — lb</option></select></div>
+    <button type="button" class="uc-swap" data-cat="cook" title="عكس الوحدتين" aria-label="عكس الوحدتين">⇄</button>
+    <div class="uc-field"><label for="uc-cook-b">إلى وحدة</label>
+      <select id="uc-cook-b" data-cat="cook"><option value="cup">كوب — cup</option><option value="tbsp">ملعقة كبيرة — tbsp</option><option value="tsp">ملعقة صغيرة — tsp</option><option value="ml" selected>ملليلتر — mL</option><option value="l">لتر — L</option><option value="g">جرام (ماء) — g</option><option value="oz">أونصة (ماء) — oz</option><option value="lb">رطل (ماء) — lb</option></select></div>
+  </div>
+  <div class="uc-field uc-in"><label for="uc-cook-v">القيمة</label>
+    <input id="uc-cook-v" type="text" inputmode="decimal" autocomplete="off" value="1" data-cat="cook"></div>
+  <div class="uc-out" id="uc-cook-out" aria-live="polite">
+    <b class="uc-val">—</b><small class="uc-unit"></small>
+    <button type="button" class="uc-copy" data-cat="cook">نسخ النتيجة</button>
+  </div>
+  <p class="uc-eq" id="uc-cook-eq"></p>
+  <p class="uc-note">الجرام والرطل هنا للوزن، والكوب والملعقة للحجم — التحويل بينهم تقريبي على أساس كثافة الماء (١ جم = ١ مل). للدقيق والسكر والزيت الوزن بيختلف حسب المادة.</p>
+</div>
+</section>
+<section class="art-section">
+  <h2>إمتى تحتاج التحويل فعلًا؟</h2>
+  <p>اللوحات والمواصفات المصرية بتكتب الأبعاد بالسنتيمتر والمتر، والإجهاد بالميجاباسكال أو الكيلوجرام على السنتيمتر المربع، لكن كتالوجات المعدات والتقارير الأجنبية بتيجي بالبوصة والقدم والpsi والكيب. أغلب الغلط مش في الحساب، الغلط في الوحدة: رقم صح في وحدة غلط بيطلع بند غلط في المقايسة.</p>
+  <ul>
+    <li><b>الإجهاد:</b> 1 كجم/سم² = 0.0981 ميجاباسكال، و1 ميجاباسكال = 10.197 كجم/سم² = 145.038 psi. أول تحويل تعمله لو المواصفة أمريكية والتنفيذ مصري.</li>
+    <li><b>القوة:</b> الكيب = 1000 رطل-قوة = 4.448 كيلونيوتن = 0.4536 طن-قوة.</li>
+    <li><b>الطول والمساحة:</b> القدم المربع = 0.0929 م² مش 0.3048، وده أكتر غلط متكرر في المقايسات.</li>
+    <li><b>الحجم والتصرف:</b> مضخات الخرسانة والمواسير باللتر/ث أو المتر المكعب/ساعة، وكتالوجات المضخات بالجالون/دقيقة.</li>
+    <li><b>الطاقة والقدرة:</b> فواتير الكهرباء والمولدات بالكيلوواط.ساعة، وكتالوجات المعدات بالحصان — الحصان المتري 735.5 واط والميكانيكي 745.7 واط، والفرق مش صغير على محرك كبير.</li>
+    <li><b>الحرارة:</b> المعالجة والاختبارات في المواصفات الأمريكية بالفهرنهايت، وعندنا بالمئوية.</li>
+  </ul>
+</section>
+<section class="art-section">
+  <h2>أكثر التحويلات استخدامًا</h2>
+  <div class="cm-tablewrap"><table class="uc-ref"><thead><tr><th>التحويل</th><th></th><th>النتيجة</th></tr></thead><tbody><tr><td>1 بوصة — in</td><td>=</td><td><b>25.4</b> مليمتر — mm</td></tr><tr><td>1 قدم — ft</td><td>=</td><td><b>0.3048</b> متر — m</td></tr><tr><td>1 متر مكعب — m³</td><td>=</td><td><b>35.3147</b> قدم مكعبة — ft³</td></tr><tr><td>1 فدان (مصري) — feddan</td><td>=</td><td><b>4200.83</b> متر مربع — m²</td></tr><tr><td>1 طن متري — t</td><td>=</td><td><b>1000</b> كيلوجرام — kg</td></tr><tr><td>1 كيب — kip</td><td>=</td><td><b>0.453592</b> طن-قوة — tf</td></tr><tr><td>1 كيلوجرام/سم² — kg/cm²</td><td>=</td><td><b>98.0665</b> كيلوباسكال — kPa</td></tr><tr><td>1 كيلوجرام/سم² — kg/cm²</td><td>=</td><td><b>0.0980665</b> ميجاباسكال — MPa</td></tr><tr><td>1 ميجاباسكال — MPa</td><td>=</td><td><b>10.1972</b> كيلوجرام/سم² — kg/cm²</td></tr><tr><td>1 ميجاباسكال — MPa</td><td>=</td><td><b>145.038</b> رطل/بوصة مربعة — psi</td></tr><tr><td>1 رطل/بوصة مربعة — psi</td><td>=</td><td><b>0.070307</b> كيلوجرام/سم² — kg/cm²</td></tr><tr><td>1 ضغط جوي — atm</td><td>=</td><td><b>101.325</b> كيلوباسكال — kPa</td></tr><tr><td>1 ميل/ساعة — mph</td><td>=</td><td><b>1.60934</b> كيلومتر/ساعة — km/h</td></tr><tr><td>1 حصان متري — PS</td><td>=</td><td><b>735.499</b> واط — W</td></tr><tr><td>1 كيلوواط.ساعة — kWh</td><td>=</td><td><b>3.6</b> ميجاجول — MJ</td></tr><tr><td>1 لتر/١٠٠ كم — L/100km</td><td>=</td><td><b>235.215</b> ميل/جالون أمريكي — mpg (US)</td></tr></tbody></table></div>
+</section>
+<section class="art-section">
+  <h2>أسئلة سريعة</h2>
+  <details class="uc-faq"><summary>التحويلات دي مضبوطة؟</summary><p>المعاملات مبنية على التعريفات الدولية: البوصة 25.4 مم بالظبط، القدم 0.3048 م، الرطل 0.45359237 كجم، الكيلوجرام-قوة 9.80665 نيوتن، الpsi 6894.757 باسكال، الضغط الجوي 101325 باسكال، والفدان المصري 4200.833 م².</p></details><details class="uc-faq"><summary>إيه الفرق بين الكيلوبايت والميبا بايت؟</summary><p>الكيلوبايت kB = 1000 بايت (النظام العشري اللي بتقيس بيه الشركات)، والكيب بايت KiB = 1024 بايت. ونفس الفرق بين MB وMiB.</p></details><details class="uc-faq"><summary>ليه نتيجة الأرقام الصغيرة بتطلع بصيغة أسية؟</summary><p>عشان الرقم يفضل ظاهر بدل ما يتقرب لصفر: 1.000000e-7 يعني 0.0000001.</p></details><details class="uc-faq"><summary>التحويل بين الجرام والكوب دقيق؟</summary><p>لأ، ده تقريبي على أساس كثافة الماء. الدقيق والسكر والزيت لكل واحد وزن مختلف لنفس الحجم.</p></details>
+</section>
+<aside class="related"><h2>كمّل من هنا</h2><ul>
+  <li>كل الأدوات: <a href="../../tools/">الحاسبات والأدوات</a></li>
+  <li>أداة مرتبطة: <a href="../../tools/concrete-price-calculator/">حاسبة سعر متر الخرسانة</a></li>
+  <li>مقال: <a href="../../articles/concrete-steel-quantities/">حساب كميات الخرسانة والحديد</a></li>
+  <li>مقال: <a href="../../articles/concrete-price-analysis/">تحليل سعر الخرسانة</a></li>
+</ul></aside>
+</main></div><aside class="cm-sidebar">
+  <div class="cm-widget cm-follow">
+    <a class="cm-follow-btn wa" href="https://wa.me/201069609878" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg> واتساب</a>
+    <a class="cm-follow-btn tg" href="https://t.me/technical_office_ar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg> تيليجرام</a>
+  </div>
+  <a class="cm-widget cm-feat" href="../../articles/subcontractor-statement-excel/">
+    <img src="../../assets/cover/site.webp" alt="نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات" width="720" height="405" loading="lazy">
+    <div class="cm-feat-b"><span>أدوات</span><h3>نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</h3></div>
+  </a>
+  <div class="cm-widget"><h3 class="cm-w-title">الأكثر زيارة</h3><ol class="cm-pop cm-pop-views"><li><a href="../../prices/">أسعار الحديد والأسمنت النهاردة في مصر</a><b>84</b></li><li><a href="../../tools/slab-chair-height-calculator/">حاسبة ارتفاع كرسي الفلات سلاب واللبشة</a><b>81</b></li><li><a href="../../tools/">الحاسبات الهندسية</a><b>79</b></li><li><a href="../../tools/plan-to-3d/">من صورة البلان لمجسّم ثلاثي الأبعاد</a><b>40</b></li><li><a href="../../articles/slab-rebar-rates/">حساب كمية الحديد في السقف: العادي والهوردي والفلات بمعدلات ومثال محلول</a><b>37</b></li></ol><p class="cm-note">زيارات آخر ٧ أيام من counter.dev حتى 2026-12-17</p></div>
+  <div class="cm-widget cm-tabs">
+    <div class="cm-tabbtns" role="tablist">
+      <button type="button" data-tab="latest" aria-selected="true" role="tab">آخر المقالات</button>
+      <button type="button" data-tab="picks" aria-selected="false" role="tab">مقالات مختارة</button>
+    </div>
+    <div class="cm-tabpanel on" data-panel="latest"><ol class="cm-pop"><li><a href="../../articles/subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</a></li><li><a href="../../articles/contract-types/">عقد مقطوعية ولا بالقياس؟ إزاي تختار نوع عقد المقاولة</a></li><li><a href="../../articles/autocad-structural-layers/">تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة</a></li><li><a href="../../articles/bar-bending-schedule/">جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن</a></li></ol></div>
+    <div class="cm-tabpanel" data-panel="picks"><ol class="cm-pop"><li><a href="../../articles/concrete-price-analysis/">تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</a></li><li><a href="../../articles/make-boq-from-scratch/">خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</a></li><li><a href="../../articles/statement-mistakes/">7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</a></li><li><a href="../../articles/what-is-boq/">إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين</a></li></ol></div>
+  </div>
+  <div class="cm-widget">
+    <h3 class="cm-w-title">الأقسام</h3>
+    <ul class="cm-cats"><li><a href="../../sections/tools-and-calculators/"><span>أدوات</span><b>5</b></a></li><li><a href="../../sections/contracts-management/"><span>العقود والإدارة</span><b>6</b></a></li><li><a href="../../sections/shop-drawings/"><span>الشوب دروينج والتفصيل الإنشائي</span><b>8</b></a></li><li><a href="../../sections/buildings-finishing/"><span>المباني والتشطيبات</span><b>7</b></a></li><li><a href="../../sections/quality-handover/"><span>الجودة واستلام الموقع</span><b>7</b></a></li><li><a href="../../sections/site-works/"><span>أعمال الموقع والتنفيذ</span><b>9</b></a></li><li><a href="../../sections/statements-cost-tracking/"><span>المستخلصات ومتابعة التكاليف</span><b>5</b></a></li><li><a href="../../sections/quantity-surveying/"><span>حصر الكميات والمقايسات</span><b>15</b></a></li><li><a href="../../sections/technical-office/"><span>المكتب الفني</span><b>2</b></a></li></ul>
+  </div>
+  <div class="cm-widget cm-about">
+    <img src="../../assets/icon-192.png" alt="المكتب الفني بالعربي" width="52" height="52" loading="lazy">
+    <p>موقع عملي للمكتب الفني والمقاول: حاسبات كميات وتشطيبات، أسعار مواد بمصدر وتاريخ، ومقالات من الشغل اليومي. م. محمود صابر، مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي.</p>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+      <a href="../../contact/" aria-label="راسلنا"><svg viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.6L19.8 6H4.2Z"/></svg></a>
+    </div>
+  </div>
+</aside></div>
+<footer class="cm-footer">
+  <div class="cm-footer-in">
+    <div>
+      <div class="cm-footer-brand">
+        <img src="../../assets/icon-192.png" alt="" width="40" height="40" loading="lazy">
+        <div><strong>المكتب الفني بالعربي</strong><span>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</span></div>
+      </div>
+      <p>حاسبات كميات وتشطيبات ومستخلصات مجانية، وأسعار حديد وأسمنت بمصدر وتاريخ كل رقم، ومقالات عملية في أعمال المكتب الفني من م. محمود صابر.</p>
+    </div>
+    <div>
+      <h3>أقسام الموقع</h3>
+      <ul><li><a href="../../articles/">المقالات</a></li><li><a href="../../tools/">الحاسبات والأدوات</a></li><li><a href="../../prices/">أسعار المواد</a></li><li><a href="../../services/">الخدمات</a></li><li><a href="../../about/">عن المهندس</a></li></ul>
+    </div>
+    <div>
+      <h3>تواصل</h3>
+      <ul>
+        <li><a href="https://wa.me/201069609878" target="_blank" rel="noopener">واتساب: 01069609878</a></li>
+        <li><a href="https://t.me/technical_office_ar" target="_blank" rel="noopener">قناة تيليجرام</a></li>
+        <li><a href="../../contact/">صفحة التواصل</a></li>
+        <li><a href="../../quote/">اطلب مقايسة</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cm-footer-bottom">
+    <div>
+      <a href="../../">الرئيسية</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../site-index/">فهرس الموقع</a>
+      <a href="../../privacy/">سياسة الخصوصية</a>
+      <a href="../../terms/">اتفاقية الاستخدام</a>
+      <a href="../../contact/">راسلنا</a>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/uc-units.js" defer></script>
+<script src="../../assets/theme.js?v=2339" defer></script>
+<script defer>
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.querySelector('.uc-box');
+  var cards = [].slice.call(document.querySelectorAll('.uc-card'));
+  var panels = [].slice.call(document.querySelectorAll('.uc-panel'));
+  function open(id, unitKey, scroll) {
+    cards.forEach(function (c) {
+      c.setAttribute('aria-pressed', c.getAttribute('data-cat') === id ? 'true' : 'false');
+    });
+    panels.forEach(function (p) {
+      if (p.id === 'uc-' + id) { p.removeAttribute('hidden'); } else { p.setAttribute('hidden', ''); }
+    });
+    box.setAttribute('data-open', '1');
+    var ttl = document.getElementById('uc-title');
+    if (ttl) ttl.textContent = UC.idx[id].name;
+    if (unitKey) {
+      var sel = document.getElementById('uc-' + id + '-a');
+      if (sel) { sel.value = unitKey; run(id); }
+    }
+    if (history.replaceState) history.replaceState(null, '', '#' + id);
+    if (scroll) {
+      var top = box.getBoundingClientRect().top + window.pageYOffset - 12;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+  }
+  function run(id) {
+    var a = document.getElementById('uc-' + id + '-a').value;
+    var b = document.getElementById('uc-' + id + '-b').value;
+    var v = UC.parse(document.getElementById('uc-' + id + '-v').value);
+    var box2 = document.getElementById('uc-' + id + '-out');
+    var valEl = box2.querySelector('.uc-val');
+    var unitEl = box2.querySelector('.uc-unit');
+    var eq = document.getElementById('uc-' + id + '-eq');
+    var C = UC.idx[id];
+    if (!C) return;
+    if (!isFinite(v)) {
+      valEl.textContent = '—';
+      unitEl.textContent = 'اكتب رقم صحيح';
+      eq.textContent = '';
+      return;
+    }
+    var out = UC.conv(id, v, a, b);
+    valEl.textContent = UC.fmt(out);
+    unitEl.textContent = C.map[b].n + ' — ' + C.map[b].s;
+    eq.textContent = UC.fmt(v) + ' ' + C.map[a].s + ' = ' + UC.fmt(out) + ' ' + C.map[b].s;
+  }
+  cards.forEach(function (c) {
+    c.addEventListener('click', function () { open(c.getAttribute('data-cat'), null, true); });
+  });
+  var back = document.querySelector('.uc-back');
+  if (back) back.addEventListener('click', function () {
+    box.removeAttribute('data-open');
+    var ttl2 = document.getElementById('uc-title');
+    if (ttl2) ttl2.textContent = 'اختار قسم من فوق';
+    if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+    window.scrollTo({ top: box.getBoundingClientRect().top + window.pageYOffset - 12, behavior: 'smooth' });
+  });
+  panels.forEach(function (p) {
+    var id = p.id.replace('uc-', '');
+    p.addEventListener('input', function (e) {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') run(id);
+    });
+    p.addEventListener('change', function () { run(id); });
+    var sw = p.querySelector('.uc-swap');
+    if (sw) sw.addEventListener('click', function () {
+      var A = document.getElementById('uc-' + id + '-a');
+      var B = document.getElementById('uc-' + id + '-b');
+      var t = A.value; A.value = B.value; B.value = t; run(id);
+    });
+    var cp = p.querySelector('.uc-copy');
+    if (cp) cp.addEventListener('click', function () {
+      var txt = p.querySelector('.uc-val').textContent;
+      var done = function () {
+        var old = cp.textContent; cp.textContent = 'اتنسخ ✓';
+        setTimeout(function () { cp.textContent = old; }, 1400);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = txt; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '-1000px';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(done, fallback);
+      } else { fallback(); }
+    });
+    run(id);
+  });
+  /* بحث الوحدات والأقسام */
+  function norm(s) {
+    return String(s || '').toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+      .replace(/\s+/g, ' ').trim();
+  }
+  var IDX = [];
+  UC.CATS.forEach(function (c) {
+    IDX.push({ t: norm(c.name), name: c.name, sub: 'قسم كامل', cat: c.id, key: null });
+    c.units.forEach(function (u) {
+      IDX.push({ t: norm(u.n + ' ' + u.s + ' ' + c.name), name: u.n, sub: u.s + ' — ' + c.name,
+                 cat: c.id, key: u.k });
+    });
+  });
+  var q = document.getElementById('ucq');
+  var res = document.getElementById('uc-res');
+  if (q && res) {
+    var show = function () {
+      var words = norm(q.value).split(' ').filter(Boolean);
+      if (!words.length) { res.hidden = true; res.innerHTML = ''; return; }
+      var hits = IDX.filter(function (it) {
+        return words.every(function (w) { return it.t.indexOf(w) > -1; });
+      }).slice(0, 8);
+      if (!hits.length) {
+        res.innerHTML = '<button type="button" disabled>مفيش وحدة بالاسم ده</button>';
+      } else {
+        res.innerHTML = hits.map(function (h, i) {
+          return '<button type="button" data-i="' + i + '"><span>' + h.name +
+                 '</span><small>' + h.sub + '</small></button>';
+        }).join('');
+        [].slice.call(res.querySelectorAll('button')).forEach(function (b) {
+          b.addEventListener('click', function () {
+            var h = hits[+b.getAttribute('data-i')];
+            res.hidden = true; q.value = '';
+            open(h.cat, h.key, true);
+          });
+        });
+      }
+      res.hidden = false;
+    };
+    q.addEventListener('input', show);
+    q.addEventListener('focus', show);
+    q.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        var first = res.querySelector('button:not([disabled])');
+        if (first) { first.click(); e.preventDefault(); }
+      }
+      if (e.key === 'Escape') { res.hidden = true; }
+    });
+    document.addEventListener('click', function (e) {
+      if (!res.contains(e.target) && e.target !== q) res.hidden = true;
+    });
+  }
+  var h = (location.hash || '').replace('#', '');
+  if (h && UC.idx[h]) open(h, null, false);
+});
+</script>
+</body></html>
