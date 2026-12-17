@@ -520,3 +520,51 @@ table{color:var(--cm-body)}
 .cm-idx a:hover{color:var(--cm-blue)}
 .cm-idxh{font-size:.95rem;font-weight:800;color:var(--cm-ink);margin:18px 0 6px}
 @media (max-width:860px){.cm-catlist,.cm-idx{columns:1}}
+
+/* ============================================================ legacy fixes
+   Overrides for rules left in style.css / home.css (dark theme leftovers). */
+.grid-background{display:none !important}
+.hero{
+  min-height:0 !important;padding:6px 0 14px !important;display:block !important;
+  background:none !important;text-align:center;
+}
+.hero-content .tagline{color:var(--muted) !important;text-shadow:none !important;font-size:.92rem !important;max-width:660px;margin:0 auto 14px}
+.hero-content h1{background:none !important;-webkit-text-fill-color:currentColor !important;color:var(--cm-ink) !important}
+a:not([class]){color:var(--cm-blue)}
+h1,h2,h3,h4{font-family:'Cairo',sans-serif !important}
+h2::after{display:none !important}
+.art-header{border-bottom:1px solid var(--cm-line2) !important;padding-bottom:12px !important;margin-bottom:16px !important}
+.art-intro{
+  background:none !important;border:0 !important;border-right:3px solid var(--cm-blue) !important;
+  box-shadow:none !important;border-radius:0 !important;padding:2px 12px 2px 0 !important;
+  color:var(--cm-body) !important;font-size:.95rem !important;
+}
+.key-note{background:rgba(37,95,244,.06) !important;border:1px solid rgba(37,95,244,.25) !important;color:var(--cm-ink) !important}
+.art-outro,.related,.related-posts{background:var(--cm-soft) !important;border:1px solid var(--cm-line) !important;border-radius:10px !important;box-shadow:none !important}
+.cta-bridge-card{
+  background:var(--cm-soft) !important;border:1px solid var(--cm-line) !important;
+  border-right:4px solid var(--cm-blue) !important;border-radius:10px !important;box-shadow:none !important;
+}
+.cta-bridge-card h3{color:var(--cm-ink) !important;font-size:1rem}
+.cta-bridge-card p{color:var(--muted) !important}
+.ad-slot{display:none !important}
+article p,article li,.art-section p,.art-section li{color:#23242b}
+[data-theme="dark"] article p,[data-theme="dark"] article li,[data-theme="dark"] .art-section p,[data-theme="dark"] .art-section li{color:#c9cbd8}
+.cm-card-media img,.cm-feat img,.cm-cover{height:auto !important}
+.cm-meta,.art-meta{font-variant-numeric:tabular-nums}
+footer a{color:#b3b4c0}
+
+/* polish pass */
+.cm-card-b{padding:22px 14px 14px}
+.cm-chip{bottom:-10px}
+.calc-box{background:var(--cm-white) !important;border:1px solid var(--cm-line) !important;border-radius:var(--cm-radius) !important;box-shadow:var(--cm-shadow);padding:16px 18px !important}
+.calc-box h2{font-size:1.02rem !important;margin:18px 0 6px !important}
+.calc-box h2:first-child{margin-top:0 !important}
+.calc-box h2 a{color:var(--cm-ink) !important;text-decoration:none}
+.calc-box h2 a:hover{color:var(--cm-blue) !important}
+.calc-box p{font-size:.86rem;color:var(--muted)}
+.calc-btn{background:var(--cm-blue) !important;color:#fff !important;border-radius:999px !important;padding:6px 16px !important;font-size:.78rem !important;font-weight:700;box-shadow:none !important}
+.cm-slider-nav button{width:30px;height:30px;font-size:1rem;font-weight:700}
+.cm-slider-nav button:hover{background:var(--cm-blue);color:#fff;border-color:var(--cm-blue)}
+.answer{background:var(--cm-soft) !important;border:1px solid var(--cm-line) !important;border-right:4px solid var(--cm-blue) !important;border-radius:10px;padding:14px 16px !important;color:var(--cm-ink) !important;font-size:.92rem !important;line-height:1.9}
+.answer strong{color:var(--cm-ink)}
