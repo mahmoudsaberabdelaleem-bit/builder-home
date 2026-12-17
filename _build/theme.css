@@ -820,3 +820,4 @@ table.uc-ref b{color:var(--cm-blue);direction:ltr;unicode-bidi:plaintext}
     border:0;box-shadow:none;padding:0;font-size:11pt}
   @page{size:A4;margin:15mm}
 }
+.cv-f input{unicode-bidi:plaintext;text-align:start}
