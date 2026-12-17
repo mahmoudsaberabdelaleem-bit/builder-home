@@ -38,501 +38,519 @@ gtag('config', 'G-HV4ZL11CNP');
     <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
-</head>
-<body>
-
-  <nav class="site-nav" aria-label="التنقل الرئيسي">
-    <a class="site-nav-brand" href="../">المكتب الفني بالعربي<span class="site-nav-owner">م. محمود صابر</span></a>
-    <button type="button" class="site-nav-toggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
-    <div class="site-nav-links">
+<link rel="stylesheet" href="../assets/theme.css">
+</head><body>
+<div class="cm-topbar">
+  <div class="cm-topbar-in">
+    <time class="cm-date" id="cmDate">المكتب الفني بالعربي</time>
+    <div class="cm-utility">
+      <a href="../about/">عن المدونة</a>
+      <a href="../privacy/">سياسة الخصوصية</a>
+      <a href="../terms/">اتفاقية الاستخدام</a>
+      <a href="../site-index/">فهرس الموقع</a>
+      <a href="../contact/">راسلنا</a>
+    </div>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+    </div>
+  </div>
+</div>
+<header class="cm-brand">
+  <a class="cm-logo" href="../">
+    <img src="../assets/icon-192.png" alt="المكتب الفني بالعربي" width="58" height="58">
+    <span class="cm-logo-txt"><strong>المكتب الفني بالعربي</strong><em>م. محمود صابر · مدير مكتب فني</em></span>
+  </a>
+</header>
+<div class="cm-menubar site-nav">
+  <div class="cm-menubar-in">
+    <a class="cm-home-btn" href="../">الرئيسية</a>
+    <nav class="cm-menu" id="cmMenu" aria-label="التنقل الرئيسي"><div class="cm-item active"><a href="../articles/">المقالات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../articles/#cat-1">أدوات</a><a href="../articles/#cat-2">العقود والإدارة</a><a href="../articles/#cat-3">الشوب دروينج والتفصيل الإنشائي</a><a href="../articles/#cat-4">المباني والتشطيبات</a><a href="../articles/#cat-5">الجودة واستلام الموقع</a><a href="../articles/#cat-6">أعمال الموقع والتنفيذ</a><a href="../articles/#cat-7">المستخلصات ومتابعة التكاليف</a><a href="../articles/#cat-8">حصر الكميات والمقايسات</a><a href="../articles/#cat-9">المكتب الفني</a></div></div><div class="cm-item"><a href="../tools/">الحاسبات والأدوات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../tools/slab-reinforcement-calculator/">slab reinforcement calculator</a><a href="../tools/apartment-finishing-cost/">apartment finishing cost</a><a href="../tools/payment-certificate-calculator/">payment certificate calculator</a><a href="../tools/concrete-price-calculator/">concrete price calculator</a><a href="../tools/excavation-calculator/">excavation calculator</a><a href="../tools/pdf-to-excel/">pdf to excel</a></div></div><div class="cm-item"><a href="../prices/">أسعار المواد</a></div><div class="cm-item"><a href="../services/">الخدمات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../services/quantity-surveying/">حصر الكميات وتفصيل الأسعار</a><a href="../services/shop-drawings/">الرسومات التنفيذية</a><a href="../services/consultation/">الاستشارة الفنية</a><a href="../services/structural-design/">التصميم الإنشائي</a></div></div><div class="cm-item"><a href="../about/">عن المهندس</a></div></nav>
+    <div class="cm-tools">
+      <form class="cm-search" action="../site-index/" method="get" role="search">
+        <input type="search" name="q" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع">
+        <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 1-5 14.3l-3 3-1.4-1.4 3-3A8 8 0 0 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></button>
+      </form>
+      <button type="button" class="cm-dark" id="cmDark" aria-label="الوضع الليلي" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+      <button type="button" class="cm-burger" id="cmBurger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</div>
+<div class="cm-ticker">
+  <div class="cm-ticker-in">
+    <span class="cm-ticker-lbl">المواضيـع الجـديـدة</span>
+    <a href="../articles/subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</a>
+    <time>2026-12-11</time>
+  </div>
+</div>
+<div class="cm-layout"><div class="cm-main"><main class="article-wrap">
+<nav class="breadcrumb" aria-label="مسار التصفح"><a href="../">الرئيسية</a> <span>/</span> <span>المقالات</span></nav>
+<header class="art-header">
+  <span class="art-keyword">المقالات</span>
+  <h1>مقالات هندسية</h1>
+  <p class="art-intro">مقالات عملية في المقايسات وجداول الكميات والمستخلصات وعمل المكتب الفني، مكتوبة من الشغل اليومي الفعلي في شركات المقاولات. الأحدث أولًا.</p>
+</header>
+<div class="cm-cards" id="cmCards"><a class="cm-card" href="subcontractor-statement-excel/">
+  <span class="cm-card-media"><img src="../assets/cover/site.webp" alt="نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات" width="720" height="405" ><span class="cm-chip">أدوات</span></span>
+  <span class="cm-card-b"><h2>نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-12-11</span>
+  <p>نموذج مستخلص مقاولات Excel بالمعادلات: الكميات التراكمية ونسبة الإنجاز والمحتجز واسترداد الدفعة المقدمة وصافي المستخلص.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="contract-types/">
+  <span class="cm-card-media"><img src="../assets/cover/articles-contract-types.webp" alt="عقد مقطوعية ولا بالقياس؟ إزاي تختار نوع عقد المقاولة" width="720" height="405" ><span class="cm-chip">العقود والإدارة</span></span>
+  <span class="cm-card-b"><h2>عقد مقطوعية ولا بالقياس؟ إزاي تختار نوع عقد المقاولة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-12-01 · 5 دقائق تقريبًا</span>
+  <p>أنواع عقود المقاولات: مقطوعية وبالقياس وتكلفة زائد أتعاب. مين بيستحمل مخاطرة الكميات والأسعار، ومثال محسوب لنفس المشروع بثلاثة عقود، وقائمة قبل التوقيع.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="autocad-structural-layers/">
+  <span class="cm-card-media"><img src="../assets/cover/articles-autocad-structural-layers.webp" alt="تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>نظام لتنظيم الرسومات الإنشائية في أوتوكاد: تسمية الطبقات بالتخصص، سماكات الخطوط، البلوكات القياسية وقالب DWT موحد، أنماط النص والأبعاد، وإعدادات الطباعة CTB.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="bar-bending-schedule/">
+  <span class="cm-card-media"><img src="../assets/cover/articles-bar-bending-schedule.webp" alt="جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>إزاي تعمل جدول تفريد الحديد من لوحة التسليح: أعمدة الجدول، خطوات التفريد، حساب طول القص مع الهوكات والغطاء، معادلة الوزن ق²/162، ومثال محسوب لكانة عمود.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="brick-quantities/">
+  <span class="cm-card-media"><img src="../assets/cover/articles-brick-quantities.webp" alt="حساب كمية الطوب والمباني: عدد الطوب في المتر والمونة بمثال محسوب" width="720" height="405" loading="lazy"><span class="cm-chip">المباني والتشطيبات</span></span>
+  <span class="cm-card-b"><h2>حساب كمية الطوب والمباني: عدد الطوب في المتر والمونة بمثال محسوب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>إزاي تحسب عدد الطوب في المتر المربع والمكعب للطوب الأحمر والبلوك، وكمية مونة البناء من أسمنت ورمل، بمثال محسوب خطوة بخطوة وأخطاء شائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="building-schedule-timeline/">
+  <span class="cm-card-media"><img src="../assets/cover/articles-building-schedule-timeline.webp" alt="الجدول الزمني لمبنى سكني: مراحل البناء من الترخيص للتسليم" width="720" height="405" loading="lazy"><span class="cm-chip">الجودة واستلام الموقع</span></span>
+  <span class="cm-card-b"><h2>الجدول الزمني لمبنى سكني: مراحل البناء من الترخيص للتسليم</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>مراحل تنفيذ مبنى سكني مع المدة التقديرية لكل مرحلة: الترخيص، الحفر والأساسات، الهيكل، المباني، المحارة، التشطيبات والتسليم — مع مثال جدول كامل ونصايح ضغط المدة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="ceramic-tiles-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-ceramic-tiles-quantities.webp" alt="حساب كمية السيراميك والبلاط: الكراتين والمونة والروبة بمثال محسوب" width="720" height="405" loading="lazy"><span class="cm-chip">المباني والتشطيبات</span></span>
+  <span class="cm-card-b"><h2>حساب كمية السيراميك والبلاط: الكراتين والمونة والروبة بمثال محسوب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>عدد البلاطات في المتر المربع لكل مقاس، وتحويل المساحة لكراتين مع نسبة الهالك، وحساب مونة الفرشة والغراء والروبة، بمثال محسوب وقائمة استلام الأرضيات.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="concrete-pouring-mistakes/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-concrete-pouring-mistakes.webp" alt="أخطاء شائعة في صب الخرسانة: قبل الصب وأثنائه وبعده وإزاي تتجنبها" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>أخطاء شائعة في صب الخرسانة: قبل الصب وأثنائه وبعده وإزاي تتجنبها</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>أخطاء صب الخرسانة مرتبة زمنيًا: تجهيز الشدة والحديد، المياه الزائدة والهزاز وفواصل الصب، المعالجة والتحميل المبكر، مع علاج العيوب وقائمة فحص يوم الصب.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="contractor-contract-clauses/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-contractor-contract-clauses.webp" alt="عقد المقاولة: البنود اللي لازم تراجعها قبل التوقيع" width="720" height="405" loading="lazy"><span class="cm-chip">العقود والإدارة</span></span>
+  <span class="cm-card-b"><h2>عقد المقاولة: البنود اللي لازم تراجعها قبل التوقيع</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>أهم بنود عقد المقاولة قبل التوقيع: الدفعة المقدمة، تأمين التنفيذ، الشرط الجزائي للتأخير، المستخلصات ونسب الحجز، تسوية الأسعار والتحكيم — بنقاط فحص عملية.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="current-extract-calculation/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-current-extract-calculation.webp" alt="إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة" width="720" height="405" loading="lazy"><span class="cm-chip">المستخلصات ومتابعة التكاليف</span></span>
+  <span class="cm-card-b"><h2>إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>حساب المستخلص الجاري من الأعمال التراكمية والسابقة: المحتجز، استرداد الدفعة المقدمة، الخامات الموردة للموقع، الضرائب والخصومات، بمثال رقمي كامل وأخطاء شائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="detailing-columns-beams-autocad/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-detailing-columns-beams-autocad.webp" alt="تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>إزاي تفصّل الأعمدة والكمرات في أوتوكاد عمليًا: مسقط التقعيد وجدول الأعمدة وقطاع العمود، مسقط الكمرات والقطاع الطولي والعرضي، وقواعد التفصيل والأخطاء الشائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="electrical-boq/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-electrical-boq.webp" alt="مقايسة أعمال الكهرباء: الحصر بالنقطة ولا بالمتر؟" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>مقايسة أعمال الكهرباء: الحصر بالنقطة ولا بالمتر؟</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 5 دقائق تقريبًا</span>
+  <p>إزاي تعمل مقايسة أعمال الكهرباء صح: الفرق بين الحصر بالنقطة وبالمتر، وإيه اللي بتشمله النقطة، ومثال محسوب بالأرقام، وقائمة مراجعة قبل التسعير.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="excavation-backfill-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-excavation-backfill-quantities.webp" alt="حساب كميات الحفر والردم: معامل الانتفاخ والانكماش بمثال محسوب" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>حساب كميات الحفر والردم: معامل الانتفاخ والانكماش بمثال محسوب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>إزاي تحسب حجم الحفر للقواعد مع الجانبيات والتكسيح، ومعامل انتفاخ التربة في النقل وانكماشها في الردم، بمثال محسوب لقواعد مبنى وأخطاء أعمال الترابية الشائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="final-account/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-final-account.webp" alt="الحساب الختامي للمشروع: إزاي تقفل حساب المقاولة صح" width="720" height="405" loading="lazy"><span class="cm-chip">المستخلصات ومتابعة التكاليف</span></span>
+  <span class="cm-card-b"><h2>الحساب الختامي للمشروع: إزاي تقفل حساب المقاولة صح</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 5 دقائق تقريبًا</span>
+  <p>الحساب الختامي للمشروع خطوة بخطوة: الفرق بينه وبين المستخلص الختامي، ومكوناته، ومثال محسوب بالأرقام، وقائمة مراجعة قبل التوقيع.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="formwork-timber/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-formwork-timber.webp" alt="حساب خشب الشدة الخشبية: العروق واللتزانة والألواح بالمعادلات" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>حساب خشب الشدة الخشبية: العروق واللتزانة والألواح بالمعادلات</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>حساب خشب الشدة للسقف خطوة بخطوة: معادلات عدد القوائم والعروق واللتزانة وألواح التطبيق، وجدول تحويل المتر المكعب لعدد القطع، بمثال محسوب على سقف.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="labor-productivity-rates/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-labor-productivity-rates.webp" alt="معدلات أداء العمالة: جدول استرشادي واستخدامها في المدة والتسعير" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>معدلات أداء العمالة: جدول استرشادي واستخدامها في المدة والتسعير</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>معدلات أداء استرشادية للبنّاء والمليس والحداد والنجار والنقاش في اليوم، ومعادلة تحويلها لمدة تنفيذ وتكلفة عمالة للوحدة بمثال محسوب.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="manual-concrete-mix/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-manual-concrete-mix.webp" alt="نسب خلط الخرسانة يدويًا ومكونات المتر المكعب بمثال محسوب" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>نسب خلط الخرسانة يدويًا ومكونات المتر المكعب بمثال محسوب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>نسب الخلط الحجمية الشائعة للخرسانة العادية والمسلحة، ومكونات المتر المكعب من أسمنت ورمل وسن، والقياس بالعلب في الموقع، وإمتى تخلط يدوي وإمتى تطلب خرسانة جاهزة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="paint-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-paint-quantities.webp" alt="حساب كمية الدهانات: اللتر بيغطي كام متر وإزاي تحسب شقة كاملة" width="720" height="405" loading="lazy"><span class="cm-chip">المباني والتشطيبات</span></span>
+  <span class="cm-card-b"><h2>حساب كمية الدهانات: اللتر بيغطي كام متر وإزاي تحسب شقة كاملة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 5 دقائق تقريبًا</span>
+  <p>معدل تغطية لتر الدهان والسيلر والمعجون لكل متر مربع، ومثال محسوب لغرفة وشقة كاملة، مع أخطاء شائعة في حساب كميات الدهانات.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="plaster-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-plaster-quantities.webp" alt="حساب كمية المحارة: الأسمنت والرمل لكل متر مربع بمثال شقة كاملة" width="720" height="405" loading="lazy"><span class="cm-chip">المباني والتشطيبات</span></span>
+  <span class="cm-card-b"><h2>حساب كمية المحارة: الأسمنت والرمل لكل متر مربع بمثال شقة كاملة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>معادلة حساب مونة المحارة لكل متر مربع، وجدول نسب الخلط 1:3 و1:4 و1:6، ومثال محسوب لشقة 100 متر، مع أخطاء شائعة وقائمة استلام المحارة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="project-handover-provisional-final/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-project-handover-provisional-final.webp" alt="الاستلام الابتدائي والنهائي: الفرق والإجراءات ومحضر الاستلام" width="720" height="405" loading="lazy"><span class="cm-chip">العقود والإدارة</span></span>
+  <span class="cm-card-b"><h2>الاستلام الابتدائي والنهائي: الفرق والإجراءات ومحضر الاستلام</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>الفرق بين الاستلام الابتدائي والنهائي في مشاريع المقاولات: إجراءات كل خطوة، قائمة الملاحظات، فترة الصيانة، الإفراج عن التأمينات، وعناصر محضر الاستلام الصحيح.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="reading-rebar-drawings/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-reading-rebar-drawings.webp" alt="قراءة لوحات التسليح: رموز الحديد وجداول الأعمدة والكمرات" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>قراءة لوحات التسليح: رموز الحديد وجداول الأعمدة والكمرات</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>إزاي تقرأ لوحة تسليح خطوة بخطوة: رموز القطر والكانات والفرش والغطاء، جدول الأعمدة، لوحة الأسقف والكمرات والتسليح الإضافي، وأخطاء القراءة الشائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="ready-mix-concrete-receiving/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-ready-mix-concrete-receiving.webp" alt="استلام الخرسانة الجاهزة: الفحوصات والمكعبات وإمتى تقبل أو ترفض" width="720" height="405" loading="lazy"><span class="cm-chip">الجودة واستلام الموقع</span></span>
+  <span class="cm-card-b"><h2>استلام الخرسانة الجاهزة: الفحوصات والمكعبات وإمتى تقبل أو ترفض</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>استلام الخرسانة الجاهزة قبل الصب: اختبار الهبوط، أخذ المكعبات، مراجعة إذن التوريد، درجة الحرارة والزمن، وإمتى تقبل العربية أو ترفضها وفق الكود.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="rebar-detailing-rules/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-rebar-detailing-rules.webp" alt="قواعد تفصيل حديد التسليح: الغطاء والوصلات والهوكات بمثال محسوب" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>قواعد تفصيل حديد التسليح: الغطاء والوصلات والهوكات بمثال محسوب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>قواعد تفصيل الحديد المتعارف عليها في مصر: الغطاء الخرساني لكل عنصر، طول الوصلة 60Ø، الهوكات 135 درجة للكانات، وأماكن الوصلات الصحيحة، بمثال محسوب لطول سيخ كمرة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="rebar-site-inspection/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-rebar-site-inspection.webp" alt="استلام حديد التسليح في الموقع: التحقق من القطر بالوزن" width="720" height="405" loading="lazy"><span class="cm-chip">الجودة واستلام الموقع</span></span>
+  <span class="cm-card-b"><h2>استلام حديد التسليح في الموقع: التحقق من القطر بالوزن</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>خطوات استلام حديد التسليح في الموقع: معادلة وزن المتر الطولي (القطر²/162)، جدول الأوزان النظرية لكل قطر، إزاي تكشف الحديد الناقص بالميزان، وقائمة فحص الاستلام.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="shop-drawing-mistakes/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-shop-drawing-mistakes.webp" alt="أكثر أخطاء الشوب دروينج تكرارًا في المشاريع المصرية وإزاي تتجنبها" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>أكثر أخطاء الشوب دروينج تكرارًا في المشاريع المصرية وإزاي تتجنبها</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>أخطاء الشوب دروينج الإنشائي الأكثر تكرارًا: تعارض المعماري والإنشائي، اختلاف المسقط عن الجداول، أخطاء التفريد والأبعاد والمناسيب — وعلاج كل خطأ.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="shop-drawing-review-checklist/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-shop-drawing-review-checklist.webp" alt="مراجعة الشوب دروينج قبل الاعتماد: قائمة فحص المكتب الفني" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>مراجعة الشوب دروينج قبل الاعتماد: قائمة فحص المكتب الفني</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>قائمة مراجعة عملية للوحات الشوب دروينج قبل الاعتماد: هوية اللوحة والمراجعة، التطابق مع التصميم والمعماري، التفاصيل الفنية للتفريد، وقابلية التنفيذ والتنسيق.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="shop-drawing-to-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-shop-drawing-to-quantities.webp" alt="من الشوب دروينج للكميات: إزاي اللوحة التنفيذية تتحول لحصر وأرقام" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>من الشوب دروينج للكميات: إزاي اللوحة التنفيذية تتحول لحصر وأرقام</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>العلاقة بين الشوب دروينج وحصر الكميات: ليه الحصر من اللوحات المعتمدة، وإزاي تُحسب الخرسانة والحديد والشدة من اللوحة وجدول التفريد، بمثال رقمي.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="site-safety-checklist/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-site-safety-checklist.webp" alt="السلامة في موقع البناء: فحص يومي في 10 دقائق وقائمة أسبوعية جاهزة" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>السلامة في موقع البناء: فحص يومي في 10 دقائق وقائمة أسبوعية جاهزة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>قائمة فحص سلامة يومية سريعة وأخرى أسبوعية كاملة لموقع البناء: السقالات والحواف والكهرباء والمعدات والحفر ومعدات الوقاية الشخصية، مع مرجعية قانون العمل المصري.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="stirrup-length-count/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-stirrup-length-count.webp" alt="حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>إزاي تحسب طول قص الكانة من المحيط الداخلي والهوكين، وعدد الكانات بالمسافة ومناطق التكثيف مع كانة البداية، ووزنها بمعادلة ق²/162، بأمثلة محسوبة لكمرة وعمود.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="structural-shop-drawing/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-structural-shop-drawing.webp" alt="إيه هو الشوب دروينج الإنشائي؟ مين بيعمله وإيه محتواه" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>إيه هو الشوب دروينج الإنشائي؟ مين بيعمله وإيه محتواه</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>تعريف الشوب دروينج الإنشائي والفرق بينه وبين لوحة التصميم، ومين بيعده ومين بيعتمده، ومحتوى اللوحة السليمة، وأخطاء شائعة في التعامل مع لوحات التنفيذ.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="tender-pricing/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-tender-pricing.webp" alt="تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع بمثال محسوب" width="720" height="405" loading="lazy"><span class="cm-chip">العقود والإدارة</span></span>
+  <span class="cm-card-b"><h2>تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع بمثال محسوب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>إزاي تسعّر عطاء خطوة بخطوة: حساب التكلفة المباشرة، إضافة المصاريف العمومية والمخاطر، وصياغة سعر البيع والربح — بمثال رقمي والفرق بين تكلفة البند وسعر بيعه.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="variation-claims/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-variation-claims.webp" alt="الأوامر التغييرية ومطالبات التأخير: إزاي توثّق وتقدم مطالبتك" width="720" height="405" loading="lazy"><span class="cm-chip">العقود والإدارة</span></span>
+  <span class="cm-card-b"><h2>الأوامر التغييرية ومطالبات التأخير: إزاي توثّق وتقدم مطالبتك</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 7 دقائق تقريبًا</span>
+  <p>التعامل مع الأوامر التغييرية وتأخيرات المشروع: قاعدة الأمر المكتوب، تسعير الأعمال الإضافية، توثيق يوميات الموقع، وخطوات مطالبة مدة أو تكلفة تحمي حقك.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="waste-ratios/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-waste-ratios.webp" alt="نسب الهالك في الخامات: الأرقام المتعارف عليها وحساب كمية الطلب" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>نسب الهالك في الخامات: الأرقام المتعارف عليها وحساب كمية الطلب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>نسب الهالك في الخرسانة والمباني والمحارة والسيراميك والدهانات: جدول بالنسب المتعارف عليها استرشاديًا، ومعادلة حساب كمية الطلب بمثال محسوب خطوة بخطوة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="waterproofing-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-waterproofing-quantities.webp" alt="حصر العزل المائي والحراري: الأسطح والحمامات والخزانات" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>حصر العزل المائي والحراري: الأسطح والحمامات والخزانات</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-30 · 6 دقائق تقريبًا</span>
+  <p>حصر كميات العزل بند بند: مسطح الأسطح مع الوزرات، أرضيات وحوائط الحمامات، الخزانات، معامل تراكب الرولات، وأخطاء الحصر الشائعة بمثال محسوب.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="boq-types/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-boq-types.webp" alt="الفرق بين مقايسة تقديرية ومقايسة تنفيذية ومقايسة تعاقدية" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>الفرق بين مقايسة تقديرية ومقايسة تنفيذية ومقايسة تعاقدية</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>الفرق بين المقايسة التقديرية والتنفيذية والتعاقدية: تعريف كل نوع ومتى يُستخدم، وأخطاء شائعة في الخلط بينهم.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="choose-technical-office/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-choose-technical-office.webp" alt="إزاي تختار مكتب فني أو مهندس مقايسات لمشروعك؟ وإمتى تحتاجه" width="720" height="405" loading="lazy"><span class="cm-chip">المكتب الفني</span></span>
+  <span class="cm-card-b"><h2>إزاي تختار مكتب فني أو مهندس مقايسات لمشروعك؟ وإمتى تحتاجه</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>إزاي تختار مكتب فني أو مهندس مقايسات لمشروعك؟ إمتى تحتاجه، وأسئلة قبل التعاقد، وعلامات الاطمئنان والحذر.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="concrete-price-analysis/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-concrete-price-analysis.webp" alt="تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة من الخامات والعمالة والمعدات والربح.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="concrete-steel-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-concrete-steel-quantities.webp" alt="إزاي تحسب كميات الخرسانة والحديد من اللوحات: طريقة حصر عملية" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>إزاي تحسب كميات الخرسانة والحديد من اللوحات: طريقة حصر عملية</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>طريقة حصر كميات الخرسانة والحديد من اللوحات الإنشائية خطوة بخطوة، مع مثال محلول وجداول مراجعة عملية.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="cost-tracking-excel/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-cost-tracking-excel.webp" alt="متابعة تكاليف المشروع: ملف إكسل بسيط للمقاول الصغير" width="720" height="405" loading="lazy"><span class="cm-chip">المستخلصات ومتابعة التكاليف</span></span>
+  <span class="cm-card-b"><h2>متابعة تكاليف المشروع: ملف إكسل بسيط للمقاول الصغير</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>متابعة تكاليف المشروع بملف إكسل بسيط للمقاول الصغير: أوراق الميزانية والمصروفات والملخص والمعادلات الأساسية.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="make-boq-from-scratch/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-make-boq-from-scratch.webp" alt="خطوات عمل مقايسة لمشروع مبنى سكني من الصفر" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>خطوات عمل مقايسة لمشروع مبنى سكني من الصفر: حصر الكميات ووصف البنود والتسعير وإضافة النسب خطوة بخطوة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="statement-mistakes/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-statement-mistakes.webp" alt="7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس" width="720" height="405" loading="lazy"><span class="cm-chip">المستخلصات ومتابعة التكاليف</span></span>
+  <span class="cm-card-b"><h2>7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس، وطريقة تجنبها بقائمة مراجعة بسيطة قبل إرسال أي مستخلص.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="subcontractor-statement/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-subcontractor-statement.webp" alt="المستخلصات الجارية: إزاي تعمل مستخلص مقاول من الباطن صح؟" width="720" height="405" loading="lazy"><span class="cm-chip">المستخلصات ومتابعة التكاليف</span></span>
+  <span class="cm-card-b"><h2>المستخلصات الجارية: إزاي تعمل مستخلص مقاول من الباطن صح؟</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>إزاي تعمل مستخلص مقاول من الباطن صح: المستندات المطلوبة وخطوات الإعداد والخصومات ومراجعة ما قبل الإرسال.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="technical-office-role/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-technical-office-role.webp" alt="دور المكتب الفني في شركة المقاولات: مهام المدير الفني خطوة بخطوة" width="720" height="405" loading="lazy"><span class="cm-chip">المكتب الفني</span></span>
+  <span class="cm-card-b"><h2>دور المكتب الفني في شركة المقاولات: مهام المدير الفني خطوة بخطوة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 3 دقائق تقريبًا</span>
+  <p>دور المكتب الفني في شركة المقاولات: مهام المدير الفني قبل التنفيذ وأثنائه وعند التسليم، والمهارات المطلوبة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="what-is-boq/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-what-is-boq.webp" alt="إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-11-25 · 4 دقائق تقريبًا</span>
+  <p>إيه هو الـBOQ؟ شرح جدول الكميات والمقايسة للمبتدئين: التعريف والمكونات ومثال عملي، ومين يستخدمه في مشروع المقاولات.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="apartment-finishing-cost-100m-2026/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-apartment-finishing-cost-100m-2026.webp" alt="تكلفة تشطيب شقة 100 متر في 2026: مقايسة بند بند وتوزيع التكلفة" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>تكلفة تشطيب شقة 100 متر في 2026: مقايسة بند بند وتوزيع التكلفة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 8 دقائق تقريبًا</span>
+  <p>توزيع تكلفة تشطيب شقة 100 متر على البنود في 2026، مقايسة مثال بند بند بالكميات، البنود اللي بتتنسى، والاحتياطي، مع حاسبة تكلفة التشطيب بأسعارك.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="block-vs-red-brick/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-block-vs-red-brick.webp" alt="البلوك الأسمنتي ولا الطوب الأحمر؟ مقارنة عملية قبل البناء" width="720" height="405" loading="lazy"><span class="cm-chip">المباني والتشطيبات</span></span>
+  <span class="cm-card-b"><h2>البلوك الأسمنتي ولا الطوب الأحمر؟ مقارنة عملية قبل البناء</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>مقارنة عملية بين الطوب الأحمر المفرغ والبلوك الأسمنتي: عدد الوحدات ووزن الحيطة والمونة وسرعة التنفيذ، ومثال محسوب لحيطة 9 متر مربع وطريقة حساب التكلفة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="boq-overrun-limits/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-boq-overrun-limits.webp" alt="نسبة التجاوز في بنود المقايسة: حدود العقد وإزاي تحسبها" width="720" height="405" loading="lazy"><span class="cm-chip">العقود والإدارة</span></span>
+  <span class="cm-card-b"><h2>نسبة التجاوز في بنود المقايسة: حدود العقد وإزاي تحسبها</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>إيه معنى تجاوز الكميات عن المقايسة، والنسب الشائعة في العقود، وإزاي تسعّر الزيادة وتوثقها قبل المستخلص، ومثال محسوب لبند خرسانة تجاوز 13%.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="calculator/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/site.webp" alt="حساب كمية الحديد والخرسانة في المتر المكعب" width="720" height="405" loading="lazy"><span class="cm-chip">أدوات</span></span>
+  <span class="cm-card-b"><h2>حساب كمية الحديد والخرسانة في المتر المكعب</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01</span>
+  <p>حاسبة مجانية لحساب كمية الخرسانة بالمتر المكعب، وزن حديد التسليح بالكيلو والطن، وعدد الطوب أو البلوك للحوائط، مع عرض المعادلات والافتراضات.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="cement-sand-aggregate-rates/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-cement-sand-aggregate-rates.webp" alt="كم شيكارة أسمنت في المتر المكعب خرسانة؟ جدول معدلات الأسمنت والرمل والزلط" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>كم شيكارة أسمنت في المتر المكعب خرسانة؟ جدول معدلات الأسمنت والرمل والزلط</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 7 دقائق تقريبًا</span>
+  <p>جدول معدلات استهلاك الأسمنت والرمل والزلط لكل متر مكعب خرسانة بثلاث رتب، ومعدلات المباني والمحارة بالمتر المربع، ومثال محلول لـ300 متر مكعب.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="concrete-construction-joints/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-concrete-construction-joints.webp" alt="فواصل الصب في الخرسانة: مكانها الصحيح وشروط تنفيذها" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>فواصل الصب في الخرسانة: مكانها الصحيح وشروط تنفيذها</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>فواصل الصب في الخرسانة: أنواعها، إزاي تحدد مكانها، شروط تنفيذها ومعالجتها، ومثال محسوب لسقف 120 م³ يحدد عدد الفواصل وطولها.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="concrete-cracks-types/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-concrete-cracks-types.webp" alt="شروخ الخرسانة: أنواعها وأسبابها وإمتى تكون خطيرة" width="720" height="405" loading="lazy"><span class="cm-chip">الجودة واستلام الموقع</span></span>
+  <span class="cm-card-b"><h2>شروخ الخرسانة: أنواعها وأسبابها وإمتى تكون خطيرة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>شروخ الخرسانة: إزاي تفرق بين الشرخ السطحي والإنشائي، أسباب كل نوع، طريقة قياس العرض والمراقبة، ومثال محسوب لشرخ 12 متر في بلاطة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="finishing-boq-template/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-finishing-boq-template.webp" alt="مقايسة تشطيبات جاهزة Excel: النموذج والبنود اللي بتتنسى" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>مقايسة تشطيبات جاهزة Excel: النموذج والبنود اللي بتتنسى</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 7 دقائق تقريبًا</span>
+  <p>نموذج مقايسة تشطيبات جاهز للتحميل، مقسوم على بنود التشطيبات كاملة بالوحدات، مع البنود اللي بتتنسى دايمًا، وطريقة حساب كل بند، والاحتياطي.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="finishing-quantities-calculator/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/site.webp" alt="حاسبة كميات التشطيبات: محارة وبلاط ودهان" width="720" height="405" loading="lazy"><span class="cm-chip">أدوات</span></span>
+  <span class="cm-card-b"><h2>حاسبة كميات التشطيبات: محارة وبلاط ودهان</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01</span>
+  <p>احسب مساحة المحارة وعدد البلاط والكراتين وكمية الدهان باللتر من أبعاد الغرفة والفتحات ونسبة الهالك. حصر أولي مجاني.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="flood-test-waterproofing/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-flood-test-waterproofing.webp" alt="اختبار الغمر للعزل المائي: الخطوات وامتى ترفض الاستلام" width="720" height="405" loading="lazy"><span class="cm-chip">الجودة واستلام الموقع</span></span>
+  <span class="cm-card-b"><h2>اختبار الغمر للعزل المائي: الخطوات وامتى ترفض الاستلام</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>اختبار الغمر قبل البلاط: شروطه وخطواته ومدته، ومثال محسوب لحمام 3.74 م²، وعلامات القبول وأخطاء بتخلي الاختبار بلا قيمة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="foundation-rebar-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-foundation-rebar-quantities.webp" alt="حصر حديد القواعد والسملات واللبشة خطوة بخطوة بمثال محلول" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>حصر حديد القواعد والسملات واللبشة خطوة بخطوة بمثال محلول</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 8 دقائق تقريبًا</span>
+  <p>طريقة حصر حديد الأساسات: القاعدة المنفصلة من جدول الأسياخ، السملات والوصلات والكانات، اللبشة بالمسطح والشبكتين، مع مثال محلول لكل نوع وأخطاء الحصر الشائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="joinery-boq-doors-windows/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-joinery-boq-doors-windows.webp" alt="مقايسة أعمال النجارة: حصر الأبواب والشبابيك بالعدد والمقاس" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>مقايسة أعمال النجارة: حصر الأبواب والشبابيك بالعدد والمقاس</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>إزاي تعمل مقايسة أعمال النجارة: جدول الأبواب والشبابيك بالكود والمقاس والعدد، الإكسسوار والدهان، ومثال محسوب لشقة 6 أبواب و4 شبابيك.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="masonry-acceptance-checklist/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-masonry-acceptance-checklist.webp" alt="استلام أعمال المباني بالطوب: قائمة فحص قبل المحارة" width="720" height="405" loading="lazy"><span class="cm-chip">الجودة واستلام الموقع</span></span>
+  <span class="cm-card-b"><h2>استلام أعمال المباني بالطوب: قائمة فحص قبل المحارة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>قائمة استلام المباني بالطوب المفرغ: التربيعة والشرب والعراموس والفتحات ووزن المباني تحت الكمرات، ومثال محسوب لعدد الطوب والمونة لغرفة 4×3.5 متر.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="plaster-acceptance-checklist/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-plaster-acceptance-checklist.webp" alt="استلام المحارة: قائمة فحص قبل الدهان وحساب السمك الزايد" width="720" height="405" loading="lazy"><span class="cm-chip">الجودة واستلام الموقع</span></span>
+  <span class="cm-card-b"><h2>استلام المحارة: قائمة فحص قبل الدهان وحساب السمك الزايد</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>قائمة استلام أعمال المحارة بالقدة والميزان: الاستواء والسمك والزوايا والمعالجة، ومثال محسوب لتكلفة السمك الزايد على 300 متر مربع.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="plumbing-quantities/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-plumbing-quantities.webp" alt="حصر أعمال الصحي: المواسير بالمتر والقطع بالعدد" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>حصر أعمال الصحي: المواسير بالمتر والقطع بالعدد</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>حصر أعمال الصحي خطوة بخطوة: المواسير بالمتر الطولي والأدوات بالعدد، وجدول بنود المقايسة، ومثال محسوب لمبنى 8 شقق، وأخطاء شائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="ready-mix-vs-site-mix/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-ready-mix-vs-site-mix.webp" alt="جاهزة ولا خلط موقع؟ مقارنة تكلفة متر الخرسانة" width="720" height="405" loading="lazy"><span class="cm-chip">أعمال الموقع والتنفيذ</span></span>
+  <span class="cm-card-b"><h2>جاهزة ولا خلط موقع؟ مقارنة تكلفة متر الخرسانة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>مقارنة عملية بين الخرسانة الجاهزة والخلط الموقع: تكلفة المتر المكعب بالهالك والمضخة والعمالة والوقت، ومثال محسوب لـ100 متر مكعب، وإمتى تختار كل طريقة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="rebar-per-element-calculator/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/site.webp" alt="حاسبة حديد العنصر الخرساني لمنطوق بند المقايسة" width="720" height="405" loading="lazy"><span class="cm-chip">أدوات</span></span>
+  <span class="cm-card-b"><h2>حاسبة حديد العنصر الخرساني لمنطوق بند المقايسة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01</span>
+  <p>احسب كمية حديد التسليح بالكيلو لكل عنصر خرساني (قاعدة، عمود، كمرة، بلاطة) مع معدل كجم/م³، وسطر جاهز لمنطوق بند الخرسانة في المقايسة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="slab-rebar-rates/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-slab-rebar-rates.webp" alt="حساب كمية الحديد في السقف: العادي والهوردي والفلات بمعدلات ومثال محلول" width="720" height="405" loading="lazy"><span class="cm-chip">الشوب دروينج والتفصيل الإنشائي</span></span>
+  <span class="cm-card-b"><h2>حساب كمية الحديد في السقف: العادي والهوردي والفلات بمعدلات ومثال محلول</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>حساب كمية الحديد في السقف: المعدلات المنشورة كجم/م³ وكم كيلو حديد في المتر المربع للسقف العادي والهوردي والفلات سلاب، مع مثال محلول لسقف 200 م² وأخطاء التقدير الشائعة.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="slab-reinforcement-calculator/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/site.webp" alt="حاسبة حديد تسليح البلاطة المصمتة" width="720" height="405" loading="lazy"><span class="cm-chip">أدوات</span></span>
+  <span class="cm-card-b"><h2>حاسبة حديد تسليح البلاطة المصمتة</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01</span>
+  <p>احسب وزن حديد تسليح البلاطة المصمتة بالكيلو والطن من الأبعاد وقطر الأسياخ والتباعد، مع معدل الحديد لكل م³ ولكل م². حصر أولي مجاني.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a><a class="cm-card" href="stair-steps-calculation/" data-hidden="1">
+  <span class="cm-card-media"><img src="../assets/cover/articles-stair-steps-calculation.webp" alt="حساب درج السلم: عدد القوائم والنائمة وراحة السلم" width="720" height="405" loading="lazy"><span class="cm-chip">حصر الكميات والمقايسات</span></span>
+  <span class="cm-card-b"><h2>حساب درج السلم: عدد القوائم والنائمة وراحة السلم</h2>
+  <span class="cm-meta"><span class="cm-ava">م</span>2026-01-01 · 6 دقائق تقريبًا</span>
+  <p>حساب السلم من ارتفاع الطابق خطوة بخطوة: عدد القوائم والنوائم وراحة السلم ومساحة السلم في البناء، بمقاسات استرشادية ومثال محلول لسلم 3.20 م مع خرسانة الشاحط وحديده.</p>
+  <span class="cm-btn">قراءة المزيد</span></span>
+</a></div>
+<p class="cm-more-wrap"><button type="button" class="cm-more" data-target=".cm-card" data-step="6" data-scope="#cmCards">المزيد من المشاركات</button></p>
+<section class="cm-catindex">
+<h2 class="cat-title" style="margin-top:30px">فهرس المقالات بالأقسام</h2>
+<h2 class="cat-title" id="cat-1">أدوات</h2><ul class="cm-catlist"><li><a href="subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</a></li><li><a href="calculator/">حساب كمية الحديد والخرسانة في المتر المكعب</a></li><li><a href="finishing-quantities-calculator/">حاسبة كميات التشطيبات: محارة وبلاط ودهان</a></li><li><a href="rebar-per-element-calculator/">حاسبة حديد العنصر الخرساني لمنطوق بند المقايسة</a></li><li><a href="slab-reinforcement-calculator/">حاسبة حديد تسليح البلاطة المصمتة</a></li></ul><h2 class="cat-title" id="cat-2">العقود والإدارة</h2><ul class="cm-catlist"><li><a href="contract-types/">عقد مقطوعية ولا بالقياس؟ إزاي تختار نوع عقد المقاولة</a></li><li><a href="contractor-contract-clauses/">عقد المقاولة: البنود اللي لازم تراجعها قبل التوقيع</a></li><li><a href="project-handover-provisional-final/">الاستلام الابتدائي والنهائي: الفرق والإجراءات ومحضر الاستلام</a></li><li><a href="tender-pricing/">تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع بمثال محسوب</a></li><li><a href="variation-claims/">الأوامر التغييرية ومطالبات التأخير: إزاي توثّق وتقدم مطالبتك</a></li><li><a href="boq-overrun-limits/">نسبة التجاوز في بنود المقايسة: حدود العقد وإزاي تحسبها</a></li></ul><h2 class="cat-title" id="cat-3">الشوب دروينج والتفصيل الإنشائي</h2><ul class="cm-catlist"><li><a href="autocad-structural-layers/">تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة</a></li><li><a href="bar-bending-schedule/">جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن</a></li><li><a href="detailing-columns-beams-autocad/">تفصيل الأعمدة والكمرات في أوتوكاد: المسقط والجدول والقطاعات</a></li><li><a href="rebar-detailing-rules/">قواعد تفصيل حديد التسليح: الغطاء والوصلات والهوكات بمثال محسوب</a></li><li><a href="shop-drawing-mistakes/">أكثر أخطاء الشوب دروينج تكرارًا في المشاريع المصرية وإزاي تتجنبها</a></li><li><a href="shop-drawing-review-checklist/">مراجعة الشوب دروينج قبل الاعتماد: قائمة فحص المكتب الفني</a></li><li><a href="shop-drawing-to-quantities/">من الشوب دروينج للكميات: إزاي اللوحة التنفيذية تتحول لحصر وأرقام</a></li><li><a href="structural-shop-drawing/">إيه هو الشوب دروينج الإنشائي؟ مين بيعمله وإيه محتواه</a></li><li><a href="apartment-finishing-cost-100m-2026/">تكلفة تشطيب شقة 100 متر في 2026: مقايسة بند بند وتوزيع التكلفة</a></li><li><a href="cement-sand-aggregate-rates/">كم شيكارة أسمنت في المتر المكعب خرسانة؟ جدول معدلات الأسمنت والرمل والزلط</a></li><li><a href="finishing-boq-template/">مقايسة تشطيبات جاهزة Excel: النموذج والبنود اللي بتتنسى</a></li><li><a href="foundation-rebar-quantities/">حصر حديد القواعد والسملات واللبشة خطوة بخطوة بمثال محلول</a></li><li><a href="slab-rebar-rates/">حساب كمية الحديد في السقف: العادي والهوردي والفلات بمعدلات ومثال محلول</a></li></ul><h2 class="cat-title" id="cat-4">المباني والتشطيبات</h2><ul class="cm-catlist"><li><a href="brick-quantities/">حساب كمية الطوب والمباني: عدد الطوب في المتر والمونة بمثال محسوب</a></li><li><a href="ceramic-tiles-quantities/">حساب كمية السيراميك والبلاط: الكراتين والمونة والروبة بمثال محسوب</a></li><li><a href="paint-quantities/">حساب كمية الدهانات: اللتر بيغطي كام متر وإزاي تحسب شقة كاملة</a></li><li><a href="plaster-quantities/">حساب كمية المحارة: الأسمنت والرمل لكل متر مربع بمثال شقة كاملة</a></li><li><a href="block-vs-red-brick/">البلوك الأسمنتي ولا الطوب الأحمر؟ مقارنة عملية قبل البناء</a></li></ul><h2 class="cat-title" id="cat-5">الجودة واستلام الموقع</h2><ul class="cm-catlist"><li><a href="building-schedule-timeline/">الجدول الزمني لمبنى سكني: مراحل البناء من الترخيص للتسليم</a></li><li><a href="ready-mix-concrete-receiving/">استلام الخرسانة الجاهزة: الفحوصات والمكعبات وإمتى تقبل أو ترفض</a></li><li><a href="rebar-site-inspection/">استلام حديد التسليح في الموقع: التحقق من القطر بالوزن</a></li><li><a href="concrete-cracks-types/">شروخ الخرسانة: أنواعها وأسبابها وإمتى تكون خطيرة</a></li><li><a href="flood-test-waterproofing/">اختبار الغمر للعزل المائي: الخطوات وامتى ترفض الاستلام</a></li><li><a href="masonry-acceptance-checklist/">استلام أعمال المباني بالطوب: قائمة فحص قبل المحارة</a></li><li><a href="plaster-acceptance-checklist/">استلام المحارة: قائمة فحص قبل الدهان وحساب السمك الزايد</a></li></ul><h2 class="cat-title" id="cat-6">أعمال الموقع والتنفيذ</h2><ul class="cm-catlist"><li><a href="concrete-pouring-mistakes/">أخطاء شائعة في صب الخرسانة: قبل الصب وأثنائه وبعده وإزاي تتجنبها</a></li><li><a href="excavation-backfill-quantities/">حساب كميات الحفر والردم: معامل الانتفاخ والانكماش بمثال محسوب</a></li><li><a href="labor-productivity-rates/">معدلات أداء العمالة: جدول استرشادي واستخدامها في المدة والتسعير</a></li><li><a href="manual-concrete-mix/">نسب خلط الخرسانة يدويًا ومكونات المتر المكعب بمثال محسوب</a></li><li><a href="reading-rebar-drawings/">قراءة لوحات التسليح: رموز الحديد وجداول الأعمدة والكمرات</a></li><li><a href="site-safety-checklist/">السلامة في موقع البناء: فحص يومي في 10 دقائق وقائمة أسبوعية جاهزة</a></li><li><a href="stirrup-length-count/">حساب عدد الكانات وطول قصها ووزنها (كمرة وعمود) بمثال محسوب</a></li><li><a href="concrete-construction-joints/">فواصل الصب في الخرسانة: مكانها الصحيح وشروط تنفيذها</a></li><li><a href="ready-mix-vs-site-mix/">جاهزة ولا خلط موقع؟ مقارنة تكلفة متر الخرسانة</a></li></ul><h2 class="cat-title" id="cat-7">المستخلصات ومتابعة التكاليف</h2><ul class="cm-catlist"><li><a href="current-extract-calculation/">إزاي تحسب المستخلص الجاري خطوة بخطوة: المحتجز والدفعة المقدمة</a></li><li><a href="final-account/">الحساب الختامي للمشروع: إزاي تقفل حساب المقاولة صح</a></li><li><a href="cost-tracking-excel/">متابعة تكاليف المشروع: ملف إكسل بسيط للمقاول الصغير</a></li><li><a href="statement-mistakes/">7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</a></li><li><a href="subcontractor-statement/">المستخلصات الجارية: إزاي تعمل مستخلص مقاول من الباطن صح؟</a></li></ul><h2 class="cat-title" id="cat-8">حصر الكميات والمقايسات</h2><ul class="cm-catlist"><li><a href="electrical-boq/">مقايسة أعمال الكهرباء: الحصر بالنقطة ولا بالمتر؟</a></li><li><a href="formwork-timber/">حساب خشب الشدة الخشبية: العروق واللتزانة والألواح بالمعادلات</a></li><li><a href="waste-ratios/">نسب الهالك في الخامات: الأرقام المتعارف عليها وحساب كمية الطلب</a></li><li><a href="waterproofing-quantities/">حصر العزل المائي والحراري: الأسطح والحمامات والخزانات</a></li><li><a href="boq-types/">الفرق بين مقايسة تقديرية ومقايسة تنفيذية ومقايسة تعاقدية</a></li><li><a href="concrete-price-analysis/">تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</a></li><li><a href="concrete-steel-quantities/">إزاي تحسب كميات الخرسانة والحديد من اللوحات: طريقة حصر عملية</a></li><li><a href="make-boq-from-scratch/">خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</a></li><li><a href="what-is-boq/">إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين</a></li><li><a href="joinery-boq-doors-windows/">مقايسة أعمال النجارة: حصر الأبواب والشبابيك بالعدد والمقاس</a></li><li><a href="plumbing-quantities/">حصر أعمال الصحي: المواسير بالمتر والقطع بالعدد</a></li><li><a href="stair-steps-calculation/">حساب درج السلم: عدد القوائم والنائمة وراحة السلم</a></li></ul><h2 class="cat-title" id="cat-9">المكتب الفني</h2><ul class="cm-catlist"><li><a href="choose-technical-office/">إزاي تختار مكتب فني أو مهندس مقايسات لمشروعك؟ وإمتى تحتاجه</a></li><li><a href="technical-office-role/">دور المكتب الفني في شركة المقاولات: مهام المدير الفني خطوة بخطوة</a></li></ul>
+</section>
+</main></div><aside class="cm-sidebar">
+  <div class="cm-widget cm-follow">
+    <a class="cm-follow-btn wa" href="https://wa.me/201069609878" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg> واتساب</a>
+    <a class="cm-follow-btn tg" href="https://t.me/technical_office_ar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg> تيليجرام</a>
+  </div>
+  <a class="cm-widget cm-feat" href="../articles/subcontractor-statement-excel/">
+    <img src="../assets/cover/site.webp" alt="نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات" width="720" height="405" loading="lazy">
+    <div class="cm-feat-b"><span>أدوات</span><h3>نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</h3></div>
+  </a>
+  <div class="cm-widget">
+    <h3 class="cm-w-title">مقالات مختارة</h3>
+    <ol class="cm-pop"><li><a href="../articles/concrete-price-analysis/">تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</a></li><li><a href="../articles/make-boq-from-scratch/">خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</a></li><li><a href="../articles/statement-mistakes/">7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</a></li><li><a href="../articles/what-is-boq/">إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين</a></li><li><a href="../articles/plaster-acceptance-checklist/">استلام المحارة: قائمة فحص قبل الدهان وحساب السمك الزايد</a></li></ol>
+  </div>
+  <div class="cm-widget cm-tabs">
+    <div class="cm-tabbtns" role="tablist">
+      <button type="button" data-tab="latest" aria-selected="true" role="tab">آخر المقالات</button>
+      <button type="button" data-tab="picks" aria-selected="false" role="tab">مقالات مختارة</button>
+    </div>
+    <div class="cm-tabpanel on" data-panel="latest"><ol class="cm-pop"><li><a href="../articles/subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</a></li><li><a href="../articles/contract-types/">عقد مقطوعية ولا بالقياس؟ إزاي تختار نوع عقد المقاولة</a></li><li><a href="../articles/autocad-structural-layers/">تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة</a></li><li><a href="../articles/bar-bending-schedule/">جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن</a></li></ol></div>
+    <div class="cm-tabpanel" data-panel="picks"><ol class="cm-pop"><li><a href="../articles/concrete-price-analysis/">تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</a></li><li><a href="../articles/make-boq-from-scratch/">خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</a></li><li><a href="../articles/statement-mistakes/">7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</a></li><li><a href="../articles/what-is-boq/">إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين</a></li></ol></div>
+  </div>
+  <div class="cm-widget">
+    <h3 class="cm-w-title">الأقسام</h3>
+    <ul class="cm-cats"><li><a href="../articles/#cat-1">أدوات</a></li><li><a href="../articles/#cat-2">العقود والإدارة</a></li><li><a href="../articles/#cat-3">الشوب دروينج والتفصيل الإنشائي</a></li><li><a href="../articles/#cat-4">المباني والتشطيبات</a></li><li><a href="../articles/#cat-5">الجودة واستلام الموقع</a></li><li><a href="../articles/#cat-6">أعمال الموقع والتنفيذ</a></li><li><a href="../articles/#cat-7">المستخلصات ومتابعة التكاليف</a></li><li><a href="../articles/#cat-8">حصر الكميات والمقايسات</a></li><li><a href="../articles/#cat-9">المكتب الفني</a></li></ul>
+  </div>
+  <div class="cm-widget cm-about">
+    <img src="../assets/icon-192.png" alt="المكتب الفني بالعربي" width="52" height="52" loading="lazy">
+    <p>موقع عملي للمكتب الفني والمقاول: حاسبات كميات وتشطيبات، أسعار مواد بمصدر وتاريخ، ومقالات من الشغل اليومي. م. محمود صابر، مهندس مدني ومدير مكتب فني.</p>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+      <a href="../contact/" aria-label="راسلنا"><svg viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.6L19.8 6H4.2Z"/></svg></a>
+    </div>
+  </div>
+</aside></div>
+<footer class="cm-footer">
+  <div class="cm-footer-in">
+    <div>
+      <div class="cm-footer-brand">
+        <img src="../assets/icon-192.png" alt="" width="40" height="40" loading="lazy">
+        <div><strong>المكتب الفني بالعربي</strong><span>م. محمود صابر · مدير مكتب فني</span></div>
+      </div>
+      <p>حاسبات كميات وتشطيبات ومستخلصات مجانية، وأسعار حديد وأسمنت بمصدر وتاريخ كل رقم، ومقالات عملية في أعمال المكتب الفني من م. محمود صابر.</p>
+    </div>
+    <div>
+      <h3>أقسام الموقع</h3>
+      <ul><li><a href="../articles/">المقالات</a></li><li><a href="../tools/">الحاسبات والأدوات</a></li><li><a href="../prices/">أسعار المواد</a></li><li><a href="../services/">الخدمات</a></li><li><a href="../about/">عن المهندس</a></li></ul>
+    </div>
+    <div>
+      <h3>تواصل</h3>
+      <ul>
+        <li><a href="https://wa.me/201069609878" target="_blank" rel="noopener">واتساب: 01069609878</a></li>
+        <li><a href="https://t.me/technical_office_ar" target="_blank" rel="noopener">قناة تيليجرام</a></li>
+        <li><a href="../contact/">صفحة التواصل</a></li>
+        <li><a href="../quote/">اطلب مقايسة</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cm-footer-bottom">
+    <div>
       <a href="../">الرئيسية</a>
+      <a href="../articles/">المقالات</a>
       <a href="../tools/">الحاسبات</a>
       <a href="../prices/">الأسعار</a>
-      <a href="../articles/">المقالات</a>
       <a href="../services/">الخدمات</a>
-      <a href="../about/">عن المهندس</a>
-      <a href="../contact/" class="site-nav-cta">تواصل</a>
+      <a href="../site-index/">فهرس الموقع</a>
+      <a href="../privacy/">سياسة الخصوصية</a>
+      <a href="../terms/">اتفاقية الاستخدام</a>
+      <a href="../contact/">راسلنا</a>
     </div>
-  </nav>
-  <main class="article-wrap">
-    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../">الرئيسية</a> <span>/</span> <span>المقالات</span></nav>
-    <header class="art-header">
-      <h1>مقالات هندسية</h1>
-      <p class="art-intro">مقالات عملية في المقايسات وجداول الكميات والمستخلصات وعمل المكتب الفني، مكتوبة من الشغل اليومي الفعلي في شركات المقاولات.</p>
-    </header>
-    <h2 class="cat-title" style="margin:34px 0 8px">حصر الكميات والمقايسات</h2>
-<div class="cards">
-<a class="card" href="what-is-boq/">
-        <span class="card-num">1</span>
-        <h2>إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين</h2>
-        <p>إيه هو الـBOQ؟ شرح جدول الكميات والمقايسة للمبتدئين: التعريف والمكونات ومثال عملي، ومين يستخدمه في مشروع المقاولات.</p>
-        <span class="card-kw">جدول كميات BOQ</span>
-      </a>
-<a class="card" href="make-boq-from-scratch/">
-        <span class="card-num">2</span>
-        <h2>خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</h2>
-        <p>خطوات عمل مقايسة لمشروع مبنى سكني من الصفر: حصر الكميات ووصف البنود والتسعير وإضافة النسب خطوة بخطوة.</p>
-        <span class="card-kw">عمل مقايسة مباني</span>
-      </a>
-<a class="card" href="boq-types/">
-        <span class="card-num">3</span>
-        <h2>الفرق بين مقايسة تقديرية ومقايسة تنفيذية ومقايسة تعاقدية</h2>
-        <p>الفرق بين المقايسة التقديرية والتنفيذية والتعاقدية: تعريف كل نوع ومتى يُستخدم، وأخطاء شائعة في الخلط بينهم.</p>
-        <span class="card-kw">أنواع المقايسات</span>
-      </a>
-<a class="card" href="concrete-steel-quantities/">
-        <span class="card-num">4</span>
-        <h2>إزاي تحسب كميات الخرسانة والحديد من اللوحات: طريقة حصر عملية</h2>
-        <p>طريقة حصر كميات الخرسانة والحديد من اللوحات الإنشائية خطوة بخطوة، مع مثال محلول وجداول مراجعة عملية.</p>
-        <span class="card-kw">حصر كميات الخرسانة والحديد</span>
-      </a>
-<a class="card" href="concrete-price-analysis/">
-        <span class="card-num">5</span>
-        <h2>تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</h2>
-        <p>تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة من الخامات والعمالة والمعدات والربح.</p>
-        <span class="card-kw">تحليل أسعار الخرسانة المسلحة</span>
-      </a>
-<a class="card" href="waterproofing-quantities/">
-        <span class="card-num">6</span>
-        <h2>حصر أعمال العزل المائي والحراري: كميات الأسطح والحمامات والخزانات</h2>
-        <p>حصر كميات العزل بند بند: مسطح الأسطح مع الوزرات، أرضيات وحوائط الحمامات، الخزانات، ومعامل التراكب للرولات بمثال محسوب.</p>
-        <span class="card-kw">حصر العزل المائي</span>
-      </a>
-<a class="card" href="waste-ratios/">
-        <span class="card-num">7</span>
-        <h2>نسب الهالك في الخامات: الأرقام المتعارف عليها وإزاي تحسب كمية الطلب</h2>
-        <p>نسب الهالك في الخرسانة والمباني والمحارة والسيراميك والدهانات: جدول بالنسب المتعارف عليها استرشاديًا ومعادلة كمية الطلب بمثال محسوب.</p>
-        <span class="card-kw">نسبة الهالك</span>
-      </a>
-<a class="card" href="formwork-timber/">
-        <span class="card-num">8</span>
-        <h2>حساب كمية الخشب في الشدة الخشبية للسقف بالمعادلات</h2>
-        <p>معادلات تقريبية لحساب القوائم والعروق واللتزانة وألواح التطبيق في شدة السقف، وجدول تحويل المتر المكعب لعدد القطع، بمثال محسوب.</p>
-        <span class="card-kw">الشدة الخشبية</span>
-      </a>
-<a class="card" href="joinery-boq-doors-windows/">
-        <span class="card-num">9</span>
-        <h2>مقايسة أعمال النجارة: حصر الأبواب والشبابيك بالعدد والمقاس</h2>
-        <p>إزاي تعمل مقايسة أعمال النجارة: جدول الأبواب والشبابيك بالكود والمقاس والعدد، الإكسسوار والدهان، ومثال محسوب لشقة 6 أبواب و4 شبابيك.</p>
-        <span class="card-kw">مقايسة أعمال النجارة</span>
-      </a>
-</div>
-<a class="card" href="electrical-boq/">
-        <span class="card-num">10</span>
-        <h2>مقايسة أعمال الكهرباء: الحصر بالنقطة ولا بالمتر؟</h2>
-        <p>الفرق بين الحصر بالنقطة وبالمتر ومثال محسوب لشقة 120 متر وقائمة مراجعة قبل التسعير.</p>
-        <span class="card-kw">مقايسة الكهرباء</span>
-      </a>
-<a class="card" href="plumbing-quantities/">
-        <span class="card-num">11</span>
-        <h2>حصر أعمال الصحي: المواسير بالمتر والقطع بالعدد</h2>
-        <p>حصر أعمال الصحي خطوة بخطوة: المواسير بالمتر الطولي والأدوات بالعدد، وجدول بنود المقايسة، ومثال محسوب لمبنى 8 شقق.</p>
-        <span class="card-kw">حصر أعمال الصحي</span>
-      </a>
-<a class="card" href="stair-steps-calculation/">
-        <span class="card-num">12</span>
-        <h2>حساب درج السلم: عدد القوائم والنائمة وراحة السلم</h2>
-        <p>طريقة حساب درج السلم من ارتفاع الطابق: عدد القوائم والنوائم وراحة السلم، بمثال محلول لسلم 3.20 م وكمية خرسانة الشاحط وحديده.</p>
-        <span class="card-kw">حساب درج السلم</span>
-      </a>
-<h2 class="cat-title" style="margin:34px 0 8px">المكتب الفني</h2>
-<div class="cards">
-<a class="card" href="technical-office-role/">
-        <span class="card-num">13</span>
-        <h2>دور المكتب الفني في شركة المقاولات: مهام المدير الفني خطوة بخطوة</h2>
-        <p>دور المكتب الفني في شركة المقاولات: مهام المدير الفني قبل التنفيذ وأثنائه وعند التسليم، والمهارات المطلوبة.</p>
-        <span class="card-kw">مهام المكتب الفني</span>
-      </a>
-<a class="card" href="choose-technical-office/">
-        <span class="card-num">14</span>
-        <h2>إزاي تختار مكتب فني أو مهندس مقايسات لمشروعك؟ وإمتى تحتاجه</h2>
-        <p>إزاي تختار مكتب فني أو مهندس مقايسات لمشروعك؟ إمتى تحتاجه، وأسئلة قبل التعاقد، وعلامات الاطمئنان والحذر.</p>
-        <span class="card-kw">مكتب فني مقاولات</span>
-      </a>
-</div>
-<h2 class="cat-title" style="margin:34px 0 8px">الجودة واستلام الموقع</h2>
-<div class="cards">
-<a class="card" href="ready-mix-concrete-receiving/">
-        <span class="card-num">15</span>
-        <h2>استلام الخرسانة الجاهزة في الموقع: الفحوصات والمكعبات وإمتى تقبل أو ترفض</h2>
-        <p>خطوات استلام الخرسانة الجاهزة قبل الصب: اختبار الهبوط، أخذ المكعبات، مراجعة إذن التوريد، وإمتى تقبل العربية أو ترفضها.</p>
-        <span class="card-kw">استلام الخرسانة الجاهزة</span>
-      </a>
-<a class="card" href="rebar-site-inspection/">
-        <span class="card-num">16</span>
-        <h2>استلام حديد التسليح في الموقع: التحقق من القطر بالوزن</h2>
-        <p>معادلة وزن المتر الطولي وجدول الأوزان النظرية لكل قطر، وإزاي تكشف الحديد الناقص وزن بالميزان عند الاستلام.</p>
-        <span class="card-kw">استلام حديد التسليح</span>
-      </a>
-<a class="card" href="building-schedule-timeline/">
-        <span class="card-num">17</span>
-        <h2>الجدول الزمني لتنفيذ مبنى سكني: مراحل البناء من الترخيص للتسليم</h2>
-        <p>مراحل تنفيذ مبنى سكني بالترتيب مع المدة الاسترشادية لكل مرحلة، ومثال جدول زمني مدمج ونصايح ضغط المدة بدون خسارة جودة.</p>
-        <span class="card-kw">الجدول الزمني للبناء</span>
-      </a>
-<a class="card" href="concrete-cracks-types/">
-        <span class="card-num">18</span>
-        <h2>شروخ الخرسانة: أنواعها وأسبابها وإمتى تكون خطيرة</h2>
-        <p>شروخ الخرسانة: إزاي تفرق بين الشرخ السطحي والإنشائي، أسباب كل نوع، طريقة قياس العرض والمراقبة، ومثال محسوب لشرخ 12 متر في بلاطة.</p>
-        <span class="card-kw">شروخ الخرسانة</span>
-      </a>
-<a class="card" href="plaster-acceptance-checklist/">
-        <span class="card-num">19</span>
-        <h2>استلام المحارة: قائمة فحص قبل الدهان وحساب السمك الزايد</h2>
-        <p>قائمة استلام أعمال المحارة بالقدة والميزان: الاستواء والسمك والزوايا والمعالجة، ومثال محسوب لتكلفة السمك الزايد على 300 متر مربع.</p>
-        <span class="card-kw">استلام المحارة</span>
-      </a>
-<a class="card" href="masonry-acceptance-checklist/">
-        <span class="card-num">20</span>
-        <h2>استلام أعمال المباني بالطوب: قائمة فحص قبل المحارة</h2>
-        <p>قائمة استلام المباني بالطوب المفرغ: التربيعة والشرب والعراموس والفتحات ووزن المباني تحت الكمرات، ومثال محسوب لعدد الطوب والمونة لغرفة 4×3.5 متر.</p>
-        <span class="card-kw">استلام المباني</span>
-      </a>
-</div>
-<a class="card" href="flood-test-waterproofing/">
-        <span class="card-num">21</span>
-        <h2>اختبار الغمر للعزل المائي: الخطوات وامتى ترفض الاستلام</h2>
-        <p>اختبار الغمر قبل البلاط: شروطه وخطواته ومدته، ومثال محسوب لحمام 3.74 م²، وعلامات القبول وأخطاء بتخلي الاختبار بلا قيمة.</p>
-        <span class="card-kw">اختبار الغمر للعزل المائي</span>
-      </a>
-<h2 class="cat-title" style="margin:34px 0 8px">العقود والإدارة</h2>
-<div class="cards">
-<a class="card" href="contractor-contract-clauses/">
-        <span class="card-num">22</span>
-        <h2>عقد المقاولة: البنود اللي لازم تراجعها قبل التوقيع</h2>
-        <p>الدفعة المقدمة، التأمينات، الشرط الجزائي، المستخلصات ونسب الحجز، بند تسوية الأسعار، والأوامر التغييرية — بنقاط فحص عملية.</p>
-        <span class="card-kw">عقد مقاولة</span>
-      </a>
-<a class="card" href="tender-pricing/">
-        <span class="card-num">23</span>
-        <h2>تسعير العطاءات والمناقصات: من جدول الكميات لسعر البيع</h2>
-        <p>إزاي تسعّر عطاء خطوة بخطوة: التكلفة المباشرة، المصاريف العمومية، المخاطر، وهامش الربح — بمثال رقمي كامل.</p>
-        <span class="card-kw">تسعير العطاءات</span>
-      </a>
-<a class="card" href="project-handover-provisional-final/">
-        <span class="card-num">24</span>
-        <h2>الاستلام الابتدائي والنهائي للمشروع: الفرق والإجراءات</h2>
-        <p>الفرق بين الاستلام الابتدائي والنهائي: إجراءات كل خطوة، قائمة الملاحظات، فترة الصيانة، والإفراج عن التأمينات، وعناصر المحضر الصحيح.</p>
-        <span class="card-kw">استلام المشاريع</span>
-      </a>
-<a class="card" href="variation-claims/">
-        <span class="card-num">25</span>
-        <h2>الأوامر التغييرية ومطالبات التأخير: إزاي توثّق وتقدم مطالبتك</h2>
-        <p>قاعدة الأمر المكتوب، تسعير الأعمال الإضافية، توثيق يوميات الموقع، وخطوات تقديم مطالبة مدة أو تكلفة بشكل يحمي حقك.</p>
-        <span class="card-kw">الأوامر التغييرية والمطالبات</span>
-      </a>
-<a class="card" href="contract-types/">
-        <span class="card-num">26</span>
-        <h2>عقد مقطوعية ولا بالقياس؟ إزاي تختار نوع عقد المقاولة</h2>
-        <p>أنواع عقود المقاولات: مقطوعية وبالقياس وتكلفة زائد أتعاب. مين بيستحمل مخاطرة الكميات والأسعار، ومثال محسوب لنفس المشروع بثلاثة عقود، وقائمة قبل التوقيع.</p>
-        <span class="card-kw">أنواع عقود المقاولات</span>
-      </a>
-<a class="card" href="boq-overrun-limits/">
-        <span class="card-num">27</span>
-        <h2>نسبة التجاوز في بنود المقايسة: حدود العقد وإزاي تحسبها</h2>
-        <p>إيه معنى تجاوز الكميات عن المقايسة، والنسب الشائعة في العقود، وإزاي تسعّر الزيادة وتوثقها قبل المستخلص، ومثال محسوب لبند خرسانة تجاوز 13%.</p>
-        <span class="card-kw">تجاوز الكميات</span>
-      </a>
-</div>
-<h2 class="cat-title" style="margin:34px 0 8px">المستخلصات ومتابعة التكاليف</h2>
-<div class="cards">
-<a class="card" href="subcontractor-statement/">
-        <span class="card-num">28</span>
-        <h2>المستخلصات الجارية: إزاي تعمل مستخلص مقاول من الباطن صح؟</h2>
-        <p>إزاي تعمل مستخلص مقاول من الباطن صح: المستندات المطلوبة وخطوات الإعداد والخصومات ومراجعة ما قبل الإرسال.</p>
-        <span class="card-kw">مستخلص مقاول</span>
-      </a>
-<a class="card" href="statement-mistakes/">
-        <span class="card-num">29</span>
-        <h2>7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</h2>
-        <p>7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس، وطريقة تجنبها بقائمة مراجعة بسيطة قبل إرسال أي مستخلص.</p>
-        <span class="card-kw">أخطاء المستخلصات</span>
-      </a>
-<a class="card" href="cost-tracking-excel/">
-        <span class="card-num">30</span>
-        <h2>متابعة تكاليف المشروع: ملف إكسل بسيط للمقاول الصغير</h2>
-        <p>متابعة تكاليف المشروع بملف إكسل بسيط للمقاول الصغير: أوراق الميزانية والمصروفات والملخص والمعادلات الأساسية.</p>
-        <span class="card-kw">ملف إكسل متابعة تكاليف مشروع</span>
-      </a>
-<a class="card" href="final-account/">
-        <span class="card-num">31</span>
-        <h2>الحساب الختامي للمشروع: إزاي تقفل حساب المقاولة صح</h2>
-        <p>الحساب الختامي للمشروع خطوة بخطوة: الفرق بينه وبين المستخلص الختامي، ومكوناته، ومثال محسوب بالأرقام، وقائمة مراجعة قبل التوقيع.</p>
-        <span class="card-kw">الحساب الختامي للمشروع</span>
-      </a>
-<a class="card" href="current-extract-calculation/">
-        <span class="card-num">32</span>
-        <h2>إزاي تحسب المستخلص الجاري خطوة بخطوة</h2>
-        <p>حساب المستخلص الجاري من التراكمي والسابق: المحتجز واسترداد الدفعة المقدمة والخامات بالموقع والضرائب، بمثال رقمي كامل.</p>
-        <span class="card-kw">المستخلص الجاري</span>
-      </a>
-
-</div>
-<h2 class="cat-title" style="margin:34px 0 8px">المباني والتشطيبات</h2>
-<div class="cards">
-<a class="card" href="brick-quantities/">
-        <span class="card-num">33</span>
-        <h2>حساب كمية الطوب والمباني: عدد الطوب في المتر والمونة بمثال محسوب</h2>
-        <p>عدد الطوب في المتر المربع والمكعب للطوب الأحمر والبلوك، وكمية مونة البناء، بمثال محسوب خطوة بخطوة.</p>
-        <span class="card-kw">حساب كمية الطوب</span>
-      </a>
-<a class="card" href="plaster-quantities/">
-        <span class="card-num">34</span>
-        <h2>حساب كمية المحارة: الأسمنت والرمل لكل متر مربع بمثال شقة كاملة</h2>
-        <p>معادلة مونة المحارة لكل متر مربع وجدول نسب الخلط، ومثال محسوب لشقة 100 متر، مع قائمة استلام المحارة.</p>
-        <span class="card-kw">حساب المحارة</span>
-      </a>
-<a class="card" href="paint-quantities/">
-        <span class="card-num">35</span>
-        <h2>حساب كمية الدهانات: اللتر بيغطي كام متر وإزاي تحسب شقة كاملة</h2>
-        <p>معدل تغطية لتر الدهان والسيلر والمعجون، ومثال محسوب لغرفة وشقة، وأخطاء شائعة في حساب الدهانات.</p>
-        <span class="card-kw">حساب الدهانات</span>
-      </a>
-<a class="card" href="ceramic-tiles-quantities/">
-        <span class="card-num">36</span>
-        <h2>حساب كمية السيراميك والبلاط: عدد الكراتين والمونة والروبة بمثال محسوب</h2>
-        <p>عدد البلاطات في المتر لكل مقاس، وتحويل المساحة لكراتين مع الهالك، وحساب مونة الفرشة والغراء والروبة.</p>
-        <span class="card-kw">حساب السيراميك</span>
-      </a>
-<a class="card" href="block-vs-red-brick/">
-        <span class="card-num">37</span>
-        <h2>البلوك الأسمنتي ولا الطوب الأحمر؟ مقارنة عملية قبل البناء</h2>
-        <p>مقارنة عملية بين الطوب الأحمر المفرغ والبلوك الأسمنتي: عدد الوحدات ووزن الحيطة والمونة وسرعة التنفيذ، ومثال محسوب لحيطة 9 متر مربع وطريقة حساب التكلفة.</p>
-        <span class="card-kw">البلوك الأسمنتي والطوب الأحمر</span>
-      </a>
-</div>
-<h2 class="cat-title" style="margin:34px 0 8px">أعمال الموقع والتنفيذ</h2>
-<div class="cards">
-<a class="card" href="excavation-backfill-quantities/">
-        <span class="card-num">38</span>
-        <h2>حساب كميات الحفر والردم: معامل الانتفاخ والانكماش بمثال قواعد محسوب</h2>
-        <p>حجم حفر القواعد مع الجانبيات والتكسيح، ومعامل الانتفاخ في النقل والانكماش في الردم، بمثال محسوب.</p>
-        <span class="card-kw">حساب الحفر والردم</span>
-      </a>
-<a class="card" href="manual-concrete-mix/">
-        <span class="card-num">39</span>
-        <h2>نسب خلط الخرسانة يدويًا: 1:2:4 و1:3:6 ومكونات المتر المكعب</h2>
-        <p>نسب الخلط الحجمية الشائعة، ومكونات المتر المكعب من أسمنت ورمل وسن، والقياس بالعلب، وإمتى تطلب جاهز.</p>
-        <span class="card-kw">نسب خلط الخرسانة</span>
-      </a>
-<a class="card" href="concrete-pouring-mistakes/">
-        <span class="card-num">40</span>
-        <h2>أخطاء شائعة في صب الخرسانة: قبل الصب وأثنائه وبعده وإزاي تتجنبها</h2>
-        <p>أخطاء الصب مرتبة زمنيًا مع علاج العيوب الشائعة وقائمة فحص يوم الصب القابلة للطباعة.</p>
-        <span class="card-kw">أخطاء صب الخرسانة</span>
-      </a>
-<a class="card" href="reading-rebar-drawings/">
-        <span class="card-num">41</span>
-        <h2>قراءة لوحات التسليح: رموز الحديد وجداول الأعمدة والكمرات للمبتدئين</h2>
-        <p>رموز القطر والكانات والفرش والغطاء، وقراءة جدول الأعمدة ولوحة الأسقف خطوة بخطوة.</p>
-        <span class="card-kw">قراءة لوحات التسليح</span>
-      </a>
-<a class="card" href="stirrup-length-count/">
-        <span class="card-num">42</span>
-        <h2>حساب عدد الكانات وطول قصها ووزنها بمثال محسوب</h2>
-        <p>طول قص الكانة من المحيط الداخلي والهوكين، والعدد بالمسافات ومناطق التكثيف مع كانة البداية، والوزن بمعادلة ق²/162.</p>
-        <span class="card-kw">حساب الكانات</span>
-      </a>
-<a class="card" href="labor-productivity-rates/">
-        <span class="card-num">43</span>
-        <h2>معدلات أداء العمالة في الموقع: جدول استرشادي وإزاي تستخدمها في المدة والتسعير</h2>
-        <p>معدلات أداء استرشادية للبنود الرئيسية، ومعادلة تحويلها لمدة تنفيذ وتكلفة عمالة للوحدة.</p>
-        <span class="card-kw">معدلات الأداء</span>
-      </a>
-<a class="card" href="site-safety-checklist/">
-        <span class="card-num">44</span>
-        <h2>السلامة في موقع البناء: فحص يومي في 10 دقائق وقائمة أسبوعية جاهزة</h2>
-        <p>قائمتا فحص يومية وأسبوعية للموقع: السقالات والحواف والكهرباء والمعدات والحفر والوقاية الشخصية.</p>
-        <span class="card-kw">سلامة الموقع</span>
-      </a>
-<a class="card" href="concrete-construction-joints/">
-        <span class="card-num">45</span>
-        <h2>فواصل الصب في الخرسانة: مكانها الصحيح وشروط تنفيذها</h2>
-        <p>فواصل الصب في الخرسانة: أنواعها، إزاي تحدد مكانها، شروط تنفيذها ومعالجتها، ومثال محسوب لسقف 120 م³ يحدد عدد الفواصل وطولها.</p>
-        <span class="card-kw">فواصل الصب في الخرسانة</span>
-      </a>
-<a class="card" href="ready-mix-vs-site-mix/">
-        <span class="card-num">46</span>
-        <h2>جاهزة ولا خلط موقع؟ مقارنة تكلفة متر الخرسانة</h2>
-        <p>مقارنة عملية بين الخرسانة الجاهزة والخلط الموقع: تكلفة المتر المكعب بالهالك والمضخة والعمالة والوقت، ومثال محسوب لـ100 متر مكعب، وإمتى تختار كل طريقة.</p>
-        <span class="card-kw">تكلفة متر الخرسانة</span>
-      </a>
-</div>
-<h2 class="cat-title" style="margin:34px 0 8px">الشوب دروينج والتفصيل الإنشائي</h2>
-<div class="cards">
-<a class="card" href="structural-shop-drawing/">
-        <span class="card-num">47</span>
-        <h2>إيه هو الشوب دروينج الإنشائي؟ مين بيعمله وإيه محتواه</h2>
-        <p>تعريف الشوب دروينج الإنشائي والفرق بينه وبين لوحة التصميم، ومين بيعده ومين بيعتمده، ومحتوى اللوحة السليمة.</p>
-        <span class="card-kw">الشوب دروينج الإنشائي</span>
-      </a>
-<a class="card" href="shop-drawing-review-checklist/">
-        <span class="card-num">48</span>
-        <h2>قائمة مراجعة الشوب دروينج قبل الاعتماد</h2>
-        <p>قائمة فحص المكتب الفني الكاملة: هوية اللوحة والمراجعة، التطابق مع التصميم والمعماري، التفريد، وقابلية التنفيذ.</p>
-        <span class="card-kw">مراجعة الشوب دروينج</span>
-      </a>
-<a class="card" href="rebar-detailing-rules/">
-        <span class="card-num">49</span>
-        <h2>قواعد تفصيل حديد التسليح: الغطاء والوصلات والهوكات</h2>
-        <p>قواعد التفصيل المتعارف عليها في مصر: الغطاء الخرساني لكل عنصر، طول الوصلة 60Ø، هوكات 135 درجة، بمثال محسوب.</p>
-        <span class="card-kw">تفصيل حديد التسليح</span>
-      </a>
-<a class="card" href="bar-bending-schedule/">
-        <span class="card-num">50</span>
-        <h2>جدول تفريد الحديد (BBS) خطوة بخطوة</h2>
-        <p>من اللوحة لطول القص والوزن: أعمدة الجدول، خطوات التفريد، معادلة الوزن ق²/162، ومثال محسوب لكانة عمود.</p>
-        <span class="card-kw">جدول تفريد الحديد</span>
-      </a>
-<a class="card" href="autocad-structural-layers/">
-        <span class="card-num">51</span>
-        <h2>تنظيم لوحات أوتوكاد الإنشائية: الطبقات والقوالب</h2>
-        <p>تسمية الطبقات بالتخصص، سماكات الخطوط، البلوكات القياسية وقالب DWT موحد، وإعدادات الطباعة CTB.</p>
-        <span class="card-kw">طبقات أوتوكاد</span>
-      </a>
-<a class="card" href="detailing-columns-beams-autocad/">
-        <span class="card-num">52</span>
-        <h2>تفصيل الأعمدة والكمرات في أوتوكاد خطوة بخطوة</h2>
-        <p>مسقط التقعيد وجدول الأعمدة وقطاع العمود، مسقط الكمرات والقطاع الطولي والعرضي، والأخطاء الشائعة.</p>
-        <span class="card-kw">تفصيل أعمدة وكمرات</span>
-      </a>
-<a class="card" href="shop-drawing-mistakes/">
-        <span class="card-num">53</span>
-        <h2>أكثر أخطاء الشوب دروينج تكرارًا وإزاي تتجنبها</h2>
-        <p>تعارض المعماري والإنشائي، اختلاف المسقط عن الجداول، أخطاء التفريد والوصلات، والأبعاد والمناسيب — وعلاج كل خطأ.</p>
-        <span class="card-kw">أخطاء الشوب دروينج</span>
-      </a>
-<a class="card" href="shop-drawing-to-quantities/">
-        <span class="card-num">54</span>
-        <h2>من الشوب دروينج للكميات: اللوحة تتحول لحصر</h2>
-        <p>ليه الحصر يتم من اللوحات المعتمدة، وإزاي تُحسب الخرسانة والحديد والشدة من اللوحة وجدول التفريد، بمثال رقمي.</p>
-        <span class="card-kw">حصر من اللوحات</span>
-      </a>
-<a class="card" href="slab-rebar-rates/">
-        <span class="card-num">55</span>
-        <h2>حساب كمية الحديد في السقف: العادي والهوردي والفلات بمعدلات ومثال محلول</h2>
-        <p>معدلات حديد الأسقف بالكيلوجرام لكل متر مربع للسقف العادي والهوردي والفلات سلاب، مع مثال محلول لسقف 200 متر وأخطاء التقدير الشائعة.</p>
-        <span class="card-kw">حساب كمية الحديد في السقف</span>
-      </a>
-<a class="card" href="cement-sand-aggregate-rates/">
-        <span class="card-num">56</span>
-        <h2>كم شيكارة أسمنت في المتر المكعب خرسانة؟ جدول معدلات الأسمنت والرمل والزلط</h2>
-        <p>جدول معدلات استهلاك الأسمنت والرمل والزلط لكل متر مكعب خرسانة بثلاث رتب، ومعدلات المباني والمحارة بالمتر المربع، ومثال محلول لـ300 متر مكعب، مع حاسبة الخرسانة والحديد والبلوك.</p>
-        <span class="card-kw">كمية الأسمنت والرمل والزلط</span>
-      </a>
-<a class="card" href="apartment-finishing-cost-100m-2026/">
-        <span class="card-num">57</span>
-        <h2>تكلفة تشطيب شقة 100 متر في 2026: مقايسة بند بند وتوزيع التكلفة</h2>
-        <p>توزيع تكلفة تشطيب شقة 100 متر على البنود في 2026، مقايسة مثال بند بند بالكميات، البنود اللي بتتنسى، والاحتياطي، مع حاسبة تكلفة التشطيب بأسعارك.</p>
-        <span class="card-kw">تكلفة تشطيب شقة 100 متر 2026</span>
-      </a>
-<a class="card" href="foundation-rebar-quantities/">
-        <span class="card-num">58</span>
-        <h2>حصر حديد القواعد والسملات واللبشة خطوة بخطوة بمثال محلول</h2>
-        <p>طريقة حصر حديد الأساسات: القاعدة المنفصلة من جدول الأسياخ، السملات والوصلات والكانات، اللبشة بالمسطح والشبكتين، مع مثال محلول لكل نوع وأخطاء الحصر الشائعة.</p>
-        <span class="card-kw">حصر حديد القواعد والسملات واللبشة</span>
-      </a>
-<a class="card" href="finishing-boq-template/">
-        <span class="card-num">59</span>
-        <h2>مقايسة تشطيبات جاهزة Excel: النموذج والبنود اللي بتتنسى</h2>
-        <p>نموذج مقايسة تشطيبات جاهز للتحميل، مقسوم على بنود التشطيبات كاملة بالوحدات، مع البنود اللي بتتنسى دايمًا، وطريقة حساب كل بند، والاحتياطي.</p>
-        <span class="card-kw">مقايسة تشطيبات جاهزة excel</span>
-      </a>
-</div>
-<h2 class="cat-title" style="margin:34px 0 8px">أدوات</h2>
-<div class="cards">
-<a class="card" href="../tools/concrete-price-calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة سعر متر الخرسانة جاهزة أو خلط موقع</h2>
-        <p>تكلفة متر الخرسانة بالطريقتين مع الهالك وسعر بيع استرشادي بعد الإداري والربح.</p>
-        <span class="card-kw">سعر الخرسانة</span>
-      </a>
-<a class="card" href="../tools/excavation-calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة الحفر والردم والإحلال</h2>
-        <p>حجم الحفر والردم والإحلال مع الانتفاخ والدمك وعدد النقالات.</p>
-        <span class="card-kw">حفر وردم</span>
-      </a>
-<a class="card" href="../tools/waterproofing-calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة العزل المائي للأسطح</h2>
-        <p>صافي المساحة بعد الفتحات والوزرات وكمية اللفائش بعد التراكب والهالك وعدد اللفات.</p>
-        <span class="card-kw">عزل أسطح</span>
-      </a>
-<a class="card" href="calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة كميات مجانية: خرسانة وحديد وبلوك</h2>
-        <p>أداة أونلاين تحسب كمية الخرسانة ووزن الحديد وعدد البلوك مع عرض المعادلات والافتراضات.</p>
-        <span class="card-kw">حاسبة كميات</span>
-      </a>
-<a class="card" href="../tools/">
-        <span class="card-num">+</span>
-        <h2>كل الحاسبات الهندسية في مكان واحد</h2>
-        <p>صفحة تجمع الحاسبات الأربع: الخرسانة والحديد والبلوك، تسليح البلاطات، التشطيبات، والمستخلص.</p>
-        <span class="card-kw">الحاسبات</span>
-      </a>
-<a class="card" href="slab-reinforcement-calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة حديد تسليح البلاطة المصمتة</h2>
-        <p>وزن الشبكة السفلية والعلوية بالكيلو والطن من الأبعاد وقطر الأسياخ والتباعد.</p>
-        <span class="card-kw">حاسبة حديد</span>
-      </a>
-<a class="card" href="finishing-quantities-calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة كميات المحارة والبلاط والدهان</h2>
-        <p>مساحة المحارة وعدد البلاط والكراتين وكمية الدهان من أبعاد الغرفة.</p>
-        <span class="card-kw">حاسبة تشطيبات</span>
-      </a>
-<a class="card" href="rebar-per-element-calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة حديد العنصر الخرساني لمنطوق بند المقايسة</h2>
-        <p>وزن الحديد ومعدله كجم/م³ لقاعدة أو عمود أو كمرة أو بلاطة، مع سطر جاهز للنسخ في المنطوق.</p>
-        <span class="card-kw">حاسبة حديد</span>
-      </a>
-<a class="card" href="../tools/image-to-text-ocr/">
-        <span class="card-num">+</span>
-        <h2>استخراج النص من الصورة OCR عربي وإنجليزي</h2>
-        <p>حوّل صورة أو سكرين شوت إلى نص داخل المتصفح بدون رفع الصورة.</p>
-        <span class="card-kw">OCR عربي</span>
-      </a>
-<a class="card" href="../tools/pdf-to-excel/">
-        <span class="card-num">+</span>
-        <h2>تحويل PDF إلى Excel أونلاين: جداول المقايسات</h2>
-        <p>استخرج الجداول من PDF فيه نص إلى ملف Excel داخل المتصفح بدون رفع الملف.</p>
-        <span class="card-kw">PDF إلى Excel</span>
-      </a>
-<a class="card" href="../tools/pdf-to-word/">
-        <span class="card-num">+</span>
-        <h2>تحويل PDF إلى Word أونلاين بدون رفع الملف</h2>
-        <p>حوّل PDF نصي إلى مستند Word قابل للتعديل، مع دعم العربي والجداول البسيطة.</p>
-        <span class="card-kw">PDF إلى Word</span>
-      </a>
-<a class="card" href="../tools/pdf-to-dxf/">
-        <span class="card-num">+</span>
-        <h2>تحويل PDF إلى DXF بدون رفع الملف</h2>
-        <p>حوّل رسم PDF متجهي إلى DXF بنفس الإحداثيات داخل المتصفح، مع كشف الملفات الممسوحة.</p>
-        <span class="card-kw">PDF إلى DXF</span>
-      </a>
-<a class="card" href="../tools/payment-certificate-calculator/">
-        <span class="card-num">+</span>
-        <h2>حاسبة المستخلص الجاري مع الخصومات</h2>
-        <p>صافي المستحق بعد المحتجز واسترداد الدفعة المقدمة والخصومات حسب عقدك.</p>
-        <span class="card-kw">حاسبة مستخلص</span>
-      </a>
-<a class="card" href="subcontractor-statement-excel/">
-        <span class="card-num">60</span>
-        <h2>نموذج مستخلص مقاولات Excel بالمعادلات</h2>
-        <p>نموذج مستخلص مقاولات Excel بالمعادلات: الكميات التراكمية ونسبة الإنجاز والمحتجز واسترداد الدفعة المقدمة والضرائب وصافي المستخلص.</p>
-        <span class="card-kw">نموذج مستخلص excel</span>
-      </a>
-</div>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 المكتب الفني بالعربي · م. محمود صابر. جميع الحقوق محفوظة.</p>
-    <p class="footer-links"><a href="../tools/">الحاسبات</a> · <a href="../prices/">الأسعار</a> · <a href="../services/">الخدمات</a> · <a href="../about/">عن المهندس</a> · <a href="../privacy/">سياسة الخصوصية</a> · <a href="../terms/">شروط الاستخدام</a> · <a href="../contact/">تواصل</a>
-</p>
-  </footer>
-  <script src="../assets/nav.js" defer></script>
-</body>
-</html>
+  </div>
+</footer>
+<script src="../assets/theme.js" defer></script>
+</body></html>
