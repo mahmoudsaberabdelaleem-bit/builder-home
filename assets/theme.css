@@ -821,3 +821,7 @@ table.uc-ref b{color:var(--cm-blue);direction:ltr;unicode-bidi:plaintext}
   @page{size:A4;margin:15mm}
 }
 .cv-f input{unicode-bidi:plaintext;text-align:start}
+
+/* صندوق الدعوة لاتخاذ إجراء في صفحات الخدمات: خلفية غامقة، فلازم نص فاتح */
+.art-cta,.art-cta p,.art-cta h2,.art-cta h3,.art-cta li,.art-cta strong{color:#eef0f5}
+.art-cta a{color:#fff}
