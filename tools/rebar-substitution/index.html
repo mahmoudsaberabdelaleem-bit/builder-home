@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css">
-  <link rel="stylesheet" href="../../assets/theme.css?v=2341">
+  <link rel="stylesheet" href="../../assets/theme.css?v=2342">
   <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
@@ -88,13 +88,15 @@
     <div><label for="rb-agg">أكبر مقاس ركام (مم)</label>
       <select id="rb-agg"><option value="10">10</option><option value="20" selected>20</option><option value="25">25</option></select></div>
     <div><label for="rb-max">أقصى مسافة مسموحة (مم)</label><input id="rb-max" type="text" inputmode="decimal" value="250"></div>
+    <div><label for="rb-bundle">نوع التسليح</label>
+      <select id="rb-bundle"><option value="0" selected>أسياخ مفردة</option><option value="1">أسياخ مجمعة</option></select></div>
   </div>
   <p class="rb-sum" id="rb-sum">—</p>
   <div class="cm-tablewrap"><table class="rb-tbl" id="rb-tbl">
     <thead><tr><th>القطر البديل</th><th>المكافئة (مم)</th><th>العملية (مم)</th><th>بالسنتيمتر</th><th>الحديد (مم²/م)</th><th>الفرق</th><th>الصافي (مم)</th><th>الحالة</th></tr></thead>
     <tbody></tbody>
   </table></div>
-  <p class="rb-note">الحد الأدنى للمسافة الصافية = الأكبر من: قطر السيخ، ٢٥ مم، و١.٣٣ × أكبر مقاس ركام. القطر اللي بيطلع بمسافة أصغر من كده بيتلوّن أحمر لأن الخرسانة مش هتتغلغل بين الأسياخ. الحد الأقصى المسموح بتحدده أنت حسب نوع العنصر (٢٥٠ مم شائعة في البلاطات).</p>
+  <p class="rb-note">الحد الأدنى للمسافة الصافية حسب ECP 203/2025 بند 7-3-3-1: للأسياخ المفردة الأكبر من (قطر السيخ الأكبر، و١.٥ × المقاس الاعتباري الأكبر للركام)، وللأسياخ المجمعة الأكبر من (١.٥ × المقاس، والمقاس + ١٥ مم). يعني بركام ٢٠ مم: ٣٠ مم للمفرد و٣٥ مم للمجمع. أي قطر بيطلع بمسافة أصغر من كده بيتلوّن أحمر لأن الخرسانة مش هتتغلغل بين الأسياخ. الحد الأقصى (بند 7-3-3-2) بيرجع لبنود العنصر، والحاسبة بتاخده منك لأن كل عنصر ليه حده.</p>
   <p><button type="button" class="rb-copy" id="rb-copy">نسخ النتيجة</button></p>
 </section>
 <section class="art-section">
@@ -202,18 +204,20 @@
   </div>
 </footer>
 <script src="../../assets/rebar-sub.js" defer></script>
-<script src="../../assets/theme.js?v=2341" defer></script>
+<script src="../../assets/theme.js?v=2342" defer></script>
 <script defer>
 document.addEventListener('DOMContentLoaded', function () {
   var box = document.querySelector('.rb-box');
   if (!box) return;
   var dEl = document.getElementById('rb-d'), sEl = document.getElementById('rb-s');
   var aggEl = document.getElementById('rb-agg'), maxEl = document.getElementById('rb-max');
+  var bEl = document.getElementById('rb-bundle');
   var sum = document.getElementById('rb-sum'), tbody = document.querySelector('#rb-tbl tbody');
   var ISSUE = { tight: 'تزاحم: الصافي أقل من الحد الأدنى', wide: 'المسافة أكبر من الحد الأقصى',
                 overlap: 'المسافة أصغر من قطر السيخ', area: 'فرق مساحة' };
   function run() {
-    var res = RS.analyse({ d: dEl.value, spacing: sEl.value, agg: aggEl.value, maxSpacing: maxEl.value });
+    var res = RS.analyse({ d: dEl.value, spacing: sEl.value, agg: aggEl.value,
+                           maxSpacing: maxEl.value, bundled: bEl.value === '1' });
     if (!isFinite(res.as) || res.as <= 0) { tbody.innerHTML = ''; return; }
     sum.innerHTML = 'مساحة الحديد المطلوبة <b>' + RS.fmt(res.as, 1) + '</b> مم²/م · ' +
       'الصافي الحالي <b>' + RS.fmt(res.clearOrig, 1) + '</b> مم (الحد الأدنى ' +
@@ -236,7 +240,7 @@ document.addEventListener('DOMContentLoaded', function () {
     tbody.innerHTML = rows;
     box.setAttribute('data-as', res.as);
   }
-  [dEl, sEl, aggEl, maxEl].forEach(function (el) {
+  [dEl, sEl, aggEl, maxEl, bEl].forEach(function (el) {
     el.addEventListener('input', run); el.addEventListener('change', run);
   });
   var cp = document.getElementById('rb-copy');
