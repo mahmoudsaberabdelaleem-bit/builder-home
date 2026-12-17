@@ -568,3 +568,13 @@ footer a{color:#b3b4c0}
 .cm-slider-nav button:hover{background:var(--cm-blue);color:#fff;border-color:var(--cm-blue)}
 .answer{background:var(--cm-soft) !important;border:1px solid var(--cm-line) !important;border-right:4px solid var(--cm-blue) !important;border-radius:10px;padding:14px 16px !important;color:var(--cm-ink) !important;font-size:.92rem !important;line-height:1.9}
 .answer strong{color:var(--cm-ink)}
+/* form fields: the old stylesheet painted them dark for the dark theme */
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]),
+select,textarea{
+  background:var(--cm-white) !important;color:var(--cm-ink) !important;
+  border:1px solid var(--cm-line) !important;border-radius:8px !important;
+}
+input::placeholder,textarea::placeholder{color:var(--muted) !important;opacity:1}
+input:focus,select:focus,textarea:focus{border-color:var(--cm-blue) !important;outline:2px solid rgba(37,95,244,.18) !important}
+.qf-field input,.qf-field select{background:var(--cm-white) !important;color:var(--cm-ink) !important;border:1px solid var(--cm-line) !important}
+.qf-field{color:var(--muted) !important}
