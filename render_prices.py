@@ -35,7 +35,8 @@ def table():
     for k,n in NAMES:
         c=round(L[k]-Pv[k],2); r.append(f'<tr><td>{n}</td><td class="n">{num(L[k])}</td><td class="n"><span class="{cls(c)}">{sgn(c)}</span></td></tr>')
     tail="".join(f'<tr><td>{n}</td><td class="n">{num(L[k])}</td><td>ثابت منذ {dar(since(k))}، شكله سعر قائمة</td></tr>' for k,n in LISTS if H[-1][k]==H[-2][k])
-    return f'<h2>مصر: آخر تحديث {dar(L["date"])}</h2>\n<table>'+"\n".join(r)+tail+"</table>\n"
+    note='<p class="src">التغير في العمود محسوب على آخر تحديث سجلناه إحنا في الصفحة. بوابة الأسعار بتراجع أرقامها بعد النشر، فممكن تلاقي أرقام اليوم اللي فات في تقارير تانية مختلفة شوية عن اللي سجلناه.</p>'
+    return f'<h2>مصر: آخر تحديث {dar(L["date"])}</h2>\n<table>'+"\n".join(r)+tail+"</table>\n"+note+"\n"
 def srcp():
     note=(" "+L["report_note"]) if L.get("report_note") else ""
     link=f'<a href="{L["url"]}" rel="nofollow noopener">مصراوي عن بوابة الأسعار بمجلس الوزراء (IDSC)</a>' if L.get("url") else "مصراوي عن بوابة الأسعار بمجلس الوزراء (IDSC)"
