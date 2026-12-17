@@ -758,3 +758,65 @@ table.uc-ref b{color:var(--cm-blue);direction:ltr;unicode-bidi:plaintext}
   padding:8px 10px;font-size:.82rem}
 .dl-list b{color:var(--cm-blue)}
 @media (max-width:560px){ .dl-list{grid-template-columns:1fr} .dl-btn{width:100%;text-align:center} }
+
+/* ------------------------------------------------- منشئ السيرة الذاتية */
+.cv-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.cv-tab{border:1px solid var(--cm-line);background:var(--cm-white);color:var(--cm-ink);border-radius:999px;
+  padding:7px 14px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+.cv-tab[aria-selected="true"]{background:var(--cm-blue);border-color:var(--cm-blue);color:#fff}
+.cv-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:16px;align-items:start}
+.cv-panel{background:var(--cm-white);border:1px solid var(--cm-line);border-radius:var(--cm-radius);
+  padding:14px;box-shadow:var(--cm-shadow)}
+.cv-panel[hidden]{display:none}
+.cv-f{display:block;margin:0 0 9px}
+.cv-f span{display:block;font-size:.74rem;font-weight:700;color:var(--muted);margin-bottom:3px}
+.cv-f input,.cv-f textarea{width:100%;padding:8px 10px;border:1px solid var(--cm-line);border-radius:8px;
+  background:var(--cm-white);color:var(--cm-ink);font:inherit;font-size:.86rem;resize:vertical}
+.cv-f2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cv-rep{border:1px dashed var(--cm-line);border-radius:10px;padding:10px;margin:0 0 10px;position:relative}
+.cv-del{position:absolute;top:6px;left:6px;width:24px;height:24px;border-radius:50%;border:1px solid var(--cm-line);
+  background:var(--cm-soft);color:#b3261e;font:inherit;font-size:.9rem;line-height:1;cursor:pointer}
+.cv-add{border:1px solid var(--cm-blue);background:var(--cm-soft);color:var(--cm-blue);border-radius:999px;
+  padding:6px 14px;font:inherit;font-size:.78rem;font-weight:700;cursor:pointer;margin:0 0 10px}
+.cv-empty{color:var(--muted);font-size:.8rem;margin:0 0 10px}
+.cv-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.cv-btn{border:1px solid var(--cm-line);background:var(--cm-white);color:var(--cm-ink);border-radius:999px;
+  padding:8px 16px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+.cv-btn.primary{background:var(--cm-blue);border-color:var(--cm-blue);color:#fff}
+.cv-btn:hover{border-color:var(--cm-blue)}
+.cv-saved{font-size:.74rem;color:#137a3a;margin-inline-start:auto;align-self:center}
+.cv-prev{position:sticky;top:60px}
+.cv-doc{background:#fff;color:#111;border:1px solid #ddd;border-radius:6px;padding:22px 24px;
+  box-shadow:0 10px 24px -18px rgba(0,0,0,.5);min-height:520px;font-size:.86rem;line-height:1.55}
+.cv-doc h1{font-size:1.35rem;margin:0 0 2px;color:#111}
+.cv-doc .cv-title{margin:0 0 2px;font-weight:700;color:#333}
+.cv-doc .cv-contact{margin:0;font-size:.76rem;color:#444;word-break:break-word}
+.cv-doc h2{font-size:.9rem;margin:14px 0 5px;border-bottom:1px solid #bbb;padding-bottom:2px;color:#111}
+.cv-doc .cv-item{margin:0 0 9px}
+.cv-doc .cv-row{display:flex;justify-content:space-between;gap:10px;font-size:.82rem}
+.cv-doc .cv-row span{color:#444;white-space:nowrap;font-size:.76rem}
+.cv-doc ul{margin:4px 0 0;padding-inline-start:18px}
+.cv-doc li{margin:0 0 2px}
+.cv-doc p{margin:0 0 4px}
+.cv-doc .cv-skills{margin:0}
+.cv-score{display:flex;align-items:center;gap:12px;border-radius:10px;padding:10px 12px;margin:0 0 12px;
+  background:var(--cm-soft);border:1px solid var(--cm-line)}
+.cv-score b{font-size:1.5rem}
+.cv-score span{font-size:.8rem;color:var(--muted)}
+.cv-score.ok b{color:#137a3a}.cv-score.mid b{color:#8a5a00}.cv-score.low b{color:#b3261e}
+.cv-atslist{list-style:none;margin:0;padding:0}
+.cv-atslist li{border:1px solid var(--cm-line);border-radius:10px;padding:9px 11px;margin:0 0 8px;background:var(--cm-white)}
+.cv-atslist li.good{border-inline-start:4px solid #1f9d55}
+.cv-atslist li.warn{border-inline-start:4px solid #e0a100}
+.cv-atslist li.bad{border-inline-start:4px solid #d64545}
+.cv-atslist b{font-size:.84rem}
+.cv-atslist p{margin:4px 0 0;font-size:.78rem;color:var(--muted)}
+.cv-note{font-size:.78rem;color:var(--muted);margin:10px 0 0}
+@media (max-width:900px){ .cv-layout{grid-template-columns:1fr} .cv-prev{position:static} }
+@media print{
+  body *{visibility:hidden !important}
+  #cvDoc,#cvDoc *{visibility:visible !important}
+  #cvDoc{position:absolute;inset-block-start:0;inset-inline-start:0;width:100%;max-width:none;
+    border:0;box-shadow:none;padding:0;font-size:11pt}
+  @page{size:A4;margin:15mm}
+}
