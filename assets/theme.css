@@ -738,6 +738,8 @@ table.uc-ref b{color:var(--cm-blue);direction:ltr;unicode-bidi:plaintext}
 .rb-tbl .tag.warn{background:#fdf1d3;color:#8a5a00}
 .rb-tbl .tag.bad{background:#fbe3e3;color:#9c1f1f}
 .rb-note{font-size:.78rem;color:var(--muted);margin:10px 0 0}
+.rb-grid label.rb-chk{display:flex;align-items:center;gap:6px;margin:0;line-height:1.5}
+.rb-grid label.rb-chk input{width:18px;height:18px;padding:0;flex:0 0 auto;accent-color:var(--cm-blue)}
 .rb-hint{font-size:.76rem;color:var(--muted);margin:8px 0 0;line-height:1.7}
 .rb-warn{margin:10px 0 0;background:#fdf1d3;border:1px solid #e0a100;border-radius:10px;padding:10px 12px;font-size:.82rem;line-height:1.75;color:#6b4700}
 .rb-warn[hidden]{display:none}
