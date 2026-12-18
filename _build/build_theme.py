@@ -384,6 +384,9 @@ def footer(prefix):
 
 # ---------------------------------------------------------------- transform
 NAV_RE = re.compile(r'<nav class="site-nav"[^>]*>.*?</nav>', re.S)
+# التصميم الحالي: التنقل داخل <div class="cm-menubar site-nav">، والتيكر بلوك مستقل بعده
+MENUBAR_RE = re.compile(r'<div class="cm-menubar site-nav">[\s\S]*?\n</div>', re.S)
+TICK_RE = re.compile(r'<div class="cm-ticker">[\s\S]*?\n</div>', re.S)
 FOOT_RE = re.compile(r'<footer[^>]*>.*?</footer>', re.S)
 
 
@@ -450,6 +453,20 @@ def transform(path, meta, stats):
     txt, n = NAV_RE.subn(chrome(prefix, active, meta), txt, count=1)
     if not n:
         stats['no-nav'] += 1
+        # التصميم الحالي: القائمة مبنية داخل <div class="cm-menubar site-nav"> وبتتظبط
+        # لكل صفحة عند توليدها، فمش بنعيد بناءها هنا (ده هيستبدل قائمة الأدوات المنسقة).
+        # اللي لازم يتحدث مع كل مقال جديد هو التيكر، فبنعمله من meta (أحدث مقال).
+        if not MENUBAR_RE.search(txt):
+            return
+        latest = meta['articles'][0]
+        tick = ('<div class="cm-ticker">\n  <div class="cm-ticker-in">\n'
+                '    <span class="cm-ticker-lbl">المواضيـع الجـديـدة</span>\n'
+                f'    <a href="{prefix}articles/{latest["slug"]}/">{html.escape(latest["title"])}</a>\n'
+                f'    <time>{latest["date"]}</time>\n  </div>\n</div>')
+        txt2, nt = TICK_RE.subn(tick, txt, count=1)
+        if nt and txt2 != txt:
+            write(path, txt2)
+            stats['ticker'] += 1
         return
     txt = FOOT_RE.sub(footer(prefix), txt, count=1)
     txt = txt.replace('<script src="assets/nav.js" defer></script>', '')
@@ -667,7 +684,8 @@ def articles_index(meta):
 
     head = read('articles/index.html')
     head = head[:head.index('</head>') + 7]
-    head = head.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/theme.css">\n</head>')
+    if 'assets/theme.css' not in head:
+        head = head.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/theme.css">\n</head>')
 
     page = f'''{head}<body>
 {chrome(prefix, 'articles', meta)}
@@ -730,7 +748,8 @@ def site_index(meta):
     artlinks = [(f'articles/{a["slug"]}/', a['title']) for a in arts]
     head = read('articles/index.html')
     head = head[:head.index('</head>') + 7]
-    head = head.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/theme.css">\n</head>')
+    if 'assets/theme.css' not in head:
+        head = head.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/theme.css">\n</head>')
     page = f'''{head}<body>
 {chrome(prefix, '', meta)}
 <div class="cm-layout"><div class="cm-main"><main class="article-wrap">
@@ -770,7 +789,7 @@ def main():
     write('assets/theme.css', read(os.path.join(BUILD, 'theme.css')))
     write('assets/theme.js', read(os.path.join(BUILD, 'theme.js')))
 
-    stats = {'pages': 0, 'stub': 0, 'no-nav': 0}
+    stats = {'pages': 0, 'stub': 0, 'no-nav': 0, 'ticker': 0}
     for dp, dn, fn in os.walk('.'):
         if '.git' in dp or '_build' in dp:
             continue
