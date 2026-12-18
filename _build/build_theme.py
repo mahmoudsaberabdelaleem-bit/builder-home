@@ -114,6 +114,12 @@ def collect_meta():
         saved = json.load(open(mp, encoding='utf-8'))
         for k, v in saved.get('cats', {}).items():
             cats.setdefault(k, v)
+    # redesign listing: slug -> section chip straight from the rendered cards
+    for m in re.finditer(r'<a class="cm-card"(.*?)</a>', old, re.S):
+        hh = re.search(r'href="([^"/]+)/"', m.group(1))
+        cc = re.search(r'<span class="cm-chip">([^<]*)</span>', m.group(1))
+        if hh and cc:
+            cats.setdefault(hh.group(1), html.unescape(cc.group(1)))
 
     arts = []
     for slug in sorted(os.listdir('articles')):
@@ -129,7 +135,8 @@ def collect_meta():
         title = html.unescape(re.sub('<[^>]+>', '', h1.group(1))).strip()
         desc = re.search(r'<meta name="description" content="([^"]*)"', t)
         desc = html.unescape(desc.group(1)).strip() if desc else ''
-        date = re.search(r'بتاريخ\s*(\d{4}-\d{2}-\d{2})', t) or re.search(r'"datePublished":"(\d{4}-\d{2}-\d{2})"', t)
+        date = (re.search(r'بتاريخ\s*(?:<[^>]+>\s*)?(\d{4}-\d{2}-\d{2})', t)
+                or re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})"', t))
         date = date.group(1) if date else '2026-01-01'
         kw = re.search(r'<span class="art-keyword">(.*?)</span>', t, re.S)
         kw = html.unescape(re.sub('<[^>]+>', '', kw.group(1))).strip() if kw else ''
