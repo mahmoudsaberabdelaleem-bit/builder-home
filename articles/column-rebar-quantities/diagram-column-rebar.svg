@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" direction="rtl" font-family="Cairo, Tahoma, Arial, sans-serif">
+  <rect width="680" height="360" fill="#fafaf8"/>
+  <rect x="6" y="6" width="668" height="348" fill="none" stroke="#d4af37" stroke-width="1.5" rx="10"/>
+  <text x="656" y="42" text-anchor="start" font-size="21" font-weight="700" fill="#1a1a1a">حديد العمود: إيه اللي بيتحسب</text>
+  <text x="656" y="68" text-anchor="start" font-size="14" fill="#777">شكل توضيحي بدون مقياس رسم</text>
+
+  <!-- column elevation -->
+  <rect x="60" y="100" width="120" height="220" fill="#efe7d4" stroke="#8a7a58" stroke-width="1.5"/>
+  <!-- main bars -->
+  <g stroke="#7aa3d0" stroke-width="3">
+    <line x1="78" y1="100" x2="78" y2="320"/>
+    <line x1="162" y1="100" x2="162" y2="320"/>
+  </g>
+  <!-- stirrups -->
+  <g stroke="#c0704f" stroke-width="1.6">
+    <line x1="72" y1="140" x2="168" y2="140"/><line x1="72" y1="175" x2="168" y2="175"/>
+    <line x1="72" y1="210" x2="168" y2="210"/><line x1="72" y1="245" x2="168" y2="245"/>
+    <line x1="72" y1="280" x2="168" y2="280"/>
+  </g>
+  <!-- lap zone -->
+  <rect x="60" y="100" width="120" height="40" fill="none" stroke="#3f6d9c" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <!-- base -->
+  <rect x="40" y="320" width="160" height="18" fill="#d9d2c2" stroke="#8a7a58" stroke-width="1.5"/>
+
+  <text x="120" y="94" text-anchor="middle" font-size="13" fill="#3f6d9c">منطقة الوصلة</text>
+  <text x="120" y="352" text-anchor="middle" font-size="13" fill="#6b6250">القاعدة / الأشاير</text>
+
+  <!-- section view -->
+  <rect x="270" y="150" width="90" height="180" fill="#efe7d4" stroke="#8a7a58" stroke-width="1.5"/>
+  <g fill="#7aa3d0">
+    <circle cx="288" cy="170" r="5"/><circle cx="342" cy="170" r="5"/>
+    <circle cx="288" cy="215" r="5"/><circle cx="342" cy="215" r="5"/>
+    <circle cx="288" cy="260" r="5"/><circle cx="342" cy="260" r="5"/>
+    <circle cx="288" cy="305" r="5"/><circle cx="342" cy="305" r="5"/>
+  </g>
+  <rect x="278" y="160" width="74" height="155" fill="none" stroke="#c0704f" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="315" y="142" text-anchor="middle" font-size="13" fill="#6b6250">مقطع 30 في 60 سم</text>
+  <text x="315" y="348" text-anchor="middle" font-size="12" fill="#777">8 أسياخ 16 مم + كانة 10 مم</text>
+
+  <!-- notes -->
+  <text x="640" y="200" text-anchor="start" font-size="15" fill="#333">الأسياخ: 8 × الطول الكامل</text>
+  <text x="640" y="228" text-anchor="start" font-size="15" fill="#333">الطول الكامل = الارتفاع + الوصلة + التثبيت</text>
+  <text x="640" y="256" text-anchor="start" font-size="15" fill="#333">الكانات: العدد × (المحيط + الخطافات)</text>
+  <text x="640" y="284" text-anchor="start" font-size="15" font-weight="700" fill="#c0704f">+ 5% هالك</text>
+  <text x="640" y="312" text-anchor="start" font-size="13" fill="#777">الوزن (كجم/م) = القطر² ÷ 162</text>
+  <text x="640" y="338" text-anchor="start" font-size="13" fill="#777">الأرقام استرشادية — اللوحات هي الحاكم</text>
+</svg>
