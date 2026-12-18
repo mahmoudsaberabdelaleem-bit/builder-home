@@ -387,6 +387,7 @@ NAV_RE = re.compile(r'<nav class="site-nav"[^>]*>.*?</nav>', re.S)
 # التصميم الحالي: التنقل داخل <div class="cm-menubar site-nav">، والتيكر بلوك مستقل بعده
 MENUBAR_RE = re.compile(r'<div class="cm-menubar site-nav">[\s\S]*?\n</div>', re.S)
 TICK_RE = re.compile(r'<div class="cm-ticker">[\s\S]*?\n</div>', re.S)
+SLIDER_RE = re.compile(r'<div class="cm-slider-wrap">[\s\S]*?</div>\s*</div>', re.S)
 FOOT_RE = re.compile(r'<footer[^>]*>.*?</footer>', re.S)
 
 
@@ -465,8 +466,14 @@ def transform(path, meta, stats):
                 f'    <time>{latest["date"]}</time>\n  </div>\n</div>')
         txt2, nt = TICK_RE.subn(tick, txt, count=1)
         if nt and txt2 != txt:
-            write(path, txt2)
             stats['ticker'] += 1
+        if path == 'index.html':
+            txt3, ns = SLIDER_RE.subn(slider_html(meta), txt2, count=1)
+            if ns and txt3 != txt2:
+                txt2 = txt3
+                stats['slider'] += 1
+        if txt2 != txt:
+            write(path, txt2)
         return
     txt = FOOT_RE.sub(footer(prefix), txt, count=1)
     txt = txt.replace('<script src="assets/nav.js" defer></script>', '')
@@ -499,7 +506,7 @@ def transform(path, meta, stats):
         stats['pages'] += 1
 
 
-def home_extras(txt, prefix, meta):
+def slider_html(meta):
     arts = meta['articles']
     slide = ''.join(f'''<a class="cm-card" href="articles/{a['slug']}/">
   <span class="cm-card-media"><img src="{a['cover']}" alt="{html.escape(a['title'])}" width="720" height="405" {'loading="lazy"' if i else ''}><span class="cm-chip">{html.escape(a['cat'])}</span></span>
@@ -514,7 +521,11 @@ def home_extras(txt, prefix, meta):
     <button type="button" data-slider="#cmSlider" data-dir="next" aria-label="التالي"><svg viewBox="0 0 24 24"><path d="M9 4 7.4 5.6 13.8 12l-6.4 6.4L9 20l8-8Z"/></svg></button>
   </div>
 </div>'''
-    txt = txt.replace('<main>', '<main>' + slider, 1)
+    return slider
+
+
+def home_extras(txt, prefix, meta):
+    txt = txt.replace('<main>', '<main>' + slider_html(meta), 1)
 
     # cover images inside the existing home cards
     def a_card(m):
@@ -789,7 +800,7 @@ def main():
     write('assets/theme.css', read(os.path.join(BUILD, 'theme.css')))
     write('assets/theme.js', read(os.path.join(BUILD, 'theme.js')))
 
-    stats = {'pages': 0, 'stub': 0, 'no-nav': 0, 'ticker': 0}
+    stats = {'pages': 0, 'stub': 0, 'no-nav': 0, 'ticker': 0, 'slider': 0}
     for dp, dn, fn in os.walk('.'):
         if '.git' in dp or '_build' in dp:
             continue
