@@ -156,11 +156,28 @@ def products():
     out.append(block("الأسمنت الرمادي","cement"," الرقم متوسط من نفس التقرير، وبيتحرك على مقياسه لوحده بعيد عن الحديد."))
     return "\n".join(out)
 
+def intnum(x): return f"{round(x):,}"
+def head_meta(s):
+    """Title/description/OG/Twitter follow the latest price point so SERP text never goes stale."""
+    t=f'أسعار الحديد والأسمنت اليوم في مصر — {dar(L["date"])}'
+    ds=(f'سعر طن حديد عز {intnum(L["ezz"])} جنيه والاستثماري {intnum(L["investment"])} والأسمنت الرمادي {intnum(L["cement"])} '
+        f'— آخر تحديث {dar(L["date"])}، بمصدر كل رقم والتغير عن التحديث اللي قبله.')
+    s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+t+'</title>',s,count=1,flags=re.S)
+    for pat in [r'(<meta name="description" content=")[^"]*(")',
+                r'(<meta property="og:description" content=")[^"]*(")',
+                r'(<meta name="twitter:description" content=")[^"]*(")']:
+        s=re.sub(pat,lambda m:m.group(1)+ds+m.group(2),s,count=1)
+    for pat in [r'(<meta property="og:title" content=")[^"]*(")',
+                r'(<meta name="twitter:title" content=")[^"]*(")']:
+        s=re.sub(pat,lambda m:m.group(1)+t+m.group(2),s,count=1)
+    return s
+
 def render():
     out={}
     s=open(P,encoding="utf-8").read()
     s=between(s,"PR-TABLE",table().rstrip("\n")); s=between(s,"PR-SRC",srcp()); s=between(s,"PR-CMP",cmp_())
     s=between(s,"PR-ANSWER",answer()); s=between(s,"PR-PRODUCTS",products()); s=between(s,"PR-FAQ",faq())
+    s=head_meta(s)
     m=re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)',s,re.S); ld=json.loads(m.group(2))
     for g in ld["@graph"]:
         if g.get("@type")=="WebPage": g["dateModified"]=L["date"]
