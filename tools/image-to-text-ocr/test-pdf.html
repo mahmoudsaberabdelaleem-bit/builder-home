@@ -402,7 +402,7 @@ gtag('config', 'G-HV4ZL11CNP');
     }
     progPrefix='';
     refreshActions();
-    if(stopped){
+    if(stopped&&done<total){
       out.innerHTML='<div class="big">وقفت عند صفحة '+done+' من '+total+'.</div><div>النص اللي اتقرأ محفوظ تحت، وتقدر تنسخه أو تنزّله.</div>';
     }else{
       var empty=results.filter(function(r){return !r.text;}).length;
