@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>استخراج النص من الصورة OCR عربي وإنجليزي</title>
+  <meta name="description" content="استخرج النص العربي والإنجليزي من صورة أو سكرين شوت أو PDF ممسوح داخل المتصفح بدون رفع الملف لأي سيرفر. نتيجة لكل صفحة، مع توضيح حدود الدقة للجداول وخط اليد.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/image-to-text-ocr/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="استخراج النص من الصورة OCR عربي وإنجليزي">
+  <meta property="og:description" content="استخرج النص العربي والإنجليزي من صورة أو سكرين شوت أو PDF ممسوح داخل المتصفح بدون رفع الملف لأي سيرفر. نتيجة لكل صفحة، مع توضيح حدود الدقة للجداول وخط اليد.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/image-to-text-ocr/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og/tools-image-to-text-ocr.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="استخراج النص من الصورة OCR عربي وإنجليزي">
+  <meta name="twitter:description" content="استخرج النص العربي والإنجليزي من صورة أو سكرين شوت أو PDF ممسوح داخل المتصفح بدون رفع الملف لأي سيرفر. نتيجة لكل صفحة، مع توضيح حدود الدقة للجداول وخط اليد.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og/tools-image-to-text-ocr.png">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HV4ZL11CNP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HV4ZL11CNP');
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "استخراج النص من الصورة (OCR)", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/tools/image-to-text-ocr/", "inLanguage": "ar", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "description": "استخرج النص العربي والإنجليزي من صورة أو سكرين شوت أو PDF ممسوح داخل المتصفح بدون رفع الملف لأي سيرفر. نتيجة لكل صفحة، مع توضيح حدود الدقة للجداول وخط اليد.", "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}</script>
+  <style>
+    .calc-box{background:var(--surface);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin:18px 0}
+    .calc-box h2{margin-top:0}
+    .calc-result{margin-top:16px;padding:14px;background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.35);border-radius:8px}
+    .calc-result .big{font-size:1.3rem;font-weight:900;color:var(--accent)}
+    .calc-btn{margin-top:14px;background:var(--accent);color:#0a0a0a;font-family:inherit;font-weight:700;border:none;border-radius:24px;padding:8px 26px;cursor:pointer;font-size:1rem}
+  </style>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+<link rel="stylesheet" href="../../assets/theme.css?v=2351">
+</head>
+<body>
+  <div class="cm-topbar">
+  <div class="cm-topbar-in">
+    <time class="cm-date" id="cmDate">المكتب الفني بالعربي</time>
+    <div class="cm-utility">
+      <a href="../../about/">عن المدونة</a>
+      <a href="../../privacy/">سياسة الخصوصية</a>
+      <a href="../../terms/">اتفاقية الاستخدام</a>
+      <a href="../../site-index/">فهرس الموقع</a>
+      <a href="../../contact/">راسلنا</a>
+    </div>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+    </div>
+  </div>
+</div>
+<header class="cm-brand">
+  <a class="cm-logo" href="../../">
+    <img src="../../assets/icon-192.png" alt="المكتب الفني بالعربي" width="58" height="58">
+    <span class="cm-logo-txt"><strong>المكتب الفني بالعربي</strong><em>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</em></span>
+  </a>
+</header>
+<div class="cm-menubar site-nav">
+  <div class="cm-menubar-in">
+    <a class="cm-home-btn" href="../../">الرئيسية</a>
+    <nav class="cm-menu" id="cmMenu" aria-label="التنقل الرئيسي"><div class="cm-item"><a href="../../articles/">المقالات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../sections/tools-and-calculators/">أدوات</a><a href="../../sections/contracts-management/">العقود والإدارة</a><a href="../../sections/shop-drawings/">الشوب دروينج والتفصيل الإنشائي</a><a href="../../sections/buildings-finishing/">المباني والتشطيبات</a><a href="../../sections/quality-handover/">الجودة واستلام الموقع</a><a href="../../sections/site-works/">أعمال الموقع والتنفيذ</a><a href="../../sections/statements-cost-tracking/">المستخلصات ومتابعة التكاليف</a><a href="../../sections/quantity-surveying/">حصر الكميات والمقايسات</a><a href="../../sections/technical-office/">المكتب الفني</a></div></div><div class="cm-item active"><a href="../../tools/">الحاسبات والأدوات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../tools/cv-builder/">منشئ السيرة الذاتية</a><a href="../../tools/finishing-statement-sheet/">شيت مستخلص التشطيبات</a><a href="../../tools/rebar-substitution/">استبدال حديد التسليح</a><a href="../../tools/unit-converter/">تحويل الوحدات</a><a href="../../tools/apartment-finishing-cost/">حاسبة تكلفة تشطيب الشقة</a><a href="../../tools/payment-certificate-calculator/">حاسبة المستخلص الجاري</a><a href="../../tools/concrete-price-calculator/">حاسبة سعر متر الخرسانة جاهزة أو خلط موقع</a><a href="../../tools/excavation-calculator/">حاسبة الحفر والردم والإحلال</a><a href="../../tools/pdf-to-excel/">تحويل PDF إلى Excel وPDF إلى Word</a></div></div><div class="cm-item"><a href="../../prices/">أسعار المواد</a></div><div class="cm-item"><a href="../../services/">الخدمات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../services/metal-formwork-design/">حسابات الشدة المعدنية</a><a href="../../services/quantity-surveying/">حصر الكميات وتفصيل الأسعار</a><a href="../../services/shop-drawings/">الرسومات التنفيذية</a><a href="../../services/consultation/">الاستشارة الفنية</a><a href="../../services/structural-design/">التصميم الإنشائي</a></div></div><div class="cm-item"><a href="../../about/">عن المهندس</a></div></nav>
+    <div class="cm-tools">
+      <form class="cm-search" data-index="../../search-index.json" action="../../site-index/" method="get" role="search">
+        <input type="search" name="q" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع">
+        <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 1-5 14.3l-3 3-1.4-1.4 3-3A8 8 0 0 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></button>
+      </form>
+      <button type="button" class="cm-dark" id="cmDark" aria-label="الوضع الليلي" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+      <button type="button" class="cm-burger" id="cmBurger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</div>
+<div class="cm-ticker">
+  <div class="cm-ticker-in">
+    <span class="cm-ticker-lbl">المواضيـع الجـديـدة</span>
+    <a href="../../articles/boq-pdf-to-excel/">جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح</a>
+    <time>2026-12-22</time>
+  </div>
+</div>
+  <div class="cm-layout"><div class="cm-main"><main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../../tools/">الحاسبات</a> <span>/</span> <span>استخراج النص من الصورة</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">أدوات OCR</span>
+        <h1>استخراج النص من الصورة (OCR)</h1>
+      </header>
+      <p class="art-intro">حوّل صورة فيها نص عربي أو إنجليزي إلى نص قابل للنسخ، من غير ما الصورة تخرج من جهازك.</p>
+      <section class="calc-box" id="conv">
+        <h2>استخراج النص من صورة (OCR)</h2>
+        <p>اختار صورة (JPG أو PNG أو WEBP) أو ملف PDF ممسوح فيه نص عربي أو إنجليزي. التعرف بيتم كله جوه المتصفح بتاعك، والملف مش بيتبعت لأي سيرفر. لو الملف PDF، كل صفحة بتطلع لوحدها بنصها.</p>
+        <div class="calc-grid">
+          <label>لغة النص
+            <select id="lang" class="calc-select"><option value="ara+eng">عربي + English (الأنسب للمقايسات)</option><option value="ara">عربي فقط</option><option value="eng">English فقط</option></select>
+          </label>
+          <label>نوع الصفحة
+            <select id="psm" class="calc-select"><option value="3">مستند عادي (تلقائي)</option><option value="4">جدول أو أعمدة</option></select>
+          </label>
+        </div>
+        <label class="file-dropzone" id="dropzone" for="file">
+          <input id="file" class="file-dropzone-input" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,application/pdf,.pdf">
+          <span class="file-dropzone-title">اختر صورة أو PDF من جهازك أو اسحبها هنا</span>
+          <span class="file-dropzone-hint">الصيغ المدعومة: JPG · PNG · WEBP · BMP · PDF ممسوح — بحد أقصى 25 ميجا، و20 صفحة للملف الـPDF</span>
+          <span class="file-dropzone-name" id="file-name">لم يتم اختيار ملف بعد</span>
+        </label>
+        <button class="calc-btn" type="button" id="go">استخرج النص</button>
+        <button class="calc-btn" type="button" id="stop" style="display:none;background:#b91c1c">إيقاف</button>
+        <div class="calc-result" id="out" aria-live="polite">لسه ما اخترتش ملف. أول مرة بيتحمّل ملف اللغة العربية (حوالي 10 ميجا) وبعدين بيتخزن في المتصفح. الخط اليدوي غير مدعوم.</div>
+        <div id="pages" style="display:none"></div>
+        <textarea id="txt" dir="auto" rows="12" style="width:100%;margin-top:12px;background:#111;color:#f4f4f4;border:1px solid #333;border-radius:8px;padding:12px;font:inherit;display:none" aria-label="النص المستخرج"></textarea>
+        <p style="margin-top:10px"><button class="calc-btn" type="button" id="copy" style="display:none">نسخ النص</button> <a id="dl" class="calc-btn" style="display:none;text-decoration:none" href="#">تحميل كملف txt</a></p>
+      </section>
+      <div class="cta-bridge-card">
+        <h3>عندك جداول مقايسة أو مستخلصات مصوّرة ومحتاج تفريغ وحصر دقيق من اللوحات؟</h3>
+        <p>ابعتلي الملفات واللوحات المتاحة لتحديد نطاق العمل والمدة والتكلفة كتابيًا.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../services/quantity-surveying/">خدمة حصر الكميات والمقايسات</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B5%D8%B1%20%D9%83%D9%85%D9%8A%D8%A7%D8%AA%20%D9%88%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9%20BOQ." target="_blank" rel="noopener">واتساب مباشر</a>
+        </div>
+      </div>
+      <section class="art-section">
+        <h2>قبل ما تستخدمها: حدود الأداة بصراحة</h2>
+        <ul>
+          <li>الدقة بتتوقف على جودة الصورة. صورة سكرين شوت أو مسح ضوئي واضح بيدي نتيجة كويسة، وصورة موبايل مائلة أو مهزوزة أو فيها ظل بتدي أخطاء كتير.</li>
+          <li>الكتابة بخط اليد غير مدعومة عمليًا والنتيجة بتكون غير موثوقة.</li>
+          <li>العربي أصعب من الإنجليزي: ممكن تتلخبط مسافات بين الكلمات أو تتبدل حروف مشابهة، والتشكيل بيقلل الدقة.</li>
+          <li>الأرقام والجداول: الأداة بتطلع نص مش جدول Excel. في اختباراتنا الجداول العربية طلعت أحيانًا ناقصة أسطر أو أرقام، وأرقام عمودين لزقت في بعض (زي 1450174725). الجداول الإنجليزية طلعت أفضل. اختار «جدول أو أعمدة» وجرّب، وراجع كل رقم قبل الاعتماد عليه في مقايسة أو مستخلص. لو معاك PDF فيه نص حقيقي استخدم أداة PDF إلى Excel بدل الصورة.</li>
+          <li>الفقرات العادية الواضحة بتطلع كويس، لكن المسافات بين بعض الكلمات العربية ممكن تختفي.</li>
+          <li>النص العربي المختلط بإنجليزي وأرقام ممكن ترتيبه يتلخبط.</li>
+          <li>الصور الصغيرة بتتكبّر تلقائيًا قبل القراءة، لكن ده مش بيعوّض صورة منخفضة الجودة.</li>
+        </ul>
+        <div class="key-note">الناتج تقريبي ولازم يتراجع بالعين. متستخدمهوش لأي أرقام أو بنود من غير مراجعة.</div>
+        <h2>خصوصية صورك</h2>
+        <p>الصورة بتتقرأ داخل جهازك فقط. الصفحة بتحمّل مكتبة التعرف (Tesseract.js) وملف اللغة من شبكة توصيل عامة (jsDelivr وموقع بيانات Tesseract)، لكن صورتك والنص المستخرج مش بيروحوا لأي مكان.</p>
+        <p>أدوات تانية: <a href="../pdf-to-excel/">PDF إلى Excel</a> · <a href="../pdf-to-word/">PDF إلى Word</a> · <a href="../pdf-to-dxf/">PDF إلى DXF</a> · <a href="../">كل الأدوات</a></p>
+        <p>وبعد ما تطلع النص، خطوات تحويل الجدول أو اللوحة لحصر موجودة في مقال <a href="../../articles/shop-drawing-to-quantities/">من الشوب دروينج للكميات</a>، ولو النص فيه رموز حديد فمقال <a href="../../articles/reading-rebar-drawings/">قراءة لوحات التسليح</a> بيشرحها.</p>
+      </section>
+      <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js" integrity="sha384-GJqSu7vueQ9qN0E9yLPb3Wtpd7OrgK8KmYzC8T1IysG1bcvxvIO4qtYR/D3A991F" crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+      <script>if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";}</script>
+
+      <section class="art-section">
+        <h2>المعادلات والافتراضات</h2>
+        <ul>
+
+        </ul>
+        <div class="key-note">النتائج تقديرية للحصر الأولي والتسعير فقط، ولا تغني عن الحصر التفصيلي من اللوحات ولا عن حساب المهندس المسؤول. راجع مواصفات المشروع وعقده، والكود المصري لتصميم وتنفيذ المنشآت الخرسانية (ECP 203) عند التصميم.</div>
+        <p><a href="../">كل الأدوات</a></p>
+              <p>ولو الصورة فيها جدول كميات، سعر الطن المسجل بتاريخه موجود في <a href="../../prices/">صفحة أسعار الحديد والأسمنت</a>.</p>
+</section>
+      <div class="art-cta">
+        <p>محتاج حصر كميات أو مقايسة لمشروعك؟</p>
+        <a class="cta-button" href="../../contact/">تواصل معنا</a>
+      </div>
+    </article>
+        <div class="art-cta" data-funnel="1"><p>محتاج الاستشارة الفنية لمشروعك؟ ابعتلي التفاصيل وأحدد لك النطاق والمدة كتابيًا.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%81%D9%86%D9%8A%D8%A9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A%20" target="_blank" rel="noopener">اطلب عرض سعر عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor" href="../../services/consultation/">تفاصيل الخدمة</a></div>
+      <div class="ad-slot" aria-hidden="true"></div>
+      <aside class="related"><h2>كمّل من هنا</h2><ul><li>خدمة مرتبطة: <a href="../../services/consultation/">الاستشارة الفنية</a></li></ul></aside>
+  </main></div><aside class="cm-sidebar">
+  <div class="cm-widget cm-follow">
+    <a class="cm-follow-btn wa" href="https://wa.me/201069609878" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg> واتساب</a>
+    <a class="cm-follow-btn tg" href="https://t.me/technical_office_ar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg> تيليجرام</a>
+  </div>
+  <a class="cm-widget cm-feat" href="../../articles/subcontractor-statement-excel/">
+    <img src="../../assets/cover/site.webp" alt="نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات" width="720" height="405" loading="lazy">
+    <div class="cm-feat-b"><span>أدوات</span><h3>نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</h3></div>
+  </a>
+  <div class="cm-widget"><h3 class="cm-w-title">الأكثر زيارة</h3><ol class="cm-pop cm-pop-views"><li><a href="../../prices/">أسعار الحديد والأسمنت النهاردة في مصر</a><b>84</b></li><li><a href="../../tools/slab-chair-height-calculator/">حاسبة ارتفاع كرسي الفلات سلاب واللبشة</a><b>81</b></li><li><a href="../../tools/">الحاسبات الهندسية</a><b>79</b></li><li><a href="../../tools/plan-to-3d/">من صورة البلان لمجسّم ثلاثي الأبعاد</a><b>40</b></li><li><a href="../../articles/slab-rebar-rates/">حساب كمية الحديد في السقف: العادي والهوردي والفلات بمعدلات ومثال محلول</a><b>37</b></li></ol><p class="cm-note">زيارات آخر ٧ أيام من counter.dev حتى 2026-12-17</p></div>
+  <div class="cm-widget cm-tabs">
+    <div class="cm-tabbtns" role="tablist">
+      <button type="button" data-tab="latest" aria-selected="true" role="tab">آخر المقالات</button>
+      <button type="button" data-tab="picks" aria-selected="false" role="tab">مقالات مختارة</button>
+    </div>
+    <div class="cm-tabpanel on" data-panel="latest"><ol class="cm-pop"><li><a href="../../articles/subcontractor-statement-excel/">نموذج مستخلص مقاولات Excel: شيت جاهز بالمعادلات</a></li><li><a href="../../articles/contract-types/">عقد مقطوعية ولا بالقياس؟ إزاي تختار نوع عقد المقاولة</a></li><li><a href="../../articles/autocad-structural-layers/">تنظيم لوحات أوتوكاد الإنشائية: الطبقات والبلوكات وقوالب الطباعة</a></li><li><a href="../../articles/bar-bending-schedule/">جدول تفريد الحديد (BBS) خطوة بخطوة: من اللوحة لطول القص والوزن</a></li></ol></div>
+    <div class="cm-tabpanel" data-panel="picks"><ol class="cm-pop"><li><a href="../../articles/concrete-price-analysis/">تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</a></li><li><a href="../../articles/make-boq-from-scratch/">خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</a></li><li><a href="../../articles/statement-mistakes/">7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</a></li><li><a href="../../articles/what-is-boq/">إيه هو الـBOQ؟ دليل جدول الكميات والمقايسة للمبتدئين</a></li></ol></div>
+  </div>
+  <div class="cm-widget">
+    <h3 class="cm-w-title">الأقسام</h3>
+    <ul class="cm-cats"><li><a href="../../sections/tools-and-calculators/"><span>أدوات</span><b>5</b></a></li><li><a href="../../sections/contracts-management/"><span>العقود والإدارة</span><b>6</b></a></li><li><a href="../../sections/shop-drawings/"><span>الشوب دروينج والتفصيل الإنشائي</span><b>8</b></a></li><li><a href="../../sections/buildings-finishing/"><span>المباني والتشطيبات</span><b>7</b></a></li><li><a href="../../sections/quality-handover/"><span>الجودة واستلام الموقع</span><b>7</b></a></li><li><a href="../../sections/site-works/"><span>أعمال الموقع والتنفيذ</span><b>9</b></a></li><li><a href="../../sections/statements-cost-tracking/"><span>المستخلصات ومتابعة التكاليف</span><b>5</b></a></li><li><a href="../../sections/quantity-surveying/"><span>حصر الكميات والمقايسات</span><b>15</b></a></li><li><a href="../../sections/technical-office/"><span>المكتب الفني</span><b>2</b></a></li></ul>
+  </div>
+  <div class="cm-widget cm-about">
+    <img src="../../assets/icon-192.png" alt="المكتب الفني بالعربي" width="52" height="52" loading="lazy">
+    <p>موقع عملي للمكتب الفني والمقاول: حاسبات كميات وتشطيبات، أسعار مواد بمصدر وتاريخ، ومقالات من الشغل اليومي. م. محمود صابر، مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي.</p>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+      <a href="../../contact/" aria-label="راسلنا"><svg viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.6L19.8 6H4.2Z"/></svg></a>
+    </div>
+  </div>
+</aside></div>
+  <section class="cm-store" aria-label="منظومات إكسل جاهزة للمكتب الفني" style="max-width:1100px;margin:30px auto;padding:24px 18px;border:1px solid var(--cm-line,#e4e5ec);border-radius:14px;background:var(--cm-soft,#f5f6fa);text-align:center">
+  <h2 style="margin:0 0 10px;font-size:1.15rem">منظومات إكسل جاهزة للمكتب الفني</h2>
+  <p style="margin:0 0 16px;line-height:1.9;font-size:.95rem">مستخلصات شهرية، مقايسات، حصر كميات، وتشطيبات — ملفات إكسل بتشتغل فورًا. فيه نسخة مجانية تبدأ بيها.</p>
+  <p style="margin:0;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center">
+    <a class="cm-btn" href="https://productivityhabitpro.gumroad.com/l/mohandes-plus-v2" target="_blank" rel="noopener">شوف المنظومات</a>
+    <a class="cm-btn" style="background:transparent;color:var(--cm-blue,#255ff4);border:1px solid currentColor" href="https://productivityhabitpro.gumroad.com/l/buqllr" target="_blank" rel="noopener">جرّب النسخة المجانية</a>
+  </p>
+  <p style="margin:14px 0 0;font-size:.8rem;opacity:.75">الأسعار بالدولار على المتجر، والدفع آمن عبر جمرود.</p>
+</section>
+<footer class="cm-footer">
+  <div class="cm-footer-in">
+    <div>
+      <div class="cm-footer-brand">
+        <img src="../../assets/icon-192.png" alt="" width="40" height="40" loading="lazy">
+        <div><strong>المكتب الفني بالعربي</strong><span>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</span></div>
+      </div>
+      <p>حاسبات كميات وتشطيبات ومستخلصات مجانية، وأسعار حديد وأسمنت بمصدر وتاريخ كل رقم، ومقالات عملية في أعمال المكتب الفني من م. محمود صابر.</p>
+    </div>
+    <div>
+      <h3>أقسام الموقع</h3>
+      <ul><li><a href="../../articles/">المقالات</a></li><li><a href="../../tools/">الحاسبات والأدوات</a></li><li><a href="../../prices/">أسعار المواد</a></li><li><a href="../../services/">الخدمات</a></li><li><a href="../../about/">عن المهندس</a></li></ul>
+    </div>
+    <div>
+      <h3>تواصل</h3>
+      <ul>
+        <li><a href="https://wa.me/201069609878" target="_blank" rel="noopener">واتساب: 01069609878</a></li>
+        <li><a href="https://t.me/technical_office_ar" target="_blank" rel="noopener">قناة تيليجرام</a></li>
+        <li><a href="../../contact/">صفحة التواصل</a></li>
+        <li><a href="../../quote/">اطلب مقايسة</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cm-footer-bottom">
+    <div>
+      <a href="../../">الرئيسية</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../site-index/">فهرس الموقع</a>
+      <a href="../../privacy/">سياسة الخصوصية</a>
+      <a href="../../terms/">اتفاقية الاستخدام</a>
+      <a href="../../contact/">راسلنا</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  function $(i){return document.getElementById(i);}
+  var out=$('out'),txt=$('txt'),dl=$('dl'),cp=$('copy'),dz=$('dropzone'),fn=$('file-name'),fi=$('file'),
+      worker=null,wl='',url=null,pagesBox=$('pages'),stopBtn=$('stop');
+  var MAX_FILE=25*1024*1024, MAX_PAGES=20;
+  var stopped=false, running=false, results=[], lastWasPdf=false, progPrefix='';
+
+  function showFileName(f){
+    if(!fn)return;
+    if(!f){fn.textContent='لم يتم اختيار ملف بعد';return;}
+    var kb=Math.max(1,Math.round(f.size/1024));
+    var isPdf=/pdf$/i.test(f.type)||/\.pdf$/i.test(f.name);
+    fn.textContent='الملف المختار: '+f.name+' ('+(kb>=1024?(kb/1024).toFixed(1)+' ميجا':kb+' ك.ب')+')'+(isPdf?' — PDF':'');
+  }
+  if(fi)fi.addEventListener('change',function(){showFileName(this.files&&this.files[0]);});
+  if(dz){
+    dz.addEventListener('dragover',function(e){e.preventDefault();dz.classList.add('is-dragover');});
+    dz.addEventListener('dragleave',function(){dz.classList.remove('is-dragover');});
+    dz.addEventListener('drop',function(e){
+      e.preventDefault();dz.classList.remove('is-dragover');
+      if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files.length&&fi){
+        try{var dt=new DataTransfer();dt.items.add(e.dataTransfer.files[0]);fi.files=dt.files;}catch(err){}
+        showFileName(e.dataTransfer.files[0]);
+      }
+    });
+  }
+
+  var AR={'loading tesseract core':'تحميل المحرك','initializing tesseract':'تهيئة المحرك',
+          'loading language traineddata':'تحميل ملف اللغة','initializing api':'تهيئة',
+          'recognizing text':'قراءة النص'};
+  function setProgress(m){
+    var n=AR[m.status]||m.status;
+    out.textContent=(progPrefix?progPrefix+' — ':'')+n+(m.progress?' '+Math.round(m.progress*100)+'%':'')+'...';
+  }
+
+  /* grayscale + contrast stretch, in place — same processing for images and PDF pages */
+  function normalize(c){
+    var x=c.getContext('2d'),d=x.getImageData(0,0,c.width,c.height),p=d.data,i,g,mn=255,mx=0;
+    for(i=0;i<p.length;i+=4){g=(p[i]*0.299+p[i+1]*0.587+p[i+2]*0.114);p[i]=p[i+1]=p[i+2]=g;if(g<mn)mn=g;if(g>mx)mx=g;}
+    var r=Math.max(mx-mn,1);
+    for(i=0;i<p.length;i+=4){g=(p[i]-mn)*255/r;p[i]=p[i+1]=p[i+2]=g;}
+    x.putImageData(d,0,0);
+    return c;
+  }
+  function prep(img){
+    var s=Math.max(img.naturalWidth,img.naturalHeight),k=1;
+    if(s<2200)k=2200/s; if(s*k>4200)k=4200/s;
+    var c=document.createElement('canvas');
+    c.width=Math.round(img.naturalWidth*k);c.height=Math.round(img.naturalHeight*k);
+    var x=c.getContext('2d');
+    x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+    x.imageSmoothingQuality='high';x.drawImage(img,0,0,c.width,c.height);
+    return normalize(c);
+  }
+  function renderPage(page){
+    var v1=page.getViewport({scale:1}),long=Math.max(v1.width,v1.height),k=1;
+    if(long<2200)k=2200/long; if(long*k>4200)k=4200/long;
+    var vp=page.getViewport({scale:k});
+    var c=document.createElement('canvas');
+    c.width=Math.round(vp.width);c.height=Math.round(vp.height);
+    var x=c.getContext('2d');
+    x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+    return page.render({canvasContext:x,viewport:vp}).promise.then(function(){return normalize(c);});
+  }
+
+  async function getWorker(lang){
+    if(!worker||wl!==lang){
+      if(worker){try{await worker.terminate();}catch(e){}}
+      worker=await Tesseract.createWorker(lang.split('+'),1,{logger:setProgress});
+      wl=lang;
+    }
+    return worker;
+  }
+
+  function addPage(n,t,conf){
+    var box=document.createElement('div');
+    box.style.cssText='margin:14px 0;padding:12px;border:1px solid #333;border-radius:8px;background:#111';
+    var h=document.createElement('div');
+    h.style.cssText='font-weight:700;margin-bottom:8px;color:#f4f4f4';
+    h.textContent='صفحة '+n+(t?'':' — مفيش نص واضح')+(conf?' · ثقة المحرك '+conf+'%':'');
+    var ta=document.createElement('textarea');
+    ta.dir='auto'; ta.rows=Math.min(16,Math.max(4,(t||'').split('\n').length+1));
+    ta.style.cssText='width:100%;background:#0b0b0b;color:#f4f4f4;border:1px solid #333;border-radius:6px;padding:10px;font:inherit';
+    ta.value=t||'';
+    ta.setAttribute('aria-label','نص صفحة '+n);
+    box.appendChild(h);box.appendChild(ta);
+    pagesBox.appendChild(box);
+  }
+
+  function allText(){
+    if(!lastWasPdf){
+      return results.length?results[0].text:'';
+    }
+    return results.map(function(r){return 'صفحة '+r.page+'\n'+r.text;}).join('\n\n');
+  }
+  function refreshActions(){
+    var has=results.some(function(r){return r.text;});
+    cp.style.display=has?'inline-block':'none';
+    if(!has){dl.style.display='none';return;}
+    if(url)URL.revokeObjectURL(url);
+    url=URL.createObjectURL(new Blob(['\ufeff'+allText()],{type:'text/plain;charset=utf-8'}));
+    dl.href=url;
+    var base=(fi.files&&fi.files[0]?fi.files[0].name.replace(/\.[^.]+$/,''):'ocr');
+    dl.download=base+'.txt';
+    dl.style.display='inline-block';
+  }
+
+  async function runImage(f,lang){
+    out.textContent='جاري تجهيز الصورة...';
+    var u=URL.createObjectURL(f),img=new Image();
+    await new Promise(function(a,b){img.onload=a;img.onerror=b;img.src=u;});
+    var cv=prep(img);URL.revokeObjectURL(u);
+    var w=await getWorker(lang);
+    await w.setParameters({tessedit_pageseg_mode:$('psm').value,preserve_interword_spaces:'1'});
+    out.textContent='قراءة النص...';
+    var r=await w.recognize(cv),t=(r.data.text||'').replace(/[ \t]+\n/g,'\n').trim();
+    var cf=Math.round(r.data.confidence);
+    if(!t){out.textContent='ملقيتش نص واضح في الصورة. جرّب صورة أوضح أو لغة تانية.';return;}
+    results=[{page:1,text:t,conf:cf}];
+    txt.value=t;txt.style.display='block';
+    refreshActions();
+    out.innerHTML='<div class="big">تم استخراج النص. (رقم ثقة المحرك '+cf+'% مؤشر تقريبي وليس ضمان)</div><div>'+(cf<70?'الصورة غالبًا غير واضحة، راجع كل سطر.':'راجع النص والأرقام، خصوصًا الجداول، بالعين قبل الاعتماد عليها.')+'</div>';
+  }
+
+  async function runPdf(f,lang){
+    out.textContent='جاري قراءة الملف...';
+    if(!window.pdfjsLib)throw new Error('مكتبة قراءة PDF مش اتحمّلت');
+    var buf=await f.arrayBuffer();
+    var pdf=await pdfjsLib.getDocument({data:buf}).promise;
+    var total=pdf.numPages;
+    if(total>MAX_PAGES){
+      out.innerHTML='<div class="big">الملف فيه '+total+' صفحة، والحد الأقصى '+MAX_PAGES+' صفحة في المرة.</div><div>ارفع أول '+MAX_PAGES+' صفحة، أو قسّم الملف لملفات أصغر، أو ابعتلي الملف على واتساب وأعمله لك.</div>';
+      return;
+    }
+    var w=await getWorker(lang);
+    await w.setParameters({tessedit_pageseg_mode:$('psm').value,preserve_interword_spaces:'1'});
+    pagesBox.innerHTML='';pagesBox.style.display='block';
+    var done=0;
+    for(var n=1;n<=total;n++){
+      if(stopped){break;}
+      progPrefix='صفحة '+n+' من '+total;
+      out.textContent=progPrefix+' — تجهيز الصفحة...';
+      var page=await pdf.getPage(n);
+      var cv=await renderPage(page);
+      out.textContent=progPrefix+' — قراءة النص...';
+      var r=await w.recognize(cv);
+      var t=(r.data.text||'').replace(/[ \t]+\n/g,'\n').trim();
+      var cf=Math.round(r.data.confidence);
+      results.push({page:n,text:t,conf:cf});
+      addPage(n,t,cf);
+      done=n;
+      try{page.cleanup();}catch(e){}
+    }
+    progPrefix='';
+    refreshActions();
+    if(stopped){
+      out.innerHTML='<div class="big">وقفت عند صفحة '+done+' من '+total+'.</div><div>النص اللي اتقرأ محفوظ تحت، وتقدر تنسخه أو تنزّله.</div>';
+    }else{
+      var empty=results.filter(function(r){return !r.text;}).length;
+      out.innerHTML='<div class="big">تم استخراج نص '+results.length+' صفحة من '+total+'.</div><div>راجع الأرقام والجداول بالعين'+(empty?'، وفي '+empty+' صفحة مفيش نص واضح (صورة غامقة أو فاضية)':'')+'. الخط اليدوي غير مدعوم.</div>';
+    }
+  }
+
+  $('go').onclick=async function(){
+    var f=fi.files&&fi.files[0];
+    dl.style.display='none';cp.style.display='none';
+    txt.style.display='none';txt.value='';
+    pagesBox.style.display='none';pagesBox.innerHTML='';
+    results=[];lastWasPdf=false;
+    if(!f){out.textContent='اختار صورة أو ملف PDF الأول.';return;}
+    var isPdf=/pdf$/i.test(f.type)||/\.pdf$/i.test(f.name);
+    if(!isPdf&&!/^image\//.test(f.type)){out.textContent='الملف لازم يكون صورة (JPG/PNG/WEBP/BMP) أو PDF.';return;}
+    if(f.size>MAX_FILE){out.textContent='الملف كبير (أكتر من 25 ميجا). قلّل حجمه أو قسّمه.';return;}
+    lastWasPdf=isPdf;
+    var lang=$('lang').value;
+    stopped=false;running=true;$('go').disabled=true;stopBtn.style.display='inline-block';
+    try{
+      if(isPdf){await runPdf(f,lang);}else{await runImage(f,lang);}
+    }catch(e){
+      out.textContent='حصلت مشكلة: '+((e&&e.message)?e.message:'خطأ غير معروف')+'. جرّب ملف تاني، أو صورة أوضح، أو اتأكد إن الملف مش محمي بكلمة سر.';
+    }finally{
+      running=false;$('go').disabled=false;stopBtn.style.display='none';progPrefix='';
+    }
+  };
+
+  stopBtn.onclick=function(){stopped=true;out.textContent='جاري الإيقاف بعد الصفحة الحالية...';};
+
+  cp.onclick=function(){
+    var t=allText();
+    if(!t)return;
+    var btn=this;
+    function done(){btn.textContent='تم النسخ ✓';btn.classList.add('copied');setTimeout(function(){btn.textContent='نسخ النص';btn.classList.remove('copied');},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(done).catch(function(){legacy(t,done);});
+    }else{legacy(t,done);}
+    function legacy(v,cb){
+      var ta=document.createElement('textarea');ta.value=v;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);cb();
+    }
+  };
+})();
+</script>
+
+<script src="../../assets/theme.js?v=2351" defer></script>
+</body>
+</html>
