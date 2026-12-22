@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-label="ثلاث خطوات لتحويل جدول مقايسة من PDF إلى إكسل ثم مراجعته">
+<rect width="680" height="410" fill="#f7f9fc"/>
+<text x="664" y="30" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="17" font-weight="700" fill="#12233d">تلات خطوات لتحويل جدول المقايسة ومراجعته</text>
+<rect x="470" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="470" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="470" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="640" cy="67" r="13" fill="#ffffff"/><text x="640" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">1</text><text x="618" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">صفحة المقايسة</text><text x="648" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#4a5568">جدول مرسوم جوه PDF</text>
+<rect x="492" y="128" width="150" height="196" rx="6" fill="#ffffff" stroke="#9aa8b8" stroke-width="1.4"/>
+<rect x="492" y="128" width="150" height="22" fill="#eef2f7"/>
+<text x="632" y="143" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="10.5" fill="#5a6b80">جدول كميات</text>
+<line x1="492" y1="162" x2="642" y2="162" stroke="#c7d2de" stroke-width="1"/>
+<line x1="492" y1="188" x2="642" y2="188" stroke="#c7d2de" stroke-width="1"/>
+<line x1="492" y1="214" x2="642" y2="214" stroke="#c7d2de" stroke-width="1"/>
+<line x1="492" y1="240" x2="642" y2="240" stroke="#c7d2de" stroke-width="1"/>
+<line x1="492" y1="266" x2="642" y2="266" stroke="#c7d2de" stroke-width="1"/>
+<line x1="492" y1="292" x2="642" y2="292" stroke="#c7d2de" stroke-width="1"/>
+<line x1="529" y1="150" x2="529" y2="324" stroke="#c7d2de" stroke-width="1"/>
+<line x1="566" y1="150" x2="566" y2="324" stroke="#c7d2de" stroke-width="1"/>
+<line x1="603" y1="150" x2="603" y2="324" stroke="#c7d2de" stroke-width="1"/>
+<rect x="492" y="162" width="150" height="26" fill="#fde2e1"/>
+<text x="648" y="340" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11" fill="#4a5568">خطوط مرسومة مش خلايا</text>
+<rect x="250" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="250" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="250" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="420" cy="67" r="13" fill="#ffffff"/><text x="420" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">2</text><text x="398" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">بعد التحويل</text><text x="428" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#4a5568">خلايا وأعمدة حقيقية</text>
+<rect x="272.0" y="150" width="37.5" height="26" fill="#e8f0fe" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="309.5" y="150" width="37.5" height="26" fill="#e8f0fe" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="347.0" y="150" width="37.5" height="26" fill="#e8f0fe" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="384.5" y="150" width="37.5" height="26" fill="#e8f0fe" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="272.0" y="176" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="309.5" y="176" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="347.0" y="176" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="384.5" y="176" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="272.0" y="202" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="309.5" y="202" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="347.0" y="202" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="384.5" y="202" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="272.0" y="228" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="309.5" y="228" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="347.0" y="228" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="384.5" y="228" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="272.0" y="254" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="309.5" y="254" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="347.0" y="254" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="384.5" y="254" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="272.0" y="280" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="309.5" y="280" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="347.0" y="280" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="384.5" y="280" width="37.5" height="26" fill="#ffffff" stroke="#b9c6d6" stroke-width="1"/>
+<rect x="309.5" y="228" width="75.0" height="26" fill="#fef3c7" stroke="#d99b1d" stroke-width="1.6"/>
+<text x="347.0" y="246.0" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="10" fill="#8a5a00">مدموجة</text>
+<text x="290.8" y="168" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="9.5" fill="#3b4a5e">بند</text>
+<text x="328.2" y="168" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="9.5" fill="#3b4a5e">كمية</text>
+<text x="365.8" y="168" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="9.5" fill="#3b4a5e">سعر</text>
+<text x="403.2" y="168" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="9.5" fill="#3b4a5e">إجمالي</text>
+<text x="428" y="330" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11" fill="#4a5568">رقم في خانة = قابل للمعادلة</text>
+<rect x="30" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="30" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="30" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="200" cy="67" r="13" fill="#ffffff"/><text x="200" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">3</text><text x="178" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">المراجعة</text><text x="208" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#4a5568">طابق المجموع مع المطبوع</text>
+<rect x="48" y="150" width="158" height="46" rx="8" fill="#eef2f7" stroke="#c7d2de"/>
+<text x="194" y="169" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#3b4a5e">مجموع البنود</text>
+<text x="194" y="188" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" font-weight="700" fill="#12233d">1,157,050</text>
+<rect x="48" y="204" width="158" height="46" rx="8" fill="#eef2f7" stroke="#c7d2de"/>
+<text x="194" y="223" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#3b4a5e">المطبوع في PDF</text>
+<text x="194" y="242" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" font-weight="700" fill="#12233d">1,144,550</text>
+<rect x="48" y="258" width="158" height="46" rx="8" fill="#fdecea" stroke="#e8837b"/>
+<text x="194" y="277" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#b42318">الفرق</text>
+<text x="194" y="296" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" font-weight="700" fill="#b42318">12,500 جنيه</text>
+<path d="M466 200 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M434 200 l10 -7 v14 z" fill="#1d4ed8"/>
+<path d="M246 200 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M214 200 l10 -7 v14 z" fill="#1d4ed8"/>
+<text x="664" y="372" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11" fill="#7b8794">أرقام وأسعار المثال استرشادية للتوضيح فقط</text>
+</svg>

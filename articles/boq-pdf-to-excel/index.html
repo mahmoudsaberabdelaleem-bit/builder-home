@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self' https://formgong.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://cdn.counter.dev https://cdn.jsdelivr.net https://cdn.sheetjs.com https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; connect-src 'self' https://cdn.counter.dev https://t.counter.dev https://formgong.com https://cdn.jsdelivr.net https://cdn.sheetjs.com https://tessdata.projectnaptha.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdn.sheetjs.com; media-src 'self' blob:; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح</title>
+  <meta name="description" content="خطوات سحب جدول المقايسة من PDF إلى إكسل ومراجعته: الأعمدة المدموجة والأرقام والوحدات، ومطابقة مجموع البنود مع الإجمالي المطبوع، مع مثال محسوب.">
+  <link rel="canonical" href="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح">
+  <meta property="og:description" content="خطوات سحب جدول المقايسة من PDF إلى إكسل ومراجعته: الأعمدة المدموجة والأرقام والوحدات، ومطابقة مجموع البنود مع الإجمالي المطبوع، مع مثال محسوب.">
+  <meta property="og:url" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/">
+  <meta property="og:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og/articles-boq-pdf-to-excel.png">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="المكتب الفني بالعربي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح">
+  <meta name="twitter:description" content="خطوات سحب جدول المقايسة من PDF إلى إكسل ومراجعته: الأعمدة المدموجة والأرقام والوحدات، ومطابقة مجموع البنود مع الإجمالي المطبوع، مع مثال محسوب.">
+  <meta name="twitter:image" content="https://mahmoudsaberabdelaleem-bit.github.io/builder-home/assets/og/articles-boq-pdf-to-excel.png">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح", "description": "خطوات سحب جدول المقايسة من PDF إلى إكسل ومراجعته: الأعمدة المدموجة والأرقام والوحدات، ومطابقة مجموع البنود مع الإجمالي المطبوع، مع مثال محسوب.", "inLanguage": "ar", "keywords": "تحويل مقايسة من PDF إلى إكسل, جدول كميات, مراجعة المقايسة, BOQ excel, استخراج الجداول", "wordCount": 820, "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/"}, "author": {"@type": "Person", "name": "محمود صابر", "jobTitle": "مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/about/"}, "publisher": {"@type": "Organization", "name": "المكتب الفني بالعربي", "url": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/"}, {"@type": "ListItem", "position": 3, "name": "المقايسات", "item": "https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "التحويل بيحافظ على الأرقام زي ما هي؟", "acceptedAnswer": {"@type": "Answer", "text": "بيحافظ على معظمها، لكن الخلايا المدموجة وسطور الإجماليات هي اللي بتتسقط أو تتكرر، عشان كده المراجعة بعد التحويل إجبارية مش اختيارية."}}, {"@type": "Question", "name": "إمتى أحتاج OCR بدل التحويل المباشر؟", "acceptedAnswer": {"@type": "Answer", "text": "لما النص في الـPDF ميتحددش بالماوس، يعني الصفحة صورة سكان. ساعتها استخرج النص الأول، وبعدها راجع الأرقام سطر بسطر."}}, {"@type": "Question", "name": "إزاي أتأكد إن مفيش بند ناقص؟", "acceptedAnswer": {"@type": "Answer", "text": "عدّ البنود في الـPDF وقارنها بعدد سطور الجدول، وطابق مجموع البنود مع الإجمالي المطبوع. أي فرق لازم يتفسر ببند أو خصم، مش يتقفل بالتقريب."}}, {"@type": "Question", "name": "أسعار البنود بتتحدث إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "من نسخة المقايسة المعتمدة، وأسعار المواد من صفحة أسعار الحديد والأسمنت بتاريخ يوم التسعير، وتتكتب في الجدول بتاريخها."}}]}]}</script>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <!-- AdSense: عند اعتماد الحساب ضع كود التحميل هنا في كل الصفحات -->
+  
+<script defer src="https://cdn.counter.dev/script.js" data-id="e8efc146-5f8a-46aa-b41b-715651e75c03" data-utcoffset="2"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HV4ZL11CNP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HV4ZL11CNP');
+</script>
+    <link rel="icon" href="/builder-home/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/builder-home/assets/icon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/builder-home/assets/icon-180.png">
+<link rel="stylesheet" href="../../assets/theme.css?v=2351">
+</head>
+<body>
+  <div class="cm-topbar">
+  <div class="cm-topbar-in">
+    <time class="cm-date" id="cmDate">المكتب الفني بالعربي</time>
+    <div class="cm-utility">
+      <a href="../../about/">عن المدونة</a>
+      <a href="../../privacy/">سياسة الخصوصية</a>
+      <a href="../../terms/">اتفاقية الاستخدام</a>
+      <a href="../../site-index/">فهرس الموقع</a>
+      <a href="../../contact/">راسلنا</a>
+    </div>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+    </div>
+  </div>
+</div>
+<header class="cm-brand">
+  <a class="cm-logo" href="../../">
+    <img src="../../assets/icon-192.png" alt="المكتب الفني بالعربي" width="58" height="58">
+    <span class="cm-logo-txt"><strong>المكتب الفني بالعربي</strong><em>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</em></span>
+  </a>
+</header>
+<div class="cm-menubar site-nav">
+  <div class="cm-menubar-in">
+    <a class="cm-home-btn" href="../../">الرئيسية</a>
+    <nav class="cm-menu" id="cmMenu" aria-label="التنقل الرئيسي"><div class="cm-item active"><a href="../../articles/">المقالات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../sections/quantity-surveying/">حصر الكميات والمقايسات</a><a href="../../sections/site-works/">أعمال الموقع والتنفيذ</a><a href="../../sections/shop-drawings/">الشوب دروينج والتفصيل الإنشائي</a><a href="../../sections/buildings-finishing/">المباني والتشطيبات</a><a href="../../sections/contracts-management/">العقود والإدارة</a><a href="../../sections/quality-handover/">الجودة واستلام الموقع</a><a href="../../sections/tools-and-calculators/">أدوات</a><a href="../../sections/statements-cost-tracking/">المستخلصات ومتابعة التكاليف</a><a href="../../sections/technical-office/">المكتب الفني</a></div></div><div class="cm-item"><a href="../../tools/">الحاسبات والأدوات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../tools/apartment-finishing-cost/">حاسبة تكلفة تشطيب الشقة</a><a href="../../tools/payment-certificate-calculator/">حاسبة المستخلص الجاري</a><a href="../../tools/concrete-price-calculator/">حاسبة سعر متر الخرسانة جاهزة أو خلط موقع</a><a href="../../tools/excavation-calculator/">حاسبة الحفر والردم والإحلال</a><a href="../../tools/pdf-to-excel/">تحويل PDF إلى Excel وPDF إلى Word</a></div></div><div class="cm-item"><a href="../../prices/">أسعار المواد</a></div><div class="cm-item"><a href="../../services/">الخدمات<svg viewBox="0 0 24 24"><path d="M12 16 4 8h16l-8 8Z"/></svg></a><div class="cm-drop"><a href="../../services/quantity-surveying/">حصر الكميات وتفصيل الأسعار</a><a href="../../services/shop-drawings/">الرسومات التنفيذية</a><a href="../../services/consultation/">الاستشارة الفنية</a><a href="../../services/structural-design/">التصميم الإنشائي</a></div></div><div class="cm-item"><a href="../../about/">عن المهندس</a></div></nav>
+    <div class="cm-tools">
+      <form class="cm-search" data-index="../../search-index.json" action="../../site-index/" method="get" role="search">
+        <input type="search" name="q" placeholder="ابحث في الموقع" aria-label="ابحث في الموقع">
+        <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 1-5 14.3l-3 3-1.4-1.4 3-3A8 8 0 0 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></button>
+      </form>
+      <button type="button" class="cm-dark" id="cmDark" aria-label="الوضع الليلي" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
+      <button type="button" class="cm-burger" id="cmBurger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</div>
+<div class="cm-ticker">
+  <div class="cm-ticker-in">
+    <span class="cm-ticker-lbl">المواضيـع الجـديـدة</span>
+    <a href="../../articles/boq-pdf-to-excel/">جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح</a>
+    <time>2026-12-22</time>
+  </div>
+</div>
+  <div class="cm-layout"><div class="cm-main"><main class="article-wrap">
+    <nav class="breadcrumb" aria-label="مسار التصفح"><a href="../../">الرئيسية</a> <span>/</span> <a href="../">المقالات</a> <span>/</span> <span>المقايسات</span></nav>
+    <article>
+      <header class="art-header">
+        <span class="art-keyword">حصر الكميات والمقايسات</span>
+        <h1>جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح</h1>
+        <p class="art-meta">بقلم م. محمود صابر · وقت القراءة: 7 دقائق تقريبًا · بتاريخ <span style="white-space:nowrap">2026-12-22</span></p>
+        <p class="art-intro">أي حد في مكتب فني استلم مقايسة PDF من عميل أو استشاري وحاول ياخد منها الأرقام. التحويل نفسه بقى سهل، لكن المشكلة الحقيقية إن الجدول اللي بيطلع بعد التحويل بيبان مظبوط وهو فيه أعمدة متزحلقة وسطور ناقصة. المقال بيمشي على الفرق بين الملف النصي والصورة، وخطوات المراجعة بعد التحويل، ومثال بيكشف فرق 12,500 جنيه.</p>
+      </header>
+<nav class="cm-toc" aria-label="محتويات المقال"><h2>محتويات المقال</h2><ol><li><a href="#cm-s1">ليه التحويل بيطلع غلط؟</a></li><li><a href="#cm-s2">أول قرار: الملف نصّي ولا صورة؟</a></li><li><a href="#cm-s3">خطوات السحب والمراجعة بالترتيب</a></li><li><a href="#cm-s4">مثال محسوب: مقايسة خمس بنود وفرق 12,500 جنيه</a></li><li><a href="#cm-s5">أعطال التحويل الشائعة وحلها</a></li><li><a href="#cm-s6">قائمة مراجعة قبل ما تعتمد الجدول</a></li><li><a href="#cm-s7">أخطاء شائعة</a></li><li><a href="#cm-s8">أسئلة شائعة</a></li><li><a href="#cm-s9">كمّل من هنا</a></li></ol></nav>
+      <div class="cta-bridge-card">
+        <h3>استفدت من المقال؟ كمّل مع أدواتنا</h3>
+        <p>حاسبات مجانية للكميات والتسعير والمستخلصات، ومقالات تفصيلية لكل مرحلة في المشروع.</p>
+        <div class="cta-bridge-actions">
+          <a class="cta-button" href="../../tools/">تصفح الحاسبات المجانية</a>
+          <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../articles/">كل المقالات</a>
+        </div>
+      </div>
+
+<section class="art-section">
+  <h2 id="cm-s1">ليه التحويل بيطلع غلط؟</h2>
+  <p>ملف الـPDF مش ملف جدول، هو رسم للصفحة: كل رقم وحرف مكانه محسوب بالمللي. لما الأداة تحوّل، بتحاول تخمّن الأعمدة من المسافات، وده اللي بيبوّظ النتيجة في خمس حالات:</p>
+  <ul>
+    <li><strong>خلايا مدموجة:</strong> بند واحد بياخد تلات سطور، والتحويل بيطلعهم تلات بنود.</li>
+    <li><strong>عمودين لاصقين:</strong> الوحدة والكمية في نفس الخانة، زي «م³ 45».</li>
+    <li><strong>فواصل الأرقام:</strong> 1,250.50 أو 1.250,50، والفاصل الغلط بيقلب الرقم.</li>
+    <li><strong>أرقام هندية أو نص:</strong> ١٢٥٠ بدل 1250، أو كلمة عربية جوه عمود رقمي.</li>
+    <li><strong>سطور الإجماليات والخصومات:</strong> بتبان بند عادي، فتتحسب مرتين في المعادلة.</li>
+  </ul>
+  <p>يعني التحويل بيوفر حوالي 80% من الوقت، والـ20% الباقية هي المراجعة اللي بتفرق بين جدول سليم وجدول ناقص بند.</p>
+</section>
+
+<section class="art-section">
+  <h2 id="cm-s2">أول قرار: الملف نصّي ولا صورة؟</h2>
+  <p>قبل أي تحويل، جرّب تحدد نص بالماوس جوه الـPDF. لو النص بيتحدد، الملف نصّي والتحويل المباشر بيدي نتيجة كويسة. لو الصفحة صورة (سكان)، التحويل المباشر بيطلع صفحة فاضية أو حروف مبعثرة، وساعتها بتحتاج <a href="../../tools/image-to-text-ocr/">استخراج النص من الصورة</a> الأول، وبعدها تبني الجدول وتتراجع بإيدك.</p>
+  <p>ولو المقايسة جاية من لوحة أو مستند قديم، خد صورة أوضح بدل ما تحاول تحسّن الصورة القديمة: صفحة مائلة بدرجة صغيرة بتخلي الأعمدة تتزحلق في كل سطر.</p>
+</section>
+
+<section class="art-section">
+  <h2 id="cm-s3">خطوات السحب والمراجعة بالترتيب</h2>
+  <ol>
+    <li>افصل صفحات المقايسة بس في ملف واحد، من غير صفحات الرسومات.</li>
+    <li>عدّل ميل الصفحة قبل التحويل، لأن الميل بيزحلق الأعمدة.</li>
+    <li>حوّل الملف بـ<a href="../../tools/pdf-to-excel/">تحويل PDF إلى Excel</a>، ونزّل الـxlsx.</li>
+    <li>راجع الأعمدة: البند، الوحدة، الكمية، السعر، الإجمالي، لازم يكونوا خمس أعمدة مستقلة.</li>
+    <li>افرد الخلايا المدموجة، بحيث كل بند في سطر واحد.</li>
+    <li>أعد حساب الإجمالي بمعادلة (كمية × سعر) بدل ما تثق بالرقم المحوّل.</li>
+    <li>طابق مجموع البنود مع الإجمالي المطبوع في الـPDF، وفسّر أي فرق قبل ما تسعّر.</li>
+  </ol>
+  <figure>
+    <img src="diagram-pdf-to-excel.svg" alt="رسم يوضح ثلاث خطوات: صفحة مقايسة PDF فيها جدول مرسوم، ثم الجدول بعد التحويل إلى إكسل بخلايا مدموجة، ثم مطابقة مجموع البنود مع الإجمالي المطبوع وفرق 12,500 جنيه" width="680" height="410" loading="lazy">
+    <figcaption style="color:#aaa">التحويل ثم المراجعة: الأعمدة والخلايا المدموجة ومطابقة الإجمالي (شكل توضيحي).</figcaption>
+  </figure>
+</section>
+
+<section class="art-section">
+  <h2 id="cm-s4">مثال محسوب: مقايسة خمس بنود وفرق 12,500 جنيه</h2>
+  <p>مقايسة فيها خمس بنود، والأسعار افتراضية للتوضيح، والأرقام استرشادية:</p>
+  <table>
+    <thead><tr><th>البند</th><th>الوحدة</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th></tr></thead>
+    <tbody>
+      <tr><td>حفر وردم</td><td>م³</td><td>180</td><td>95</td><td>17,100</td></tr>
+      <tr><td>خرسانة عادية</td><td>م³</td><td>45</td><td>2,850</td><td>128,250</td></tr>
+      <tr><td>خرسانة مسلحة</td><td>م³</td><td>120</td><td>3,600</td><td>432,000</td></tr>
+      <tr><td>حديد تسليح</td><td>طن</td><td>12.5</td><td>41,000</td><td>512,500</td></tr>
+      <tr><td>شدة خشبية</td><td>م²</td><td>320</td><td>210</td><td>67,200</td></tr>
+    </tbody>
+  </table>
+  <p>مجموع البنود: <span class="formula-ltr">17,100 + 128,250 + 432,000 + 512,500 + 67,200 = 1,157,050</span> جنيه.</p>
+  <p>لكن الإجمالي المطبوع في الـPDF كان <span class="formula-ltr">1,144,550</span>، يعني فرق <span class="formula-ltr">12,500</span> جنيه، حوالي 1.08% من الإجمالي.</p>
+  <p>ولما رجعنا للـPDF، لقينا سطر «أعمال متنوعة» بـ12,500 جنيه كان في خلية مدموجة واتسقط في التحويل. الفرق هنا مش تقريب، هو بند كامل. ولو كنت بنيت عرضك على الرقم الناقص، كنت هتخسر البند ده في التسعير.</p>
+  <p>وبعد كده الضريبة: <span class="formula-ltr">1,157,050 × 14% = 161,987</span>، والإجمالي النهائي <span class="formula-ltr">1,319,037</span> جنيه.</p>
+</section>
+
+<section class="art-section">
+  <h2 id="cm-s5">أعطال التحويل الشائعة وحلها</h2>
+  <table>
+    <thead><tr><th>اللي بيظهر في الملف المحوّل</th><th>السبب</th><th>الحل</th></tr></thead>
+    <tbody>
+      <tr><td>بند واحد على ثلاث سطور</td><td>خلية مدموجة</td><td>دمج السطور في سطر واحد قبل أي حساب</td></tr>
+      <tr><td>«م³ 45» في خانة واحدة</td><td>عمودين لاصقين</td><td>فصل الوحدة عن الكمية بعمودين</td></tr>
+      <tr><td>1.250,50 بدل 1,250.50</td><td>فاصل عشري مختلف</td><td>توحيد الفاصلة قبل المعادلات</td></tr>
+      <tr><td>١٢٥٠ في عمود الكمية</td><td>أرقام هندية كنص</td><td>تحويل الأرقام لإنجليزية</td></tr>
+      <tr><td>الإجمالي بيتحسب مرتين</td><td>سطر إجمالي جوه الجدول</td><td>استبعاد سطور الإجماليات من المعادلة</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="art-section">
+  <h2 id="cm-s6">قائمة مراجعة قبل ما تعتمد الجدول</h2>
+  <ul>
+    <li>كل بند في سطر واحد، ومفيش خلية مدموجة.</li>
+    <li>خمس أعمدة مستقلة: البند، الوحدة، الكمية، السعر، الإجمالي.</li>
+    <li>الأرقام إنجليزية بفاصلة عشرية واحدة.</li>
+    <li>الوحدات موحدة: متر مربع، متر مكعب، طن، عدد.</li>
+    <li>الإجمالي محسوب بمعادلة، مش منقول من الـPDF.</li>
+    <li>مجموع البنود مطابق للإجمالي المطبوع، وأي فرق متفسّر.</li>
+    <li>نسخة الـPDF الأصلية محفوظة كمرجع للمطابقة بعد التسعير.</li>
+  </ul>
+  <p>ولو الجدول ده هيبدأ منه حصر كامل، راجع الأول <a href="../../articles/what-is-boq/">إيه هو الـBOQ</a> و<a href="../../articles/make-boq-from-scratch/">خطوات عمل مقايسة من الصفر</a>، لأن ترتيب البنود وبنود الهالك بيتحددوا قبل التسعير مش بعده.</p>
+</section>
+
+<section class="art-section">
+  <h2 id="cm-s7">أخطاء شائعة</h2>
+  <ul>
+    <li>الثقة في الإجمالي المحوّل من غير إعادة حساب.</li>
+    <li>تجاهل فرق صغير بين مجموع البنود والإجمالي المطبوع.</li>
+    <li>نسخ الأسعار من ملف قديم بدل نسخة المقايسة المعتمدة.</li>
+    <li>خلط الوحدات: سعر بالمتر والكمية بالمتر المربع.</li>
+    <li>تحويل صفحة سكان من غير OCR ولا مراجعة.</li>
+    <li>إرسال الجدول للعميل قبل مراجعة الإجمالي والضريبة.</li>
+    <li>حفظ ملف واحد بس، من غير نسخة من الـPDF الأصلي.</li>
+  </ul>
+</section>
+
+<section class="art-section" id="faq">
+  <h2 id="cm-s8">أسئلة شائعة</h2>
+  <h3>التحويل بيحافظ على الأرقام زي ما هي؟</h3>
+  <p>بيحافظ على معظمها، لكن الخلايا المدموجة وسطور الإجماليات هي اللي بتتسقط أو تتكرر، عشان كده المراجعة بعد التحويل إجبارية مش اختيارية.</p>
+  <h3>إمتى أحتاج OCR بدل التحويل المباشر؟</h3>
+  <p>لما النص في الـPDF ميتحددش بالماوس، يعني الصفحة صورة سكان. ساعتها استخرج النص الأول، وبعدها راجع الأرقام سطر بسطر.</p>
+  <h3>إزاي أتأكد إن مفيش بند ناقص؟</h3>
+  <p>عدّ البنود في الـPDF وقارنها بعدد سطور الجدول، وطابق مجموع البنود مع الإجمالي المطبوع. أي فرق لازم يتفسر ببند أو خصم، مش يتقفل بالتقريب.</p>
+  <h3>أسعار البنود بتتحدث إزاي؟</h3>
+  <p>من نسخة المقايسة المعتمدة، وأسعار المواد من <a href="../../prices/">صفحة أسعار الحديد والأسمنت</a> بتاريخ يوم التسعير، وتتكتب في الجدول بتاريخها.</p>
+</section>
+
+
+<section class="art-section art-outro">
+  <p>الخلاصة: التحويل من PDF لإكسل بيوفر الوقت، بس القيمة الحقيقية في المراجعة اللي بعده: أعمدة مستقلة، بند في كل سطر، أرقام موحدة، إجمالي محسوب بمعادلة، ومطابقة مع الإجمالي المطبوع. الفرق اللي بيسيبوه في الجدول هو اللي بيظهر بعدين في التسعير.</p>
+</section>
+
+      <div class="art-cta" data-funnel="1"><p>محتاج مراجعة مقايسة أو تحويل جدول كميات لملف إكسل شغال؟ ابعتلي الملف وأرجع لك بالجدول المراجع والملاحظات كتابةً.</p><a class="cta-button" href="https://wa.me/201069609878?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%81%D9%8A%20%D9%85%D9%82%D8%A7%D9%8A%D8%B3%D8%A9.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D9%84%D9%81%20%28PDF%20/%20%D8%B5%D9%88%D8%B1%20/%20%D8%A5%D9%83%D8%B3%D9%84%29%3A%0A%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%A8%D9%86%D9%88%D8%AF%3A%0A" target="_blank" rel="noopener">اطلب مراجعة عن طريق واتساب</a> <a class="cta-button" style="background:transparent;border:1px solid currentColor;color:var(--accent)" href="../../services/quantity-surveying/">تفاصيل خدمة الحصر</a></div>
+      <aside class="related"><h2 id="cm-s9">كمّل من هنا</h2><ul><li>أداة: <a href="../../tools/pdf-to-excel/">تحويل PDF إلى Excel: جداول المقايسات</a></li>
+<li>أداة: <a href="../../tools/image-to-text-ocr/">استخراج النص من الصورة OCR</a></li>
+<li>مقال: <a href="../../articles/what-is-boq/">إيه هو الـBOQ؟</a></li>
+<li>مقال: <a href="../../articles/make-boq-from-scratch/">خطوات عمل مقايسة من الصفر</a></li>
+<li>مقال: <a href="../../articles/shop-drawing-to-quantities/">من الشوب دروينج للكميات</a></li></ul></aside>
+    <div class="cm-share">
+  <h2>شارك المقال</h2>
+  <div class="cm-share-in">
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" target="_blank" rel="noopener" aria-label="فيسبوك"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.2-1.5 1.5-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.3H7.6V13h2.7v8h3.2Z"/></svg></a>
+    <a href="https://twitter.com/intent/tweet?url=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" target="_blank" rel="noopener" aria-label="إكس"><svg viewBox="0 0 24 24"><path d="M17.3 3h3.2l-7 8 8.2 10h-6.4l-5-6.1-5.7 6.1H1.4l7.5-8.6L1 3h6.6l4.5 5.6L17.3 3Zm-1.1 16h1.8L7.9 4.9H6L16.2 19Z"/></svg></a>
+    <a href="https://wa.me/?text=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+    <a href="https://t.me/share/url?url=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" target="_blank" rel="noopener" aria-label="لينكدإن"><svg viewBox="0 0 24 24"><path d="M4.9 3.5a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8ZM2.9 9.9h4V21h-4V9.9Zm6.6 0h3.8v1.5h.1c.5-.9 1.8-1.9 3.7-1.9 3.9 0 4.6 2.5 4.6 5.8V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.9Z"/></svg></a>
+    <a href="https://www.reddit.com/submit?url=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" target="_blank" rel="noopener" aria-label="ريديت"><svg viewBox="0 0 24 24"><path d="M22 12a2 2 0 0 0-3.4-1.4 11 11 0 0 0-5.6-1.7l1-4.4 3.1.7a1.6 1.6 0 1 0 .3-1.4l-3.9-.9-1.3 5.9a11 11 0 0 0-5.7 1.7A2 2 0 1 0 4 14c0 .3 0 .6.1.9-.1.3-.1.6-.1.9 0 3 3.6 5.4 8 5.4s8-2.4 8-5.4c0-.3 0-.6-.1-.9A2 2 0 0 0 22 12ZM8.4 13.7a1.3 1.3 0 1 1 2.6 0 1.3 1.3 0 0 1-2.6 0Zm7 3.5c-1 .9-2.6 1.1-3.4 1.1-.8 0-2.4-.2-3.4-1.1-.2-.2-.2-.4 0-.6.2-.2.4-.2.6 0 .6.6 1.8.8 2.8.8s2.2-.2 2.8-.8c.2-.2.4-.2.6 0 .2.2.2.4 0 .6Zm-.4-2.2a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Z"/></svg></a>
+    <a href="https://pinterest.com/pin/create/button/?url=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" target="_blank" rel="noopener" aria-label="بينترست"><svg viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 0-3.3 17.4c-.1-1-.2-2.5 0-3.6l1.1-4.6s-.3-.6-.3-1.4c0-1.3.8-2.3 1.7-2.3.8 0 1.2.6 1.2 1.4 0 .8-.5 2-.8 3.2-.2 1 .5 1.7 1.4 1.7 1.7 0 2.9-2.2 2.9-4.7 0-2-1.3-3.4-3.7-3.4a4.2 4.2 0 0 0-4.4 4.2c0 .8.3 1.4.6 1.8.1.2.2.3.1.5l-.2.9c0 .2-.2.3-.4.2-1.2-.5-1.8-1.9-1.8-3.5C7 8.3 9.2 5.2 13 5.2c3 0 5 2.2 5 4.6 0 3.1-1.7 5.4-4.3 5.4-.9 0-1.7-.5-2-1l-.5 2c-.2.7-.7 1.6-1 2.1A9 9 0 1 0 12 2Z"/></svg></a>
+    <a href="mailto:?body=https://mahmoudsaberabdelaleem-bit.github.io/builder-home/articles/boq-pdf-to-excel/" aria-label="بريد"><svg viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.6L19.8 6H4.2Z"/></svg></a>
+    <button type="button" aria-label="نسخ الرابط" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.setAttribute('aria-pressed','true')"><svg viewBox="0 0 24 24"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l2.1-2.1a3 3 0 0 1 4.3 4.3l-1.6 1.6 1.4 1.4 1.6-1.6a5 5 0 0 0-7.1-7.1l-2.1 2.1a1 1 0 0 0 1.4 1.4Zm2.8-2.8a1 1 0 0 1 0 1.4l-2.1 2.1a3 3 0 0 1-4.3-4.3l1.6-1.6L7.2 6.8 5.6 8.4a5 5 0 0 0 7.1 7.1l2.1-2.1a1 1 0 0 0-1.4-1.4Z"/></svg></button>
+  </div>
+</div>
+</article>
+  </main></div><aside class="cm-sidebar">
+  <div class="cm-widget cm-follow">
+    <a class="cm-follow-btn wa" href="https://wa.me/201069609878" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg> واتساب</a>
+    <a class="cm-follow-btn tg" href="https://t.me/technical_office_ar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg> تيليجرام</a>
+  </div>
+  <a class="cm-widget cm-feat" href="../../articles/boq-pdf-to-excel/">
+    <img src="../../assets/cover/articles-boq-pdf-to-excel.webp" alt="جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح" width="720" height="405" loading="lazy">
+    <div class="cm-feat-b"><span>حصر الكميات والمقايسات</span><h3>جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح</h3></div>
+  </a>
+  <div class="cm-widget"><h3 class="cm-w-title">الأكثر زيارة</h3><ol class="cm-pop cm-pop-views"><li><a href="../../prices/">أسعار الحديد والأسمنت النهاردة في مصر</a><b>84</b></li><li><a href="../../tools/slab-chair-height-calculator/">حاسبة ارتفاع كرسي الفلات سلاب واللبشة</a><b>81</b></li><li><a href="../../tools/">الحاسبات الهندسية</a><b>79</b></li><li><a href="../../tools/plan-to-3d/">من صورة البلان لمجسّم ثلاثي الأبعاد</a><b>40</b></li><li><a href="../../articles/slab-rebar-rates/">حساب كمية الحديد في السقف: العادي والهوردي والفلات بمعدلات ومثال محلول</a><b>37</b></li></ol><p class="cm-note">زيارات آخر ٧ أيام من counter.dev حتى 2026-12-17</p></div>
+  <div class="cm-widget cm-tabs">
+    <div class="cm-tabbtns" role="tablist">
+      <button type="button" data-tab="latest" aria-selected="true" role="tab">آخر المقالات</button>
+      <button type="button" data-tab="picks" aria-selected="false" role="tab">مقالات مختارة</button>
+    </div>
+    <div class="cm-tabpanel on" data-panel="latest"><ol class="cm-pop"><li><a href="../../articles/boq-pdf-to-excel/">جدول المقايسة من PDF لإكسل: إزاي تسحبه وتراجعه صح</a></li><li><a href="../../articles/khazira-setting-out/">الخنزيرة: إزاي توقّع المبنى على الأرض من غير أخطاء</a></li><li><a href="../../articles/beam-rebar-quantities/">حساب حديد الكمرة: الفرش والغطاء والكانات بالكيلو</a></li><li><a href="../../articles/column-bars-clear-spacing/">المسافة الصافية بين أسياخ العمود: إزاي تحسبها قبل الصب</a></li></ol></div>
+    <div class="cm-tabpanel" data-panel="picks"><ol class="cm-pop"><li><a href="../../articles/plaster-acceptance-checklist/">استلام المحارة: قائمة فحص قبل الدهان وحساب السمك الزايد</a></li><li><a href="../../articles/concrete-price-analysis/">تحليل بنود الأسعار: إزاي تحسب سعر المتر المكعب للخرسانة المسلحة</a></li><li><a href="../../articles/make-boq-from-scratch/">خطوات عمل مقايسة لمشروع مبنى سكني من الصفر</a></li><li><a href="../../articles/statement-mistakes/">7 أخطاء شائعة في المستخلصات بتخسّر المقاول فلوس</a></li></ol></div>
+  </div>
+  <div class="cm-widget">
+    <h3 class="cm-w-title">الأقسام</h3>
+    <ul class="cm-cats"><li><a href="../../sections/quantity-surveying/"><span>حصر الكميات والمقايسات</span><b>18</b></a></li><li><a href="../../sections/site-works/"><span>أعمال الموقع والتنفيذ</span><b>10</b></a></li><li><a href="../../sections/shop-drawings/"><span>الشوب دروينج والتفصيل الإنشائي</span><b>11</b></a></li><li><a href="../../sections/buildings-finishing/"><span>المباني والتشطيبات</span><b>7</b></a></li><li><a href="../../sections/contracts-management/"><span>العقود والإدارة</span><b>6</b></a></li><li><a href="../../sections/quality-handover/"><span>الجودة واستلام الموقع</span><b>7</b></a></li><li><a href="../../sections/tools-and-calculators/"><span>أدوات</span><b>5</b></a></li><li><a href="../../sections/statements-cost-tracking/"><span>المستخلصات ومتابعة التكاليف</span><b>5</b></a></li><li><a href="../../sections/technical-office/"><span>المكتب الفني</span><b>2</b></a></li></ul>
+  </div>
+  <div class="cm-widget cm-about">
+    <img src="../../assets/icon-192.png" alt="المكتب الفني بالعربي" width="52" height="52" loading="lazy">
+    <p>موقع عملي للمكتب الفني والمقاول: حاسبات كميات وتشطيبات، أسعار مواد بمصدر وتاريخ، ومقالات من الشغل اليومي. م. محمود صابر، مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي.</p>
+    <div class="cm-social">
+      <a href="https://wa.me/201069609878" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.6-4.2-.2-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <a href="https://t.me/technical_office_ar" target="_blank" rel="noopener" aria-label="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 19 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.5 8.3-7.5c.4-.3-.1-.5-.6-.2L7.4 13l-4.4-1.4c-1-.3-1-1 .2-1.4l17-6.6c.8-.3 1.5.2 1.7 1.7Z"/></svg></a>
+      <a href="../../contact/" aria-label="راسلنا"><svg viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.6L19.8 6H4.2Z"/></svg></a>
+    </div>
+  </div>
+</aside></div>
+  <footer class="cm-footer">
+  <div class="cm-footer-in">
+    <div>
+      <div class="cm-footer-brand">
+        <img src="../../assets/icon-192.png" alt="" width="40" height="40" loading="lazy">
+        <div><strong>المكتب الفني بالعربي</strong><span>م. محمود صابر · مهندس مدني · خبير أعمال المكتب الفني وإدارة المشاريع والتحول الرقمي</span></div>
+      </div>
+      <p>حاسبات كميات وتشطيبات ومستخلصات مجانية، وأسعار حديد وأسمنت بمصدر وتاريخ كل رقم، ومقالات عملية في أعمال المكتب الفني من م. محمود صابر.</p>
+    </div>
+    <div>
+      <h3>أقسام الموقع</h3>
+      <ul><li><a href="../../articles/">المقالات</a></li><li><a href="../../tools/">الحاسبات والأدوات</a></li><li><a href="../../prices/">أسعار المواد</a></li><li><a href="../../services/">الخدمات</a></li><li><a href="../../about/">عن المهندس</a></li></ul>
+    </div>
+    <div>
+      <h3>تواصل</h3>
+      <ul>
+        <li><a href="https://wa.me/201069609878" target="_blank" rel="noopener">واتساب: 01069609878</a></li>
+        <li><a href="https://t.me/technical_office_ar" target="_blank" rel="noopener">قناة تيليجرام</a></li>
+        <li><a href="../../contact/">صفحة التواصل</a></li>
+        <li><a href="../../quote/">اطلب مقايسة</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cm-footer-bottom">
+    <div>
+      <a href="../../">الرئيسية</a>
+      <a href="../../articles/">المقالات</a>
+      <a href="../../tools/">الحاسبات</a>
+      <a href="../../prices/">الأسعار</a>
+      <a href="../../services/">الخدمات</a>
+      <a href="../../site-index/">فهرس الموقع</a>
+      <a href="../../privacy/">سياسة الخصوصية</a>
+      <a href="../../terms/">اتفاقية الاستخدام</a>
+      <a href="../../contact/">راسلنا</a>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/theme.js" defer></script>
+</body>
+</html>
