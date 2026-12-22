@@ -432,7 +432,7 @@ gtag('config', 'G-HV4ZL11CNP');
     }
   };
 
-  stopBtn.onclick=function(){stopped=true;out.textContent='جاري الإيقاف بعد الصفحة الحالية...';};
+  stopBtn.onclick=function(){if(!running)return;stopped=true;out.textContent='جاري الإيقاف بعد الصفحة الحالية...';};
 
   cp.onclick=function(){
     var t=allText();
