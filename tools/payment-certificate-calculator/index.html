@@ -113,6 +113,8 @@ gtag('config', 'G-HV4ZL11CNP');
           <label><span class="lbl-text">قيمة الأعمال في المستخلصات السابقة (تراكمي)</span><input id="prev" type="number" min="0" step="any" value="600000"><small class="field-hint" id="prev-hint">القيمة: <span class="num-fmt">600,000</span></small></label>
           <label><span class="lbl-text">نسبة المحتجز (ضمان أعمال) (%)</span><input id="ret" type="number" min="0" step="any" value="5"><small class="field-hint">من أعمال المستخلص الحالي (%)</small></label>
           <label><span class="lbl-text">نسبة استرداد الدفعة المقدمة (%)</span><input id="adv" type="number" min="0" step="any" value="10"><small class="field-hint">من أعمال المستخلص الحالي (%)</small></label>
+          <label><span class="lbl-text">إجمالي الدفعة المقدمة (ج.م)</span><input id="advtot" type="number" min="0" step="any" value="0"><small class="field-hint">اختياري — لو صفر، الاسترداد بيتحسب بالنسبة بس</small></label>
+          <label><span class="lbl-text">المسترد منها سابقًا (ج.م)</span><input id="advprev" type="number" min="0" step="any" value="0"><small class="field-hint">اللي اترد في مستخلصات قبل كده</small></label>
           <label><span class="lbl-text">نسبة خامات موردة للموقع (%)</span><input id="mat" type="number" min="0" step="any" value="0"><small class="field-hint">تضاف على أعمال المستخلص الحالي (%) حسب بند عقدك</small></label>
           <label><span class="lbl-text">غرامات أو خصومات أخرى (مبلغ)</span><input id="oth" type="number" min="0" step="any" value="0"><small class="field-hint" id="oth-hint">القيمة: <span class="num-fmt">0</span> (مبلغ مقطوع)</small></label>
           <label><span class="lbl-text">ضريبة تضاف (%)</span><input id="vat" type="number" min="0" step="any" value="0"><small class="field-hint">مثل القيمة المضافة حسب عقدك</small></label>
@@ -139,7 +141,8 @@ gtag('config', 'G-HV4ZL11CNP');
         <ul>
           <li><strong>أعمال المستخلص الحالي</strong> = الأعمال التراكمية حتى تاريخه − الأعمال في المستخلصات السابقة.</li>
           <li><strong>الخامات الموردة للموقع</strong> تضاف كنسبة من أعمال المستخلص الحالي عندما ينص العقد على صرف قيمة الخامات المخزنة، وتُخصم أو تُسوّى بعد دخولها في الأعمال. النسبة وشروطها من بند عقدك.</li>
-          <li><strong>المحتجز واسترداد الدفعة المقدمة</strong> يتحسبوا هنا كنسبة من أعمال المستخلص الحالي. بعض العقود تحسبهم على التراكمي أو بنظام مختلف، فاتبع بند عقدك.</li>
+          <li><strong>المحتجز واسترداد الدفعة المقدمة</strong> يتحسبوا هنا كنسبة من أعمال المستخلص الحالي. لو دخّلت <strong>إجمالي الدفعة المقدمة</strong> و<strong>المسترد منها سابقًا</strong>، الاسترداد بيتقفل على المتبقي من الدفعة ومش بيتعداه. بعض العقود تحسبهم على التراكمي أو بنظام مختلف، فاتبع بند عقدك.</li>
+          <li><strong>الضرائب بتتحسب على المستحق قبل الضرائب</strong> (الأعمال + الخامات الموردة − المحتجز والاسترداد والخصومات)، مش على قيمة الأعمال لوحدها. لو عقدك بيحسبها على الأعمال، اطرح الفرق مع محاسبك.</li>
           <li><strong>الضرائب:</strong> النسب كلها مدخلة منك وافتراضيها صفر. الحاسبة لا تفترض نسبة ضريبة معينة ولا تغني عن مراجعة المحاسب.</li>
           <li><strong>الحاسبة لا تراجع الكميات.</strong> قيمة الأعمال لازم تيجي من مستخلص كميات مراجع. شوف: <a href="../../articles/subcontractor-statement/">إزاي تعمل مستخلص مقاول الباطن</a> و<a href="../../articles/statement-mistakes/">أخطاء المستخلصات الشائعة</a>.</li>
         </ul>
@@ -244,13 +247,16 @@ gtag('config', 'G-HV4ZL11CNP');
   function bad(o){o.innerHTML='أدخل أرقامًا صحيحة (صفر أو أكبر).';}
 
   function pay(p){
-    var cur=p.cum-p.prev, ret=cur*p.ret/100, adv=cur*p.adv/100, mat=cur*p.mat/100, ded=ret+adv+p.oth;
-    var base=cur+mat-ded, vat=cur*p.vat/100, wht=cur*p.wht/100, net=base+vat-wht;
-    return {cur:cur,ret:ret,adv:adv,mat:mat,oth:p.oth,ded:ded,base:base,vat:vat,wht:wht,net:net};
+    var cur=p.cum-p.prev, ret=cur*p.ret/100, mat=cur*p.mat/100;
+    var advRaw=cur*p.adv/100;
+    var adv=(p.advtot>0)?Math.max(0,Math.min(advRaw,p.advtot-p.advprev)):advRaw;
+    var ded=ret+adv+p.oth;
+    var base=cur+mat-ded, vat=base*p.vat/100, wht=base*p.wht/100, net=base+vat-wht;
+    return {cur:cur,ret:ret,adv:adv,advRaw:advRaw,mat:mat,oth:p.oth,ded:ded,base:base,vat:vat,wht:wht,net:net};
   }
   root.PayCalc={pay:pay};
   if(typeof document==='undefined')return;
-  var ids=['cum','prev','ret','adv','mat','oth','vat','wht'], lastText='';
+  var ids=['cum','prev','ret','adv','advtot','advprev','mat','oth','vat','wht'], lastText='';
   function updateHint(id,suffix){
     var v=num($(id).value),el=$(id+'-hint');
     if(!el)return;
@@ -265,12 +271,13 @@ gtag('config', 'G-HV4ZL11CNP');
     var r=pay(p);
     o.innerHTML='<div>قيمة أعمال هذا المستخلص: <b>'+f(r.cur,2)+'</b></div>'+
     '<div>المحتجز: <b>'+f(r.ret,2)+'</b> · استرداد الدفعة المقدمة: <b>'+f(r.adv,2)+'</b> · خصومات أخرى: <b>'+f(r.oth,2)+'</b></div>'+
+    (p.advtot>0&&r.adv<r.advRaw?'<div>الاسترداد مقفول على المتبقي من الدفعة المقدمة: <b>'+f(r.advtot-p.advprev,2)+'</b> من أصل <b>'+f(r.advRaw,2)+'</b> بالنسبة</div>':'')+
     '<div>خامات موردة للموقع تضاف: <b>'+f(r.mat,2)+'</b></div>'+
     '<div>إجمالي الخصومات: <b>'+f(r.ded,2)+'</b> · صافي بعد الخصومات والإضافات: <b>'+f(r.base,2)+'</b></div>'+
     '<div>ضريبة تضاف: <b>'+f(r.vat,2)+'</b> · ضريبة تخصم: <b>'+f(r.wht,2)+'</b></div>'+
     '<div class="big">صافي المستحق: '+f(r.net,2)+'</div>'+
-    '<div class="calc-formula">أعمال المستخلص = التراكمي − السابق · الصافي = الأعمال + الخامات بالموقع − (المحتجز + الاسترداد + أخرى) + الضريبة المضافة − الضريبة المخصومة</div>';
-    lastText='ملخص المستخلص الجاري:\nالأعمال التراكمية: '+f(p.cum,2)+' | السابقة: '+f(p.prev,2)+'\nقيمة أعمال هذا المستخلص: '+f(r.cur,2)+'\nالمحتجز ('+f(p.ret,2)+'%): '+f(r.ret,2)+' | استرداد الدفعة المقدمة ('+f(p.adv,2)+'%): '+f(r.adv,2)+' | خصومات أخرى: '+f(r.oth,2)+'\nخامات موردة للموقع ('+f(p.mat,2)+'%): '+f(r.mat,2)+'\nإجمالي الخصومات: '+f(r.ded,2)+'\nضريبة تضاف: '+f(r.vat,2)+' | ضريبة تخصم: '+f(r.wht,2)+'\nصافي المستحق: '+f(r.net,2);
+    '<div class="calc-formula">أعمال المستخلص = التراكمي − السابق · الاسترداد = أقل من (النسبة × الأعمال) والمتبقي من الدفعة المقدمة · الصافي = الأعمال + الخامات بالموقع − (المحتجز + الاسترداد + أخرى) + الضريبة المضافة − الضريبة المخصومة، والضريبتين على المستحق قبل الضرائب (الأعمال + الخامات − الخصومات)</div>';
+    lastText='ملخص المستخلص الجاري:\nالأعمال التراكمية: '+f(p.cum,2)+' | السابقة: '+f(p.prev,2)+'\nقيمة أعمال هذا المستخلص: '+f(r.cur,2)+'\nالمحتجز ('+f(p.ret,2)+'%): '+f(r.ret,2)+' | استرداد الدفعة المقدمة ('+f(p.adv,2)+'%): '+f(r.adv,2)+(p.advtot>0?' (مقفول على المتبقي من الدفعة '+f(r.advtot-p.advprev,2)+')':'')+' | خصومات أخرى: '+f(r.oth,2)+'\nخامات موردة للموقع ('+f(p.mat,2)+'%): '+f(r.mat,2)+'\nإجمالي الخصومات: '+f(r.ded,2)+'\nضريبة تضاف: '+f(r.vat,2)+' | ضريبة تخصم: '+f(r.wht,2)+'\nصافي المستحق: '+f(r.net,2);
   };
   $('copy-res').onclick=function(){
     if(!lastText)return;
