@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-label="ثلاث خطوات لحصر الجبس بورد: مساحة السقف، ثم عدد الألواح من مقاس اللوح، ثم الهيكل المعدني">
+<rect width="680" height="410" fill="#f7f9fc"/>
+<text x="664" y="30" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="17" font-weight="700" fill="#12233d">من مساحة السقف لعدد الألواح والهيكل</text>
+<rect x="470" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="470" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="470" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="640" cy="67" r="13" fill="#ffffff"/><text x="640" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">1</text><text x="618" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">مساحة السقف</text><text x="648" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">الفراغات + البروزات</text>
+<rect x="510" y="150" width="112" height="86" fill="#eef2f7" stroke="#4a5568" stroke-width="2"/>
+<rect x="526" y="220" width="80" height="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="566.0" y="190" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="14" font-weight="700" fill="#12233d">30.00 م²</text>
+<text x="566.0" y="258" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#3b4a5e">6.00 في 5.00 م</text>
+<text x="648" y="292" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#1d4ed8" font-weight="700">الشريط الأزرق = بروز</text>
+<text x="648" y="314" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#12233d">بيت نور: 2.40 م²</text>
+<text x="648" y="334" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#7b8794">+ جوانبه الرأسية</text>
+<rect x="250" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="250" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="250" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="420" cy="67" r="13" fill="#ffffff"/><text x="420" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">2</text><text x="398" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">عدد الألواح</text><text x="428" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">مساحة اللوح والهالك</text>
+<rect x="292" y="150" width="110" height="64" fill="#e8f0fe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="347.0" y="187.0" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" font-weight="700" fill="#12233d">2.88 م²</text>
+<text x="347.0" y="234" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#3b4a5e">1.20 في 2.40 م</text>
+<text x="428" y="292" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#12233d">50 ÷ 2.88 = 17.36</text>
+<text x="428" y="314" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#12233d">× 1.10 = 19.10</text>
+<text x="428" y="336" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#1d4ed8" font-weight="700">يعني 20 لوح</text>
+<rect x="30" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="30" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="30" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="200" cy="67" r="13" fill="#ffffff"/><text x="200" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">3</text><text x="178" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">الهيكل المعدني</text><text x="208" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">أوميجا وحامل وزاوية</text>
+<rect x="56" y="152" width="142" height="84" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="91.5" y1="152" x2="91.5" y2="236" stroke="#93b4f5" stroke-width="1.4"/>
+<line x1="127.0" y1="152" x2="127.0" y2="236" stroke="#93b4f5" stroke-width="1.4"/>
+<line x1="162.5" y1="152" x2="162.5" y2="236" stroke="#93b4f5" stroke-width="1.4"/>
+<line x1="56" y1="180.0" x2="198" y2="180.0" stroke="#1d4ed8" stroke-width="1.8"/>
+<line x1="56" y1="208.0" x2="198" y2="208.0" stroke="#1d4ed8" stroke-width="1.8"/>
+<circle cx="91.5" cy="180.0" r="3" fill="#e8837b"/>
+<circle cx="91.5" cy="208.0" r="3" fill="#e8837b"/>
+<circle cx="127.0" cy="180.0" r="3" fill="#e8837b"/>
+<circle cx="127.0" cy="208.0" r="3" fill="#e8837b"/>
+<circle cx="162.5" cy="180.0" r="3" fill="#e8837b"/>
+<circle cx="162.5" cy="208.0" r="3" fill="#e8837b"/>
+<line x1="194" y1="258" x2="194" y2="246" stroke="#93b4f5" stroke-width="2"/>
+<text x="180" y="256" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#3b4a5e">أوميجا (رأسي)</text>
+<line x1="187" y1="274" x2="201" y2="274" stroke="#1d4ed8" stroke-width="2"/>
+<text x="180" y="278" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#3b4a5e">حامل رئيسي (أفقي)</text>
+<circle cx="194" cy="296" r="3.2" fill="#e8837b"/>
+<text x="180" y="300" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#3b4a5e">معلقات</text>
+<rect x="188" y="313" width="12" height="10" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<text x="180" y="322" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#3b4a5e">زاوية محيطية</text>
+<path d="M466 200 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M434 200 l10 -7 v14 z" fill="#1d4ed8"/>
+<path d="M246 200 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M214 200 l10 -7 v14 z" fill="#1d4ed8"/>
+<text x="664" y="372" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#7b8794">المقاسات والمعدلات استرشادية للتوضيح فقط</text>
+</svg>

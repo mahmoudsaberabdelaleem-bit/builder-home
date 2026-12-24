@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-label="ثلاثة بنود في حصر الرخام: أرضية ووزرة، درجة سلم بنائمة وقائمة، وسطح مطبخ">
+<rect width="680" height="410" fill="#f7f9fc"/>
+<text x="664" y="30" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="17" font-weight="700" fill="#12233d">تلات بنود بوحدات مختلفة في جدول الرخام</text>
+<rect x="470" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="470" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="470" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="640" cy="67" r="13" fill="#ffffff"/><text x="640" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">1</text><text x="618" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">الأرضية والوزرة</text><text x="648" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#4a5568">الأرضية م² والوزرة م.ط</text>
+<rect x="508" y="140" width="118" height="96" fill="#eef2f7" stroke="#4a5568" stroke-width="2"/>
+<rect x="508" y="140" width="118" height="96" fill="none" stroke="#1d4ed8" stroke-width="5" stroke-opacity="0.55"/>
+<text x="567.0" y="193.0" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="14" font-weight="700" fill="#12233d">27.00 م²</text>
+<text x="567.0" y="258" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#3b4a5e">6.00 في 4.50 م</text>
+<text x="648" y="290" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#1d4ed8" font-weight="700">الإطار الأزرق = الوزرة</text>
+<text x="648" y="310" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13.5" fill="#12233d">وزرة: 20.10 م.ط</text>
+<text x="648" y="330" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#7b8794">المحيط ناقص الأبواب</text>
+<rect x="250" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="250" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="250" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="420" cy="67" r="13" fill="#ffffff"/><text x="420" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">2</text><text x="398" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">درجة السلم</text><text x="428" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#4a5568">نائمة + قائمة = مسطح</text>
+<path d="M284 268 h62 v-36 h62 v-36 h62" fill="none" stroke="#4a5568" stroke-width="2.4"/>
+<path d="M284 268 h62 v-36 h62 v-36 h62 v72 h-186 z" fill="#eef2f7" opacity="0.8"/>
+<line x1="284" y1="259" x2="346" y2="259" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="315.0" y="252" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#1d4ed8">0.30</text>
+<line x1="355" y1="268" x2="355" y2="232" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="360" y="254.0" text-anchor="start" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#1d4ed8">0.16</text>
+<text x="428" y="300" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13.5" fill="#12233d">المقايسة: 16 × 1.20 = 19.20 م.ط</text>
+<text x="428" y="320" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13.5" fill="#12233d">الشراء: 19.20 × 0.46 = 8.83 م²</text>
+<rect x="30" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="30" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="30" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="200" cy="67" r="13" fill="#ffffff"/><text x="200" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">3</text><text x="178" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">سطح المطبخ</text><text x="208" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#4a5568">م.ط بعرض 60 سم</text>
+<rect x="56" y="180" width="142" height="58" rx="4" fill="#f1f5f9" stroke="#4a5568" stroke-width="2"/>
+<rect x="74" y="194" width="34" height="30" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+<rect x="130" y="194" width="34" height="30" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="127.0" y="258" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#3b4a5e">5.00 م</text>
+<text x="127.0" y="170" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#3b4a5e">عرض 0.60 م</text>
+<text x="208" y="276" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13.5" fill="#12233d">المقايسة: 5.00 م.ط</text>
+<text x="208" y="298" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13.5" fill="#12233d">المساحة: 5.00 × 0.60 = 3.00 م²</text>
+<text x="208" y="322" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#7b8794">+ وزرة خلفية وفتحات</text>
+<path d="M466 200 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M434 200 l10 -7 v14 z" fill="#1d4ed8"/>
+<path d="M246 200 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M214 200 l10 -7 v14 z" fill="#1d4ed8"/>
+<text x="664" y="372" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#7b8794">المقاسات والنسب استرشادية للتوضيح فقط</text>
+</svg>
