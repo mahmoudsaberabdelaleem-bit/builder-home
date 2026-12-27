@@ -2,7 +2,7 @@
 """Single source for Egypt steel/cement prices: data/prices.json.
 Run `python3 render_prices.py` after adding a point to egypt.history. It rewrites every place that shows those
 numbers (prices/index.html, the homepage widget, items[] in the JSON). `--check` fails if any page differs."""
-import json,os,re,sys
+import json,os,re,sys,datetime
 R=os.path.dirname(os.path.abspath(__file__));os.chdir(R)
 J="data/prices.json";P="prices/index.html";HOME="index.html"
 MON={1:"يناير",2:"فبراير",3:"مارس",4:"أبريل",5:"مايو",6:"يونيو",7:"يوليو",8:"أغسطس",9:"سبتمبر",10:"أكتوبر",11:"نوفمبر",12:"ديسمبر"}
@@ -101,6 +101,14 @@ def rng():
 def dtext(k):
     v=round(L[k]-Pv[k],2)
     return "مفيش تغير عن التحديث اللي قبله" if v==0 else f"{sgn(v)} جنيه عن التحديث اللي قبله"
+def stale_note():
+    """لو آخر نقطة مش بتاريخ النهاردة، الصفحة تقول كده صريح بدل ما تقدمها كأنها أسعار اليوم."""
+    today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).date().isoformat()
+    if L["date"]==today: return ""
+    return ('<p class="src" style="margin-top:10px"><strong>آخر تقرير أسعار متاح من المصدر بتاريخ '+dar(L["date"])
+            +'</strong> — مفيش تقرير جديد بتاريخ النهاردة. الصفحة بتتحدّث من الأحد للخميس، والجمعة والسبت مفيش تقارير أسعار جديدة، '
+            'فالأرقام اللي فوق هي آخر أرقام معلنة ومش أسعار اليوم.</p>')
+
 def answer():
     lo,hi=rng(); d={n:round(L[k]-Pv[k],2) for k,n in NAMES}
     if all(v==0 for v in d.values()): chg="مفيش تغير عن التحديث اللي قبله"
@@ -108,7 +116,7 @@ def answer():
     return ('<p class="answer"><strong>آخر تحديث '+dar(L["date"])+'.</strong> سعر طن حديد عز <strong>'
      +num(L["ezz"])+' جنيه</strong>، والحديد الاستثماري <strong>'+num(L["investment"])+' جنيه</strong>، والأسمنت الرمادي (متوسط) <strong>'
      +num(L["cement"])+' جنيه</strong>. النطاق المسجل للحديد عندنا من '+num(lo)+' لـ '+num(hi)+' جنيه للطن. '+chg
-     +'. الأرقام استرشادية، واسأل الموزع على سعر النهاردة قبل ما تشتري.</p>')
+     +'. الأرقام استرشادية، واسأل الموزع على سعر النهاردة قبل ما تشتري.</p>'+stale_note())
 def faqs():
     lo,hi=rng()
     return [
@@ -156,28 +164,11 @@ def products():
     out.append(block("الأسمنت الرمادي","cement"," الرقم متوسط من نفس التقرير، وبيتحرك على مقياسه لوحده بعيد عن الحديد."))
     return "\n".join(out)
 
-def intnum(x): return f"{round(x):,}"
-def head_meta(s):
-    """Title/description/OG/Twitter follow the latest price point so SERP text never goes stale."""
-    t=f'أسعار الحديد والأسمنت اليوم في مصر — {dar(L["date"])}'
-    ds=(f'سعر طن حديد عز {intnum(L["ezz"])} جنيه والاستثماري {intnum(L["investment"])} والأسمنت الرمادي {intnum(L["cement"])} '
-        f'— آخر تحديث {dar(L["date"])}، بمصدر كل رقم والتغير عن التحديث اللي قبله.')
-    s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+t+'</title>',s,count=1,flags=re.S)
-    for pat in [r'(<meta name="description" content=")[^"]*(")',
-                r'(<meta property="og:description" content=")[^"]*(")',
-                r'(<meta name="twitter:description" content=")[^"]*(")']:
-        s=re.sub(pat,lambda m:m.group(1)+ds+m.group(2),s,count=1)
-    for pat in [r'(<meta property="og:title" content=")[^"]*(")',
-                r'(<meta name="twitter:title" content=")[^"]*(")']:
-        s=re.sub(pat,lambda m:m.group(1)+t+m.group(2),s,count=1)
-    return s
-
 def render():
     out={}
     s=open(P,encoding="utf-8").read()
     s=between(s,"PR-TABLE",table().rstrip("\n")); s=between(s,"PR-SRC",srcp()); s=between(s,"PR-CMP",cmp_())
     s=between(s,"PR-ANSWER",answer()); s=between(s,"PR-PRODUCTS",products()); s=between(s,"PR-FAQ",faq())
-    s=head_meta(s)
     m=re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)',s,re.S); ld=json.loads(m.group(2))
     for g in ld["@graph"]:
         if g.get("@type")=="WebPage": g["dateModified"]=L["date"]
