@@ -838,7 +838,7 @@ table.uc-ref b{color:var(--cm-blue);direction:ltr;unicode-bidi:plaintext}
 .art-cta a{color:#fff}
 
 /* ============ light-theme contrast + responsive fixes (review 31 Dec 2026) ============ */
-html:not([data-theme="dark"]) .site-nav{background:var(--cm-white);border-bottom:1px solid var(--cm-line);box-shadow:var(--cm-shadow)}
+html:not([data-theme="dark"]) .site-nav{background:var(--cm-white)!important;border-bottom:1px solid var(--cm-line)!important;border-image:none!important;box-shadow:var(--cm-shadow)!important}
 html:not([data-theme="dark"]) .site-nav-links a{color:var(--text)}
 html:not([data-theme="dark"]) .site-nav-links a:hover{color:var(--cm-blue)}
 html:not([data-theme="dark"]) .site-nav-links a.active{color:var(--cm-blue);background:rgba(37,95,244,.10)}
