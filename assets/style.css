@@ -381,7 +381,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 480px) { .art-header:not(:has(.art-meta))::before { font-size: .8rem; } }
 
 @media print {
-  .site-nav, .ad-slot, footer, .btn-print, .btn-copy, .calc-btn, .cta-bridge-card, .art-cta { display: none !important; }
+  .site-nav, .ad-slot, footer, .btn-print, .btn-copy, .calc-btn, .cta-bridge-card, .art-cta, .art-cover { display: none !important; }
   body { background: #fff !important; color: #111 !important; }
   .calc-box, .pc, .calc-result { background: #fff !important; color: #111 !important; border-color: #aaa !important; }
 }
+
+/* ===== صورة الغلاف داخل صفحة المقال/الخدمة/الأداة ===== */
+.art-cover{margin:0 0 26px}
+.art-cover img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(127,127,127,.28);box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.cost-wrap .art-cover{max-width:720px;margin:0 auto 26px}
+@media (max-width:640px){.art-cover{margin-bottom:18px}.art-cover img{border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.10)}}
