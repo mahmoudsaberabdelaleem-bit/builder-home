@@ -901,3 +901,13 @@ html:not([data-theme="dark"]) .cm-search input{background:var(--cm-soft);border-
   .table-scroll tr>*:nth-child(6)::before{content:"الإجمالي"}
   .table-scroll td input[type=number]{width:120px!important}
 }
+/* light theme: menubar + footer bars use the surface colours, links dark and readable */
+html:not([data-theme="dark"]) .cm-menubar{background:var(--cm-white)!important;box-shadow:0 1px 0 var(--cm-line)!important}
+html:not([data-theme="dark"]) .cm-menu{background:var(--cm-white)}
+html:not([data-theme="dark"]) .cm-item>a{color:var(--text)!important}
+html:not([data-theme="dark"]) .cm-item>a:hover,html:not([data-theme="dark"]) .cm-item.active>a{background:var(--cm-soft)!important;color:var(--cm-blue)!important}
+html:not([data-theme="dark"]) .cm-dark,html:not([data-theme="dark"]) .cm-burger{background:var(--cm-soft)!important;color:var(--text)!important;border:1px solid var(--cm-line)!important}
+html:not([data-theme="dark"]) .cm-footer{background:var(--cm-soft)!important;color:var(--cm-body)!important}
+html:not([data-theme="dark"]) .cm-footer a{color:var(--cm-blue)!important}
+html:not([data-theme="dark"]) .cm-footer h3,html:not([data-theme="dark"]) .cm-footer strong{color:var(--text)!important}
+html:not([data-theme="dark"]) .cm-footer-bottom{border-top:1px solid var(--cm-line)!important}
