@@ -220,21 +220,3 @@
     sl.scrollBy({ left: (rtl ? -dir : dir) * w, behavior: 'smooth' });
   });
 })();
-/* mobile: first tap opens a nav dropdown, second tap follows the link */
-(function () {
-  var mq = window.matchMedia('(max-width:900px)');
-  document.addEventListener('click', function (e) {
-    if (!mq.matches) return;
-    var a = e.target.closest ? e.target.closest('.cm-item > a') : null;
-    if (!a) return;
-    var item = a.parentElement;
-    if (!item.querySelector('.cm-drop')) return;
-    if (!item.classList.contains('open')) {
-      e.preventDefault();
-      var open = document.querySelectorAll('.cm-item.open');
-      for (var i = 0; i < open.length; i++) { if (open[i] !== item) open[i].classList.remove('open'); }
-      item.classList.add('open');
-      a.setAttribute('aria-expanded', 'true');
-    }
-  }, true);
-})();

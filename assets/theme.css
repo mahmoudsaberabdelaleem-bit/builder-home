@@ -920,4 +920,11 @@ html:not([data-theme="dark"]) .cm-search button{color:var(--text)!important}
   html:not([data-theme="dark"]) .cm-item.open > .cm-drop{background:var(--cm-soft)}
   .cm-item.open > a svg{transform:rotate(180deg)}
   .cm-item > a svg{transition:transform .18s ease}
+}/* mobile: submenus are always visible inside the opened menu (touch friendly, no hover needed) */
+@media (max-width:900px){
+  .cm-menu .cm-item{display:block}
+  .cm-menu .cm-item > a{justify-content:space-between;width:100%;height:auto;padding:11px 16px}
+  .cm-menu .cm-item > .cm-drop{display:block!important;position:static;min-width:0;border:0;border-radius:0;box-shadow:none;background:var(--cm-soft);padding:2px 0 8px}
+  .cm-menu .cm-item > .cm-drop a{padding:8px 30px;font-size:.84rem;color:var(--text)}
+  .cm-menu .cm-item > a svg{opacity:.4}
 }
