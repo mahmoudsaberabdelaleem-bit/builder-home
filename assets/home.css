@@ -3,7 +3,7 @@
         :root {
             --primary-color: #0a0a0a;
             --secondary-color: #1c1c1c;
-            --accent-color: #d4af37;
+            --accent-color: var(--gold-ink);
             --text-light: #f4f4f4;
             --text-muted: #aaaaaa;
             --font-heading: 'Playfair Display', 'Cairo', sans-serif;
@@ -527,7 +527,7 @@
 /* ===== Professional polish layer (2026-11-26) ===== */
 .site-nav{background:rgba(10,10,10,.82)!important;-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent!important;border-image:linear-gradient(90deg,transparent,rgba(212,175,55,.55),transparent) 1;box-shadow:0 6px 24px rgba(0,0,0,.35)}
 .site-nav-brand{display:inline-flex;align-items:center;gap:12px;letter-spacing:.02em;text-decoration:none}
-.site-nav-owner{font-family:'Cairo',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:0;color:#d4af37;opacity:.92;padding-inline-start:12px;border-inline-start:1px solid rgba(212,175,55,.5);line-height:1.2;white-space:nowrap}
+.site-nav-owner{font-family:'Cairo',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:0;color:var(--gold-ink);opacity:.92;padding-inline-start:12px;border-inline-start:1px solid rgba(212,175,55,.5);line-height:1.2;white-space:nowrap}
 .site-nav-links a{transition:color .2s}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #d4af37;outline-offset:3px;border-radius:6px}
 @media (max-width:420px){.site-nav-brand{gap:8px}.site-nav-owner{font-size:.7rem;padding-inline-start:8px}}
@@ -535,4 +535,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .hero-content{display:flex;flex-direction:column;align-items:center}
 .hero-content .tagline{color:#f1f1f1!important;text-shadow:0 2px 14px rgba(0,0,0,.75)}
 @media (max-width:600px){}
-a:not([class]){color:#d4af37}.footer-links a{color:#bdbdc2}
+a:not([class]){color:var(--gold-ink)}.footer-links a{color:#bdbdc2}

@@ -216,6 +216,7 @@
     var dir = b.getAttribute('data-dir') === 'next' ? 1 : -1;
     var card = sl.firstElementChild;
     var w = card ? card.getBoundingClientRect().width + 16 : sl.clientWidth * 0.5;
-    sl.scrollBy({ left: dir * w, behavior: 'smooth' });
+    var rtl = getComputedStyle(sl).direction === 'rtl';
+    sl.scrollBy({ left: (rtl ? -dir : dir) * w, behavior: 'smooth' });
   });
 })();

@@ -6,6 +6,7 @@
 
 :root{
   /* remap the legacy variables the older stylesheets rely on */
+  --gold-ink:#8a6a12;
   --bg:#ffffff;
   --surface:#ffffff;
   --accent:#255ff4;
@@ -34,6 +35,7 @@
   --cm-max:1180px;
 }
 [data-theme="dark"]{
+  --gold-ink:#e3c363;
   --bg:#0f0f13;
   --surface:#17171d;
   --accent:#5b86ff;
@@ -834,3 +836,68 @@ table.uc-ref b{color:var(--cm-blue);direction:ltr;unicode-bidi:plaintext}
 /* صندوق الدعوة لاتخاذ إجراء في صفحات الخدمات: خلفية غامقة، فلازم نص فاتح */
 .art-cta,.art-cta p,.art-cta h2,.art-cta h3,.art-cta li,.art-cta strong{color:#eef0f5}
 .art-cta a{color:#fff}
+
+/* ============ light-theme contrast + responsive fixes (review 31 Dec 2026) ============ */
+html:not([data-theme="dark"]) .site-nav{background:var(--cm-white);border-bottom:1px solid var(--cm-line);box-shadow:var(--cm-shadow)}
+html:not([data-theme="dark"]) .site-nav-links a{color:var(--text)}
+html:not([data-theme="dark"]) .site-nav-links a:hover{color:var(--cm-blue)}
+html:not([data-theme="dark"]) .site-nav-links a.active{color:var(--cm-blue);background:rgba(37,95,244,.10)}
+html:not([data-theme="dark"]) .site-nav-links a.site-nav-cta{background:var(--cm-blue);color:#fff!important}
+html:not([data-theme="dark"]) .site-nav-links a.site-nav-cta:hover{color:#fff!important}
+html:not([data-theme="dark"]) .site-nav-brand,html:not([data-theme="dark"]) .site-nav-brand a{color:var(--text)}
+html:not([data-theme="dark"]) .card,
+html:not([data-theme="dark"]) .panel,
+html:not([data-theme="dark"]) .calc-box,
+html:not([data-theme="dark"]) .calc-result,
+html:not([data-theme="dark"]) .pc,
+html:not([data-theme="dark"]) .art-outro,
+html:not([data-theme="dark"]) .art-cta,
+html:not([data-theme="dark"]) .results,
+html:not([data-theme="dark"]) .breakdown>div{background:var(--cm-white)!important;border-color:var(--cm-line)!important;color:var(--text)!important;box-shadow:var(--cm-shadow)!important}
+html:not([data-theme="dark"]) .art-intro{background:var(--cm-soft)!important;border-color:var(--cm-line)!important;color:var(--text)!important}
+html:not([data-theme="dark"]) .notice,html:not([data-theme="dark"]) .key-note{background:rgba(212,175,55,.10)!important;border-color:rgba(166,124,0,.35)!important;color:var(--text)!important}
+html:not([data-theme="dark"]) .panel h2,html:not([data-theme="dark"]) .panel h3,html:not([data-theme="dark"]) .card h2,html:not([data-theme="dark"]) .card h3,html:not([data-theme="dark"]) .section-title h2,html:not([data-theme="dark"]) .intro h1{color:var(--text)!important}
+html:not([data-theme="dark"]) .intro p,html:not([data-theme="dark"]) .section-title p,html:not([data-theme="dark"]) .hint,html:not([data-theme="dark"]) .fields label,html:not([data-theme="dark"]) .subtotal,html:not([data-theme="dark"]) .breakdown span,html:not([data-theme="dark"]) .result-grid span,html:not([data-theme="dark"]) .result-grid small,html:not([data-theme="dark"]) .faq p,html:not([data-theme="dark"]) details p,html:not([data-theme="dark"]) caption{color:var(--cm-body)!important}
+html:not([data-theme="dark"]) .step{background:rgba(37,95,244,.10)!important;border-color:rgba(37,95,244,.35)!important;color:var(--cm-blue-d)!important}
+html:not([data-theme="dark"]) thead th,html:not([data-theme="dark"]) th{background:var(--cm-soft)!important;color:var(--text)!important;border-color:var(--cm-line)!important}
+html:not([data-theme="dark"]) td{border-color:var(--cm-line)!important;color:var(--cm-body)!important}
+html:not([data-theme="dark"]) input:not([type=checkbox]),html:not([data-theme="dark"]) select,html:not([data-theme="dark"]) textarea{background:var(--cm-white)!important;color:var(--text)!important;border-color:var(--cm-line)!important}
+html:not([data-theme="dark"]) .secondary{background:var(--cm-soft)!important;color:var(--text)!important;border-color:var(--cm-line)!important}
+html:not([data-theme="dark"]) footer{background:var(--cm-soft)!important;border-top:1px solid var(--cm-line)!important;color:var(--muted)!important}
+html:not([data-theme="dark"]) footer a{color:var(--cm-blue)!important}
+html:not([data-theme="dark"]) .pw h1 span{color:var(--gold-ink)!important}
+html:not([data-theme="dark"]) .cm-search input{background:var(--cm-soft);border-color:var(--cm-line);color:var(--text)}
+.cm-sidebar{align-self:start}
+.cm-slider{scrollbar-width:none;-ms-overflow-style:none}
+.cm-slider::-webkit-scrollbar{display:none}
+.wa-float{width:56px;height:56px;padding:0!important;border-radius:50%!important;justify-content:center!important;font-size:0!important;inset-inline-start:14px!important;bottom:calc(14px + env(safe-area-inset-bottom,0px))!important}
+.wa-float i{font-size:26px!important;margin:0!important}
+.cm-footer{padding-bottom:84px}
+@media (min-width:900px){.process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:620px) and (max-width:900px){.home-grid,.cm-cards,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){
+  .cm-search{flex:1 1 auto;min-width:0}
+  .cm-search input{width:100%!important;min-width:0}
+  .cm-search input::placeholder{font-size:.78rem}
+  .price-widget{overflow:visible!important}
+  .price-widget table{font-size:.8rem}
+  .home-grid,.cm-cards,.cards{grid-template-columns:1fr}
+}
+@media (scripting: none){.fade-in{opacity:1!important;transform:none!important}}
+@media print{.fade-in{opacity:1!important;transform:none!important}}
+@media (max-width:700px){
+  html:not([data-theme="dark"]) .table-scroll{overflow:visible!important;margin:10px 0}
+  .table-scroll table{min-width:0!important;display:block;font-size:.9rem}
+  .table-scroll thead{display:none}
+  .table-scroll tbody{display:block}
+  .table-scroll tr{display:block;border:1px solid var(--cm-line);border-radius:12px;padding:10px 12px;margin-bottom:10px;background:var(--cm-white)}
+  .table-scroll td,.table-scroll tbody th{display:flex;align-items:center;justify-content:space-between;gap:12px;width:auto!important;border:0!important;padding:6px 0!important}
+  .table-scroll td::before,.table-scroll tbody th::before{font-size:.78rem;color:var(--muted);font-weight:700}
+  .table-scroll tr>*:nth-child(1)::before{content:"داخل الحساب"}
+  .table-scroll tr>*:nth-child(2)::before{content:"البند"}
+  .table-scroll tr>*:nth-child(3)::before{content:"الوحدة"}
+  .table-scroll tr>*:nth-child(4)::before{content:"الكمية"}
+  .table-scroll tr>*:nth-child(5)::before{content:"سعر الوحدة"}
+  .table-scroll tr>*:nth-child(6)::before{content:"الإجمالي"}
+  .table-scroll td input[type=number]{width:120px!important}
+}
