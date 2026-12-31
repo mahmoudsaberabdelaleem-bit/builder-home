@@ -910,4 +910,6 @@ html:not([data-theme="dark"]) .cm-dark,html:not([data-theme="dark"]) .cm-burger{
 html:not([data-theme="dark"]) .cm-footer{background:var(--cm-soft)!important;color:var(--cm-body)!important}
 html:not([data-theme="dark"]) .cm-footer a{color:var(--cm-blue)!important}
 html:not([data-theme="dark"]) .cm-footer h3,html:not([data-theme="dark"]) .cm-footer strong{color:var(--text)!important}
-html:not([data-theme="dark"]) .cm-footer-bottom{border-top:1px solid var(--cm-line)!important}
+html:not([data-theme="dark"]) .cm-footer-bottom{border-top:1px solid var(--cm-line)!important}html:not([data-theme="dark"]) .cm-search{background:var(--cm-soft)!important;border:1px solid var(--cm-line)!important}
+html:not([data-theme="dark"]) .cm-search input{background:var(--cm-white)!important;color:var(--text)!important}
+html:not([data-theme="dark"]) .cm-search button{color:var(--text)!important}
