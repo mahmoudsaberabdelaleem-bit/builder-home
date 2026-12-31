@@ -193,6 +193,13 @@ def make_covers(meta):
         og = f'assets/og/services-{slug}.png'
         if os.path.exists(og):
             srcs.append((og, f'assets/cover/services-{slug}.webp'))
+    # أغلفة مصوّرة (Google Flow + هوك بالكود) — متتكتبش عليها من هنا
+    PHOTO_COVERS = {
+        'tools-apartment-finishing-cost.webp', 'tools-payment-certificate-calculator.webp',
+        'services-quantity-surveying.webp', 'services-shop-drawings.webp',
+        'services-consultation.webp', 'services-structural-design.webp',
+    }
+    srcs = [(s, d) for s, d in srcs if os.path.basename(d) not in PHOTO_COVERS]
     for src, dst in srcs:
         if os.path.exists(dst) and os.path.getmtime(dst) > os.path.getmtime(src):
             continue

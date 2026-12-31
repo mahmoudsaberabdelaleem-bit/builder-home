@@ -30,6 +30,25 @@ ACCENTS = {
 }
 DROP = ('و', 'في', 'من', 'على', 'إلى', 'عن', 'مع', 'أو', 'ثم', 'لكل', 'بين')
 
+# أغلفة مصوّرة (صور Google Flow + هوك بالكود) — مش من إنتاج السكربت ده.
+# متولّدش ولا تتكتب عليها، عشان تشغيل covers.py ما يستبدلهاش بكارت نصي قديم.
+PHOTO_COVERS = {
+    'joinery-installation-inspection',
+    'what-is-boq',
+    'make-boq-from-scratch',
+    'statement-mistakes',
+    'finishing-quantities-calculator',
+    'rebar-per-element-calculator',
+    'calculator',
+    'slab-reinforcement-calculator',
+    'apartment-finishing-cost',
+    'payment-certificate-calculator',
+    'quantity-surveying',
+    'shop-drawings',
+    'consultation',
+    'structural-design',
+}
+
 TPL = """<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <style>
@@ -107,8 +126,15 @@ def render(articles, limit=None):
     os.makedirs(TMP, exist_ok=True)
     if not ensure_font():
         print('WARNING: Cairo font not downloaded; falling back to system fonts')
-    todo = articles[:limit] if limit else articles
+    todo = [a for a in articles if a['slug'] not in PHOTO_COVERS]
+    if limit:
+        todo = todo[:limit]
+    skipped = [a['slug'] for a in articles if a['slug'] in PHOTO_COVERS]
+    if skipped:
+        print('skip photo covers:', len(skipped))
     for i, a in enumerate(todo, 1):
+        if a['slug'] in PHOTO_COVERS:
+            continue
         accent = ACCENTS.get(a['cat'], '#255ff4')
         html = (TPL.replace('__ACCENT__', accent)
                    .replace('__CHIP__', a['cat'])
@@ -156,4 +182,4 @@ if __name__ == '__main__':
     render(arts, limit)
     if not limit:
         default_cover()
-    print('done', len(arts if not limit else arts[:limit]))
+    print('done', len([a for a in arts if a['slug'] not in PHOTO_COVERS]))

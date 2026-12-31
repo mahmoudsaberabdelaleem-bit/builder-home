@@ -3,7 +3,15 @@ from PIL import Image
 
 os.chdir('/tmp/bh')
 meta = json.load(open('_build/meta.json', encoding='utf-8'))
-slugs = [a['slug'] for a in meta['articles']]
+# أغلفة مصوّرة (Google Flow + هوك) — متتكتبش عليها من هنا
+PHOTO_COVERS = {
+    'joinery-installation-inspection', 'what-is-boq', 'make-boq-from-scratch',
+    'statement-mistakes', 'finishing-quantities-calculator', 'rebar-per-element-calculator',
+    'calculator', 'slab-reinforcement-calculator', 'apartment-finishing-cost',
+    'payment-certificate-calculator', 'quantity-surveying', 'shop-drawings',
+    'consultation', 'structural-design',
+}
+slugs = [a['slug'] for a in meta['articles'] if a['slug'] not in PHOTO_COVERS]
 done, missing = 0, []
 for s in slugs:
     png = '/tmp/covercards/%s.png' % s
