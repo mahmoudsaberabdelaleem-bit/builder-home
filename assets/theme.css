@@ -913,3 +913,11 @@ html:not([data-theme="dark"]) .cm-footer h3,html:not([data-theme="dark"]) .cm-fo
 html:not([data-theme="dark"]) .cm-footer-bottom{border-top:1px solid var(--cm-line)!important}html:not([data-theme="dark"]) .cm-search{background:var(--cm-soft)!important;border:1px solid var(--cm-line)!important}
 html:not([data-theme="dark"]) .cm-search input{background:var(--cm-white)!important;color:var(--text)!important}
 html:not([data-theme="dark"]) .cm-search button{color:var(--text)!important}
+/* mobile: tap-to-open dropdowns (toggle adds .open) */
+@media (max-width:900px){
+  .cm-item.open > .cm-drop{display:block!important;position:static;background:var(--cm-white);border:0;border-radius:0;box-shadow:none;padding:0 0 8px 0;margin:0}
+  .cm-item.open > .cm-drop a{padding:9px 26px;color:var(--text);font-size:.86rem}
+  html:not([data-theme="dark"]) .cm-item.open > .cm-drop{background:var(--cm-soft)}
+  .cm-item.open > a svg{transform:rotate(180deg)}
+  .cm-item > a svg{transition:transform .18s ease}
+}
