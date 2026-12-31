@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-label="ثلاث نقاط فحص في الشدات: شبكة الدعامات ومسافاتها، مقطع الشدة من العروق واللتزانة والدعامات، وحمل الدعامة مقابل قدرتها">
+<rect width="680" height="410" fill="#f7f9fc"/>
+<text x="664" y="30" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="17" font-weight="700" fill="#12233d">تلات حاجات بتتحدد قبل الصب</text>
+<rect x="470" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="470" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="470" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="640" cy="67" r="13" fill="#ffffff"/><text x="640" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">1</text><text x="618" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">شبكة الدعامات</text><text x="648" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">المسافة من الحساب</text>
+<circle cx="500" cy="150" r="5" fill="#1d4ed8"/>
+<circle cx="532" cy="150" r="5" fill="#1d4ed8"/>
+<circle cx="564" cy="150" r="5" fill="#1d4ed8"/>
+<circle cx="596" cy="150" r="5" fill="#1d4ed8"/>
+<circle cx="628" cy="150" r="5" fill="#1d4ed8"/>
+<circle cx="500" cy="180" r="5" fill="#1d4ed8"/>
+<circle cx="532" cy="180" r="5" fill="#1d4ed8"/>
+<circle cx="564" cy="180" r="5" fill="#1d4ed8"/>
+<circle cx="596" cy="180" r="5" fill="#1d4ed8"/>
+<circle cx="628" cy="180" r="5" fill="#1d4ed8"/>
+<circle cx="500" cy="210" r="5" fill="#1d4ed8"/>
+<circle cx="532" cy="210" r="5" fill="#1d4ed8"/>
+<circle cx="564" cy="210" r="5" fill="#1d4ed8"/>
+<circle cx="596" cy="210" r="5" fill="#1d4ed8"/>
+<circle cx="628" cy="210" r="5" fill="#1d4ed8"/>
+<circle cx="500" cy="240" r="5" fill="#1d4ed8"/>
+<circle cx="532" cy="240" r="5" fill="#1d4ed8"/>
+<circle cx="564" cy="240" r="5" fill="#1d4ed8"/>
+<circle cx="596" cy="240" r="5" fill="#1d4ed8"/>
+<circle cx="628" cy="240" r="5" fill="#1d4ed8"/>
+<line x1="500" y1="246" x2="532" y2="246" stroke="#b42318" stroke-width="1.8"/>
+<text x="516" y="262" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#b42318">1.50 م</text>
+<text x="648" y="300" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#12233d">٢٠ دعامة لسقف ٢٠ م²</text>
+<text x="648" y="322" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#7b8794">على قاعدة ثابتة</text>
+<rect x="250" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="250" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="250" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="420" cy="67" r="13" fill="#ffffff"/><text x="420" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">2</text><text x="398" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">مقطع الشدة</text><text x="428" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">سقف وعروق ودعامة</text>
+<rect x="274" y="156" width="146" height="14" fill="#e6e9ee" stroke="#4a5568" stroke-width="1.6"/>
+<text x="414" y="152" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#5a6b80">البلاطة</text>
+<rect x="282" y="170" width="10" height="10" fill="#b45309"/>
+<rect x="308" y="170" width="10" height="10" fill="#b45309"/>
+<rect x="334" y="170" width="10" height="10" fill="#b45309"/>
+<rect x="360" y="170" width="10" height="10" fill="#b45309"/>
+<rect x="386" y="170" width="10" height="10" fill="#b45309"/>
+<text x="274" y="196" text-anchor="start" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#b45309">العروق</text>
+<rect x="276" y="202" width="142" height="9" fill="#0f7b3f"/>
+<text x="418" y="228" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#0f7b3f">اللتزانة</text>
+<line x1="300" y1="211" x2="300" y2="286" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="288" y="286" width="24" height="7" rx="2" fill="#4a5568"/>
+<line x1="396" y1="211" x2="396" y2="286" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="384" y="286" width="24" height="7" rx="2" fill="#4a5568"/>
+<text x="347" y="310" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#1d4ed8">دعامة + قاعدة</text>
+<rect x="30" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="30" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="30" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="200" cy="67" r="13" fill="#ffffff"/><text x="200" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">3</text><text x="178" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">حمل الدعامة</text><text x="208" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">٠.٧٥ مقابل ١.٥ طن</text>
+<text x="200" y="158" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#12233d">حمل الدعامة 0.75 طن</text>
+<rect x="94" y="166" width="76" height="20" rx="4" fill="#1d4ed8"/>
+<text x="200" y="206" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#12233d">قدرتها 1.5 طن</text>
+<rect x="54" y="214" width="152" height="20" rx="4" fill="#9aa8b8"/>
+<line x1="130" y1="210" x2="130" y2="238" stroke="#b42318" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="200" y="264" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#0f7b3f">معامل الأمان ٢.٠</text>
+<text x="208" y="300" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#7b8794">والشبكة الأوسع بتنزّله</text>
+<path d="M466 336 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M434 336 l10 -7 v14 z" fill="#1d4ed8"/>
+<path d="M246 336 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M214 336 l10 -7 v14 z" fill="#1d4ed8"/>
+<text x="664" y="380" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#7b8794">الأحمال استرشادية وحساب المشروع هو اللي بتحكم (شكل توضيحي)</text>
+</svg>

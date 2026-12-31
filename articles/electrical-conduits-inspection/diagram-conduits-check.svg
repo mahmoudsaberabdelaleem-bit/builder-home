@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-label="ثلاث نقاط فحص لمواسير الكهرباء قبل الصب: التثبيت على الحديد، منسوب العلبة، وسدادة الطرف">
+<rect width="680" height="410" fill="#f7f9fc"/>
+<text x="664" y="30" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="17" font-weight="700" fill="#12233d">تلات نقاط بتتحدد قبل الصب</text>
+<rect x="470" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="470" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="470" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="640" cy="67" r="13" fill="#ffffff"/><text x="640" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">1</text><text x="618" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">التثبيت</text><text x="648" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">ماسورة مربوطة على الحديد</text>
+<line x1="492" y1="170" x2="642" y2="170" stroke="#9aa8b8" stroke-width="3"/>
+<line x1="492" y1="194" x2="642" y2="194" stroke="#9aa8b8" stroke-width="3"/>
+<line x1="492" y1="218" x2="642" y2="218" stroke="#9aa8b8" stroke-width="3"/>
+<line x1="492" y1="242" x2="642" y2="242" stroke="#9aa8b8" stroke-width="3"/>
+<path d="M492 206 h150" stroke="#1d4ed8" stroke-width="7" stroke-linecap="round"/>
+<rect x="522" y="190" width="8" height="32" rx="2" fill="#0f7b3f" opacity="0.85"/>
+<rect x="562" y="190" width="8" height="32" rx="2" fill="#0f7b3f" opacity="0.85"/>
+<rect x="602" y="190" width="8" height="32" rx="2" fill="#0f7b3f" opacity="0.85"/>
+<text x="648" y="262" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#12233d">خط رمادي = حديد السقف</text>
+<text x="648" y="284" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#1d4ed8">خط أزرق = الماسورة</text>
+<text x="648" y="306" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#0f7b3f">أخضر = رباط التثبيت</text>
+<rect x="250" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="250" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="250" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="420" cy="67" r="13" fill="#ffffff"/><text x="420" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">2</text><text x="398" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">منسوب العلبة</text><text x="428" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">مع التشطيب مش الخرسانة</text>
+<rect x="272" y="196" width="150" height="52" fill="#e6e9ee" stroke="#9aa8b8"/>
+<text x="278" y="228" text-anchor="start" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#5a6b80">الخرسانة</text>
+<line x1="272" y1="248" x2="422" y2="248" stroke="#b42318" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="276" y="266" text-anchor="start" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#b42318">وش التشطيب</text>
+<rect x="328" y="176" width="46" height="72" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="351" y="216" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="11.5" fill="#12233d">علبة</text>
+<line x1="374" y1="248" x2="402" y2="248" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="428" y="300" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#12233d">العلبة على منسوب التشطيب</text>
+<text x="428" y="322" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#7b8794">مش على وش الخرسانة</text>
+<rect x="30" y="46" width="194" height="300" rx="14" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/><rect x="30" y="46" width="194" height="42" rx="14" fill="#1d4ed8"/><rect x="30" y="74" width="194" height="14" fill="#1d4ed8"/><circle cx="200" cy="67" r="13" fill="#ffffff"/><text x="200" y="72" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">3</text><text x="178" y="73" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">سدادة الطرف</text><text x="208" y="112" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#4a5568">مفيش ماسورة مفتوحة</text>
+<rect x="60" y="190" width="104" height="26" rx="6" fill="#eef2f7" stroke="#4a5568" stroke-width="2"/>
+<rect x="164" y="186" width="14" height="34" rx="3" fill="#b42318"/>
+<text x="178" y="182" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#b42318">سدادة</text>
+<text x="64" y="240" text-anchor="start" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12.5" fill="#3b4a5e">ماسورة</text>
+<text x="208" y="300" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#12233d">الطرف المفتوح بيتسد</text>
+<text x="208" y="322" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#7b8794">قبل الصب بـ24 ساعة</text>
+<path d="M466 340 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M434 340 l10 -7 v14 z" fill="#1d4ed8"/>
+<path d="M246 340 h-32" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M214 340 l10 -7 v14 z" fill="#1d4ed8"/>
+<text x="664" y="372" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="12" fill="#7b8794">المقاسات والمسافات حسب مواصفات المشروع (شكل توضيحي)</text>
+</svg>
