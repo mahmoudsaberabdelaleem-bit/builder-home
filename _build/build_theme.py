@@ -87,6 +87,38 @@ def write(p, s):
         f.write(s)
 
 
+
+def fix_head(head, url, title, desc, name=None):
+    """The head was copied from articles/index.html; give the page its own title,
+    description, canonical and social tags instead of inheriting the articles ones."""
+    full = title + ' | المكتب الفني بالعربي'
+    def rep(pat, repl):
+        nonlocal head
+        new, n = re.subn(pat, lambda m: repl, head, count=1)
+        if n:
+            head = new
+    rep(r'<title>[^<]*</title>', f'<title>{html.escape(full)}</title>')
+    rep(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(desc)}">')
+    rep(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
+    rep(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(full)}">')
+    rep(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{html.escape(desc)}">')
+    rep(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
+    rep(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{html.escape(full)}">')
+    rep(r'<meta name="twitter:description" content="[^"]*">', f'<meta name="twitter:description" content="{html.escape(desc)}">')
+    m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', head, re.S)
+    if m:
+        try:
+            data = json.loads(m.group(2))
+        except Exception:
+            data = None
+        if isinstance(data, dict):
+            data['url'] = url
+            if name:
+                data['name'] = name
+            head = head[:m.start(2)] + json.dumps(data, ensure_ascii=False) + head[m.end(2):]
+    return head
+
+
 def is_stub(txt):
     return 'http-equiv="refresh"' in txt[:3000]
 
@@ -621,6 +653,8 @@ def sections_page(slug, meta):
     head = head[:head.index('</head>') + 7]
     # this page sits two levels deep; the head was copied from a one-level page
     head = head.replace('"../assets/', '"../../assets/').replace("'../assets/", "'../../assets/")
+    head = fix_head(head, f'https://mahmoudsaberabdelaleem-bit.github.io/builder-home/sections/{slug}/',
+                    info.get('seo', info['title']), info['desc'], info['title'])
     page = f'''{head}<body>
 {chrome(prefix, 'articles', meta)}
 <div class="cm-layout"><div class="cm-main"><main class="article-wrap">
@@ -716,6 +750,10 @@ def articles_index(meta):
     head = head[:head.index('</head>') + 7]
     if 'assets/theme.css' not in head:
         head = head.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/theme.css">\n</head>')
+    head = fix_head(head, 'https://mahmoudsaberabdelaleem-bit.github.io/builder-home/site-index/',
+                    'فهرس الموقع: كل الصفحات والمقالات',
+                    'كل صفحات الموقع في مكان واحد: المقالات والحاسبات والأسعار والخدمات، مع بحث سريع للتصفية.',
+                    'فهرس الموقع')
 
     page = f'''{head}<body>
 {chrome(prefix, 'articles', meta)}
